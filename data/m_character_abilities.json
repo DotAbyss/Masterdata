@@ -1822,5 +1822,53 @@
     "name": "スタットコール",
     "ability_no": 10228,
     "order": 3
+  },
+  {
+    "id": 130006301,
+    "m_character_id": 1300063,
+    "asset_id": "Ability_SpecialAttack_01",
+    "name": "三連灯火",
+    "ability_no": 10229,
+    "order": 1
+  },
+  {
+    "id": 130006302,
+    "m_character_id": 1300063,
+    "asset_id": "Ability_Attack_01",
+    "name": "灯台守の使命",
+    "ability_no": 10230,
+    "order": 2
+  },
+  {
+    "id": 130006303,
+    "m_character_id": 1300063,
+    "asset_id": "Ability_Attack_01",
+    "name": "航路の導き",
+    "ability_no": 10231,
+    "order": 3
+  },
+  {
+    "id": 130006401,
+    "m_character_id": 1300064,
+    "asset_id": "Ability_SpecialAttack_01",
+    "name": "鬼のような一撃",
+    "ability_no": 10232,
+    "order": 1
+  },
+  {
+    "id": 130006402,
+    "m_character_id": 1300064,
+    "asset_id": "Ability_Critical_01",
+    "name": "鬼族の怪力",
+    "ability_no": 10233,
+    "order": 2
+  },
+  {
+    "id": 130006403,
+    "m_character_id": 1300064,
+    "asset_id": "Ability_Defense_01",
+    "name": "酒豪の極み",
+    "ability_no": 10234,
+    "order": 3
   }
 ]

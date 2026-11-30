@@ -820,6 +820,26 @@
     "serif_type": 0
   },
   {
+    "id": 50000601,
+    "m_event_id": 500006,
+    "m_character_id": 1300063,
+    "character_asset_id": "110701000G",
+    "position": 0,
+    "face": "Normal",
+    "serif": "アルバ",
+    "serif_type": 0
+  },
+  {
+    "id": 50000602,
+    "m_event_id": 500006,
+    "m_character_id": 1300064,
+    "character_asset_id": "109601000G",
+    "position": 0,
+    "face": "Normal",
+    "serif": "シュリ",
+    "serif_type": 0
+  },
+  {
     "id": 60000101,
     "m_event_id": 600001,
     "m_character_id": 1300010,
@@ -1250,6 +1270,16 @@
     "serif_type": 0
   },
   {
+    "id": 10000701,
+    "m_event_id": 100007,
+    "m_character_id": 1300023,
+    "character_asset_id": "106301000G",
+    "position": 1,
+    "face": "Normal",
+    "serif": "セリフ1\nセリフ1\nセリフ1",
+    "serif_type": 0
+  },
+  {
     "id": 54,
     "m_event_id": 1100001,
     "m_character_id": 1300037,
@@ -1267,6 +1297,56 @@
     "position": 1,
     "face": "Normal",
     "serif": "しれーかん、おつかれさま\n帰る前にもうちょっとだけ\n海で遊んじゃ、だめ？",
+    "serif_type": 0
+  },
+  {
+    "id": 56,
+    "m_event_id": 1100002,
+    "m_character_id": 1300037,
+    "character_asset_id": "109501000G",
+    "position": 1,
+    "face": "Unique02",
+    "serif": "脈拍異常、瞳孔散大、\nそして理性の喪失……\nひどい”熱病”だな",
+    "serif_type": 0
+  },
+  {
+    "id": 57,
+    "m_event_id": 1100002,
+    "m_character_id": 1300037,
+    "character_asset_id": "103101000G",
+    "position": 1,
+    "face": "Surprise",
+    "serif": "おいおい……こいつら\n目がギラつき過ぎだろ！\n少しは頭冷やせよ！",
+    "serif_type": 0
+  },
+  {
+    "id": 59,
+    "m_event_id": 1200001,
+    "m_character_id": 1300002,
+    "character_asset_id": "300201000",
+    "position": 1,
+    "face": "Normal",
+    "serif": "セリフ1\nセリフ1\nセリフ1",
+    "serif_type": 0
+  },
+  {
+    "id": 60,
+    "m_event_id": 1200001,
+    "m_character_id": 1300002,
+    "character_asset_id": "300201000",
+    "position": 1,
+    "face": "Normal",
+    "serif": "セリフ1\nセリフ1\nセリフ1",
+    "serif_type": 0
+  },
+  {
+    "id": 61,
+    "m_event_id": 1200001,
+    "m_character_id": 1300002,
+    "character_asset_id": "300201000",
+    "position": 1,
+    "face": "Normal",
+    "serif": "セリフ1\nセリフ1\nセリフ1",
     "serif_type": 0
   }
 ]

@@ -62,5 +62,69 @@
     "restrict_param_1": 1100001302,
     "restrict_param_2": 0,
     "description": "VeryHardの「潮風のハーピィ」をクリアで解放"
+  },
+  {
+    "id": 110000210201,
+    "m_event_speedrun_quest_id": 1100002102,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002101,
+    "restrict_param_2": 0,
+    "description": "Nomalの「ガチ恋包囲網」をクリアで解放"
+  },
+  {
+    "id": 110000210301,
+    "m_event_speedrun_quest_id": 1100002103,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002102,
+    "restrict_param_2": 0,
+    "description": "Nomalの「ファンサ強要集団」をクリアで解放"
+  },
+  {
+    "id": 110000220101,
+    "m_event_speedrun_quest_id": 1100002201,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002103,
+    "restrict_param_2": 0,
+    "description": "Nomalの「鉄壁の最前管理」をクリアで解放"
+  },
+  {
+    "id": 110000220201,
+    "m_event_speedrun_quest_id": 1100002202,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002201,
+    "restrict_param_2": 0,
+    "description": "Hardの「ガチ恋包囲網」をクリアで解放"
+  },
+  {
+    "id": 110000220301,
+    "m_event_speedrun_quest_id": 1100002203,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002202,
+    "restrict_param_2": 0,
+    "description": "Hardの「ファンサ強要集団」をクリアで解放"
+  },
+  {
+    "id": 110000230101,
+    "m_event_speedrun_quest_id": 1100002301,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002203,
+    "restrict_param_2": 0,
+    "description": "Hardの「鉄壁の最前管理」をクリアで解放"
+  },
+  {
+    "id": 110000230201,
+    "m_event_speedrun_quest_id": 1100002302,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002301,
+    "restrict_param_2": 0,
+    "description": "VeryHardの「ガチ恋包囲網」をクリアで解放"
+  },
+  {
+    "id": 110000230301,
+    "m_event_speedrun_quest_id": 1100002303,
+    "restrict_type": 1,
+    "restrict_param_1": 1100002302,
+    "restrict_param_2": 0,
+    "description": "VeryHardの「ファンサ強要集団」をクリアで解放"
   }
 ]

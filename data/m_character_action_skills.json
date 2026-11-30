@@ -1223,5 +1223,33 @@
     "trigger_type": 30,
     "name": "ブラック・カルテ",
     "description": "対象にスキル与ダメージUP【{[PRJCTL.THROW.SKILLDAMAGEUP.RATE_PERCENT]} / 20秒】を付与 / 自身に紋章：衝撃を【1】付与 / 紋章：衝撃を5消費し、対象に麻痺耐性【{[PRJCTL.THROW.ABNORMALPARALYSISRESISTPROBABILITYUP.ABNORMAL_PROBABILITY]} / 20秒】と魅了耐性【{[PRJCTL.THROW.ABNORMALCHARMEDRESISTPROBABILITYUP.ABNORMAL_PROBABILITY]} / 20秒】と喪失耐性【{[PRJCTL.THROW.ABNORMALLOSSRESISTPROBABILITYUP.ABNORMAL_PROBABILITY]} / 20秒】を付与"
+  },
+  {
+    "id": 1300063000,
+    "m_character_id": 1300063,
+    "trigger_type": 20,
+    "name": "導きの灯火の矢",
+    "description": "最も近い敵1体に【1HIT / 合計{[IMPACTSUCCEED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に会心ダメージ倍率UP【{[IMPACTFAILED.PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 会心が1回発動するまで継続】を付与"
+  },
+  {
+    "id": 1300063001,
+    "m_character_id": 1300063,
+    "trigger_type": 30,
+    "name": "導きの灯火の矢",
+    "description": "ダメージ倍率が【{[IMPACTFAILED.PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：情熱が10以上のとき、HPが最も低い敵を中心とした範囲内にいる敵全体にダメージを与える攻撃に変化"
+  },
+  {
+    "id": 1300064000,
+    "m_character_id": 1300064,
+    "trigger_type": 20,
+    "name": "呑めば呑むほど強くなる",
+    "description": "自身に紋章：衝撃を【1】付与 / 攻撃力UP【{[ATTACKUP1.RATE_PERCENT]}】を付与【累積 / 最大30%】 / 最も近い敵1体に【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300064001,
+    "m_character_id": 1300064,
+    "trigger_type": 30,
+    "name": "呑めば呑むほど強くなる",
+    "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 光・闇・無属性の味方全体に会心ダメージ倍率UP【{[CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 15秒】を付与"
   }
 ]

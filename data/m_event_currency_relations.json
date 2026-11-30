@@ -80,6 +80,16 @@
     "m_event_currency_id": 5009
   },
   {
+    "id": 5000060,
+    "m_event_id": 500006,
+    "m_event_currency_id": 5010
+  },
+  {
+    "id": 5000061,
+    "m_event_id": 500006,
+    "m_event_currency_id": 5011
+  },
+  {
     "id": 600001,
     "m_event_id": 600001,
     "m_event_currency_id": 6000
@@ -135,8 +145,18 @@
     "m_event_currency_id": 1005
   },
   {
+    "id": 100007,
+    "m_event_id": 100007,
+    "m_event_currency_id": 1006
+  },
+  {
     "id": 1050001,
     "m_event_id": 1050001,
     "m_event_currency_id": 2000
+  },
+  {
+    "id": 1200001,
+    "m_event_id": 1200001,
+    "m_event_currency_id": 10000
   }
 ]

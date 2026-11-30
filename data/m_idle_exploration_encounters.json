@@ -3031,5 +3031,275 @@
     "weight": 1000,
     "m_encounter_quest_id": 10000180,
     "time_limit": 21600
+  },
+  {
+    "id": 700181,
+    "group_id": 718,
+    "border_enemy_level_low": 1,
+    "border_enemy_level_high": 5,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000181,
+    "time_limit": 21600
+  },
+  {
+    "id": 700182,
+    "group_id": 718,
+    "border_enemy_level_low": 6,
+    "border_enemy_level_high": 10,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000182,
+    "time_limit": 21600
+  },
+  {
+    "id": 700183,
+    "group_id": 718,
+    "border_enemy_level_low": 11,
+    "border_enemy_level_high": 20,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000183,
+    "time_limit": 21600
+  },
+  {
+    "id": 700184,
+    "group_id": 718,
+    "border_enemy_level_low": 21,
+    "border_enemy_level_high": 25,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000184,
+    "time_limit": 21600
+  },
+  {
+    "id": 700185,
+    "group_id": 718,
+    "border_enemy_level_low": 26,
+    "border_enemy_level_high": 30,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000185,
+    "time_limit": 21600
+  },
+  {
+    "id": 700186,
+    "group_id": 718,
+    "border_enemy_level_low": 31,
+    "border_enemy_level_high": 33,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000186,
+    "time_limit": 21600
+  },
+  {
+    "id": 700187,
+    "group_id": 718,
+    "border_enemy_level_low": 34,
+    "border_enemy_level_high": 40,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000187,
+    "time_limit": 21600
+  },
+  {
+    "id": 700188,
+    "group_id": 718,
+    "border_enemy_level_low": 41,
+    "border_enemy_level_high": 50,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000188,
+    "time_limit": 21600
+  },
+  {
+    "id": 700189,
+    "group_id": 718,
+    "border_enemy_level_low": 51,
+    "border_enemy_level_high": 60,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000189,
+    "time_limit": 21600
+  },
+  {
+    "id": 700190,
+    "group_id": 718,
+    "border_enemy_level_low": 61,
+    "border_enemy_level_high": 65,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000190,
+    "time_limit": 21600
+  },
+  {
+    "id": 700191,
+    "group_id": 719,
+    "border_enemy_level_low": 1,
+    "border_enemy_level_high": 5,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000191,
+    "time_limit": 21600
+  },
+  {
+    "id": 700192,
+    "group_id": 719,
+    "border_enemy_level_low": 6,
+    "border_enemy_level_high": 10,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000192,
+    "time_limit": 21600
+  },
+  {
+    "id": 700193,
+    "group_id": 719,
+    "border_enemy_level_low": 11,
+    "border_enemy_level_high": 20,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000193,
+    "time_limit": 21600
+  },
+  {
+    "id": 700194,
+    "group_id": 719,
+    "border_enemy_level_low": 21,
+    "border_enemy_level_high": 25,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000194,
+    "time_limit": 21600
+  },
+  {
+    "id": 700195,
+    "group_id": 719,
+    "border_enemy_level_low": 26,
+    "border_enemy_level_high": 30,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000195,
+    "time_limit": 21600
+  },
+  {
+    "id": 700196,
+    "group_id": 719,
+    "border_enemy_level_low": 31,
+    "border_enemy_level_high": 33,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000196,
+    "time_limit": 21600
+  },
+  {
+    "id": 700197,
+    "group_id": 719,
+    "border_enemy_level_low": 34,
+    "border_enemy_level_high": 40,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000197,
+    "time_limit": 21600
+  },
+  {
+    "id": 700198,
+    "group_id": 719,
+    "border_enemy_level_low": 41,
+    "border_enemy_level_high": 50,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000198,
+    "time_limit": 21600
+  },
+  {
+    "id": 700199,
+    "group_id": 719,
+    "border_enemy_level_low": 51,
+    "border_enemy_level_high": 60,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000199,
+    "time_limit": 21600
+  },
+  {
+    "id": 700200,
+    "group_id": 719,
+    "border_enemy_level_low": 61,
+    "border_enemy_level_high": 65,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000200,
+    "time_limit": 21600
+  },
+  {
+    "id": 700201,
+    "group_id": 720,
+    "border_enemy_level_low": 1,
+    "border_enemy_level_high": 5,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000201,
+    "time_limit": 21600
+  },
+  {
+    "id": 700202,
+    "group_id": 720,
+    "border_enemy_level_low": 6,
+    "border_enemy_level_high": 10,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000202,
+    "time_limit": 21600
+  },
+  {
+    "id": 700203,
+    "group_id": 720,
+    "border_enemy_level_low": 11,
+    "border_enemy_level_high": 20,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000203,
+    "time_limit": 21600
+  },
+  {
+    "id": 700204,
+    "group_id": 720,
+    "border_enemy_level_low": 21,
+    "border_enemy_level_high": 25,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000204,
+    "time_limit": 21600
+  },
+  {
+    "id": 700205,
+    "group_id": 720,
+    "border_enemy_level_low": 26,
+    "border_enemy_level_high": 30,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000205,
+    "time_limit": 21600
+  },
+  {
+    "id": 700206,
+    "group_id": 720,
+    "border_enemy_level_low": 31,
+    "border_enemy_level_high": 33,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000206,
+    "time_limit": 21600
+  },
+  {
+    "id": 700207,
+    "group_id": 720,
+    "border_enemy_level_low": 34,
+    "border_enemy_level_high": 40,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000207,
+    "time_limit": 21600
+  },
+  {
+    "id": 700208,
+    "group_id": 720,
+    "border_enemy_level_low": 41,
+    "border_enemy_level_high": 50,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000208,
+    "time_limit": 21600
+  },
+  {
+    "id": 700209,
+    "group_id": 720,
+    "border_enemy_level_low": 51,
+    "border_enemy_level_high": 60,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000209,
+    "time_limit": 21600
+  },
+  {
+    "id": 700210,
+    "group_id": 720,
+    "border_enemy_level_low": 61,
+    "border_enemy_level_high": 65,
+    "weight": 1000,
+    "m_encounter_quest_id": 10000210,
+    "time_limit": 21600
   }
 ]

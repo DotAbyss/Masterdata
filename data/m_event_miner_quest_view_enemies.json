@@ -4898,5 +4898,852 @@
     "m_enemy_id": 440063339,
     "is_boss": 0,
     "asset_id": "2016001"
+  },
+  {
+    "id": 4300,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071101,
+    "is_boss": 1,
+    "asset_id": "2038101"
+  },
+  {
+    "id": 4301,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071102,
+    "is_boss": 0,
+    "asset_id": "2002101"
+  },
+  {
+    "id": 4302,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071103,
+    "is_boss": 0,
+    "asset_id": "2005101"
+  },
+  {
+    "id": 4303,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071104,
+    "is_boss": 0,
+    "asset_id": "2006101"
+  },
+  {
+    "id": 4304,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071106,
+    "is_boss": 0,
+    "asset_id": "2001101"
+  },
+  {
+    "id": 4305,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071107,
+    "is_boss": 0,
+    "asset_id": "2004101"
+  },
+  {
+    "id": 4306,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071108,
+    "is_boss": 0,
+    "asset_id": "2007101"
+  },
+  {
+    "id": 4307,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071110,
+    "is_boss": 0,
+    "asset_id": "2009101"
+  },
+  {
+    "id": 4308,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071111,
+    "is_boss": 0,
+    "asset_id": "2010101"
+  },
+  {
+    "id": 4309,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071112,
+    "is_boss": 0,
+    "asset_id": "2013101"
+  },
+  {
+    "id": 4310,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071113,
+    "is_boss": 0,
+    "asset_id": "2011101"
+  },
+  {
+    "id": 4311,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071114,
+    "is_boss": 0,
+    "asset_id": "2012101"
+  },
+  {
+    "id": 4312,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071115,
+    "is_boss": 0,
+    "asset_id": "2028101"
+  },
+  {
+    "id": 4313,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071116,
+    "is_boss": 0,
+    "asset_id": "2029101"
+  },
+  {
+    "id": 4314,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071129,
+    "is_boss": 0,
+    "asset_id": "2003101"
+  },
+  {
+    "id": 4315,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071132,
+    "is_boss": 0,
+    "asset_id": "2008101"
+  },
+  {
+    "id": 4316,
+    "m_event_miner_quest_id": 100007101,
+    "m_enemy_id": 440071134,
+    "is_boss": 0,
+    "asset_id": "2015101"
+  },
+  {
+    "id": 4400,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071201,
+    "is_boss": 1,
+    "asset_id": "2038101"
+  },
+  {
+    "id": 4401,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071202,
+    "is_boss": 0,
+    "asset_id": "2002101"
+  },
+  {
+    "id": 4402,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071203,
+    "is_boss": 0,
+    "asset_id": "2005101"
+  },
+  {
+    "id": 4403,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071204,
+    "is_boss": 0,
+    "asset_id": "2006101"
+  },
+  {
+    "id": 4404,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071206,
+    "is_boss": 0,
+    "asset_id": "2001101"
+  },
+  {
+    "id": 4405,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071207,
+    "is_boss": 0,
+    "asset_id": "2004101"
+  },
+  {
+    "id": 4406,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071208,
+    "is_boss": 0,
+    "asset_id": "2007101"
+  },
+  {
+    "id": 4407,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071210,
+    "is_boss": 0,
+    "asset_id": "2009101"
+  },
+  {
+    "id": 4408,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071211,
+    "is_boss": 0,
+    "asset_id": "2010101"
+  },
+  {
+    "id": 4409,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071212,
+    "is_boss": 0,
+    "asset_id": "2013101"
+  },
+  {
+    "id": 4410,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071213,
+    "is_boss": 0,
+    "asset_id": "2011101"
+  },
+  {
+    "id": 4411,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071214,
+    "is_boss": 0,
+    "asset_id": "2012101"
+  },
+  {
+    "id": 4412,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071215,
+    "is_boss": 0,
+    "asset_id": "2028101"
+  },
+  {
+    "id": 4413,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071216,
+    "is_boss": 0,
+    "asset_id": "2029101"
+  },
+  {
+    "id": 4414,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071229,
+    "is_boss": 0,
+    "asset_id": "2003101"
+  },
+  {
+    "id": 4415,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071232,
+    "is_boss": 0,
+    "asset_id": "2008101"
+  },
+  {
+    "id": 4416,
+    "m_event_miner_quest_id": 100007102,
+    "m_enemy_id": 440071234,
+    "is_boss": 0,
+    "asset_id": "2015101"
+  },
+  {
+    "id": 4500,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072101,
+    "is_boss": 1,
+    "asset_id": "2038101"
+  },
+  {
+    "id": 4501,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072102,
+    "is_boss": 0,
+    "asset_id": "2002101"
+  },
+  {
+    "id": 4502,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072103,
+    "is_boss": 0,
+    "asset_id": "2005101"
+  },
+  {
+    "id": 4503,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072104,
+    "is_boss": 0,
+    "asset_id": "2006101"
+  },
+  {
+    "id": 4504,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072105,
+    "is_boss": 0,
+    "asset_id": "2003101"
+  },
+  {
+    "id": 4505,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072106,
+    "is_boss": 0,
+    "asset_id": "2001101"
+  },
+  {
+    "id": 4506,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072107,
+    "is_boss": 0,
+    "asset_id": "2004101"
+  },
+  {
+    "id": 4507,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072108,
+    "is_boss": 0,
+    "asset_id": "2008101"
+  },
+  {
+    "id": 4508,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072109,
+    "is_boss": 0,
+    "asset_id": "2007101"
+  },
+  {
+    "id": 4509,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072111,
+    "is_boss": 0,
+    "asset_id": "2009101"
+  },
+  {
+    "id": 4510,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072112,
+    "is_boss": 0,
+    "asset_id": "2010101"
+  },
+  {
+    "id": 4511,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072113,
+    "is_boss": 0,
+    "asset_id": "2013101"
+  },
+  {
+    "id": 4512,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072114,
+    "is_boss": 0,
+    "asset_id": "2011101"
+  },
+  {
+    "id": 4513,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072115,
+    "is_boss": 0,
+    "asset_id": "2012101"
+  },
+  {
+    "id": 4514,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072116,
+    "is_boss": 0,
+    "asset_id": "2028101"
+  },
+  {
+    "id": 4515,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072117,
+    "is_boss": 0,
+    "asset_id": "2029101"
+  },
+  {
+    "id": 4516,
+    "m_event_miner_quest_id": 100007103,
+    "m_enemy_id": 440072136,
+    "is_boss": 0,
+    "asset_id": "2015101"
+  },
+  {
+    "id": 4600,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072201,
+    "is_boss": 1,
+    "asset_id": "2038101"
+  },
+  {
+    "id": 4601,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072202,
+    "is_boss": 0,
+    "asset_id": "2002101"
+  },
+  {
+    "id": 4602,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072203,
+    "is_boss": 0,
+    "asset_id": "2005101"
+  },
+  {
+    "id": 4603,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072204,
+    "is_boss": 0,
+    "asset_id": "2006101"
+  },
+  {
+    "id": 4604,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072205,
+    "is_boss": 0,
+    "asset_id": "2003101"
+  },
+  {
+    "id": 4605,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072206,
+    "is_boss": 0,
+    "asset_id": "2001101"
+  },
+  {
+    "id": 4606,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072207,
+    "is_boss": 0,
+    "asset_id": "2004101"
+  },
+  {
+    "id": 4607,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072208,
+    "is_boss": 0,
+    "asset_id": "2008101"
+  },
+  {
+    "id": 4608,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072209,
+    "is_boss": 0,
+    "asset_id": "2007101"
+  },
+  {
+    "id": 4609,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072211,
+    "is_boss": 0,
+    "asset_id": "2009101"
+  },
+  {
+    "id": 4610,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072212,
+    "is_boss": 0,
+    "asset_id": "2010101"
+  },
+  {
+    "id": 4611,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072213,
+    "is_boss": 0,
+    "asset_id": "2013101"
+  },
+  {
+    "id": 4612,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072214,
+    "is_boss": 0,
+    "asset_id": "2011101"
+  },
+  {
+    "id": 4613,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072215,
+    "is_boss": 0,
+    "asset_id": "2012101"
+  },
+  {
+    "id": 4614,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072216,
+    "is_boss": 0,
+    "asset_id": "2028101"
+  },
+  {
+    "id": 4615,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072217,
+    "is_boss": 0,
+    "asset_id": "2029101"
+  },
+  {
+    "id": 4616,
+    "m_event_miner_quest_id": 100007104,
+    "m_enemy_id": 440072236,
+    "is_boss": 0,
+    "asset_id": "2015101"
+  },
+  {
+    "id": 4700,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073101,
+    "is_boss": 1,
+    "asset_id": "2038101"
+  },
+  {
+    "id": 4701,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073103,
+    "is_boss": 0,
+    "asset_id": "2005101"
+  },
+  {
+    "id": 4702,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073104,
+    "is_boss": 0,
+    "asset_id": "2006101"
+  },
+  {
+    "id": 4703,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073105,
+    "is_boss": 0,
+    "asset_id": "2003101"
+  },
+  {
+    "id": 4704,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073106,
+    "is_boss": 0,
+    "asset_id": "2001101"
+  },
+  {
+    "id": 4705,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073107,
+    "is_boss": 0,
+    "asset_id": "2004101"
+  },
+  {
+    "id": 4706,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073108,
+    "is_boss": 0,
+    "asset_id": "2008101"
+  },
+  {
+    "id": 4707,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073109,
+    "is_boss": 0,
+    "asset_id": "2007101"
+  },
+  {
+    "id": 4708,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073110,
+    "is_boss": 0,
+    "asset_id": "2015101"
+  },
+  {
+    "id": 4709,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073112,
+    "is_boss": 0,
+    "asset_id": "2009101"
+  },
+  {
+    "id": 4710,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073113,
+    "is_boss": 0,
+    "asset_id": "2010101"
+  },
+  {
+    "id": 4711,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073114,
+    "is_boss": 0,
+    "asset_id": "2013101"
+  },
+  {
+    "id": 4712,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073115,
+    "is_boss": 0,
+    "asset_id": "2011101"
+  },
+  {
+    "id": 4713,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073116,
+    "is_boss": 0,
+    "asset_id": "2012101"
+  },
+  {
+    "id": 4714,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073117,
+    "is_boss": 0,
+    "asset_id": "2028101"
+  },
+  {
+    "id": 4715,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073118,
+    "is_boss": 0,
+    "asset_id": "2029101"
+  },
+  {
+    "id": 4716,
+    "m_event_miner_quest_id": 100007105,
+    "m_enemy_id": 440073138,
+    "is_boss": 0,
+    "asset_id": "2016101"
+  },
+  {
+    "id": 4800,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073201,
+    "is_boss": 1,
+    "asset_id": "2038101"
+  },
+  {
+    "id": 4801,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073203,
+    "is_boss": 0,
+    "asset_id": "2005101"
+  },
+  {
+    "id": 4802,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073204,
+    "is_boss": 0,
+    "asset_id": "2006101"
+  },
+  {
+    "id": 4803,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073205,
+    "is_boss": 0,
+    "asset_id": "2003101"
+  },
+  {
+    "id": 4804,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073206,
+    "is_boss": 0,
+    "asset_id": "2001101"
+  },
+  {
+    "id": 4805,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073207,
+    "is_boss": 0,
+    "asset_id": "2004101"
+  },
+  {
+    "id": 4806,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073208,
+    "is_boss": 0,
+    "asset_id": "2008101"
+  },
+  {
+    "id": 4807,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073209,
+    "is_boss": 0,
+    "asset_id": "2007101"
+  },
+  {
+    "id": 4808,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073210,
+    "is_boss": 0,
+    "asset_id": "2015101"
+  },
+  {
+    "id": 4809,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073212,
+    "is_boss": 0,
+    "asset_id": "2009101"
+  },
+  {
+    "id": 4810,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073213,
+    "is_boss": 0,
+    "asset_id": "2010101"
+  },
+  {
+    "id": 4811,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073214,
+    "is_boss": 0,
+    "asset_id": "2013101"
+  },
+  {
+    "id": 4812,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073215,
+    "is_boss": 0,
+    "asset_id": "2011101"
+  },
+  {
+    "id": 4813,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073216,
+    "is_boss": 0,
+    "asset_id": "2012101"
+  },
+  {
+    "id": 4814,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073217,
+    "is_boss": 0,
+    "asset_id": "2028101"
+  },
+  {
+    "id": 4815,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073218,
+    "is_boss": 0,
+    "asset_id": "2029101"
+  },
+  {
+    "id": 4816,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073237,
+    "is_boss": 0,
+    "asset_id": "2034101"
+  },
+  {
+    "id": 4817,
+    "m_event_miner_quest_id": 100007106,
+    "m_enemy_id": 440073238,
+    "is_boss": 0,
+    "asset_id": "2031101"
+  },
+  {
+    "id": 4900,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073301,
+    "is_boss": 1,
+    "asset_id": "2038101"
+  },
+  {
+    "id": 4901,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073303,
+    "is_boss": 0,
+    "asset_id": "2005101"
+  },
+  {
+    "id": 4902,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073304,
+    "is_boss": 0,
+    "asset_id": "2006101"
+  },
+  {
+    "id": 4903,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073305,
+    "is_boss": 0,
+    "asset_id": "2003101"
+  },
+  {
+    "id": 4904,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073306,
+    "is_boss": 0,
+    "asset_id": "2001101"
+  },
+  {
+    "id": 4905,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073307,
+    "is_boss": 0,
+    "asset_id": "2004101"
+  },
+  {
+    "id": 4906,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073308,
+    "is_boss": 0,
+    "asset_id": "2008101"
+  },
+  {
+    "id": 4907,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073309,
+    "is_boss": 0,
+    "asset_id": "2007101"
+  },
+  {
+    "id": 4908,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073310,
+    "is_boss": 0,
+    "asset_id": "2015101"
+  },
+  {
+    "id": 4909,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073313,
+    "is_boss": 0,
+    "asset_id": "2009101"
+  },
+  {
+    "id": 4910,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073314,
+    "is_boss": 0,
+    "asset_id": "2010101"
+  },
+  {
+    "id": 4911,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073315,
+    "is_boss": 0,
+    "asset_id": "2013101"
+  },
+  {
+    "id": 4912,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073316,
+    "is_boss": 0,
+    "asset_id": "2011101"
+  },
+  {
+    "id": 4913,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073317,
+    "is_boss": 0,
+    "asset_id": "2012101"
+  },
+  {
+    "id": 4914,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073318,
+    "is_boss": 0,
+    "asset_id": "2028101"
+  },
+  {
+    "id": 4915,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073319,
+    "is_boss": 0,
+    "asset_id": "2029101"
+  },
+  {
+    "id": 4916,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073339,
+    "is_boss": 0,
+    "asset_id": "2034101"
+  },
+  {
+    "id": 4917,
+    "m_event_miner_quest_id": 100007201,
+    "m_enemy_id": 440073340,
+    "is_boss": 0,
+    "asset_id": "2031101"
   }
 ]

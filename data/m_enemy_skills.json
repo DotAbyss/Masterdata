@@ -2844,58 +2844,58 @@
     "description": "範囲内の敵全体に【7HIT / {[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック（大） / ランダムな敵キャラクター5体に魅了【{[ABNORMAL.DURATION]}秒 / 成功率:{[ABNORMAL.APPLY_PROBABILITY]}】を付与"
   },
   {
-    "id": 20280010001,
+    "id": 20280010002,
     "asset_id": "2028001",
     "ai_id": "0",
     "skill_type": 10,
     "timeline": "Attack",
     "name": "",
-    "description": "敵1体に【1HIT / 合計100%】ダメージ"
+    "description": "敵1体に【5HIT / 合計100%】ダメージ"
   },
   {
-    "id": 20281010001,
+    "id": 20281010002,
     "asset_id": "2028101",
     "ai_id": "0",
     "skill_type": 10,
     "timeline": "Attack",
     "name": "",
-    "description": "敵1体に【1HIT / 合計100%】ダメージ"
+    "description": "敵1体に【5HIT / 合計100%】ダメージ"
   },
   {
-    "id": 20282010001,
+    "id": 20282010002,
     "asset_id": "2028201",
     "ai_id": "0",
     "skill_type": 10,
     "timeline": "Attack",
     "name": "",
-    "description": "敵1体に【1HIT / 合計100%】ダメージ"
+    "description": "敵1体に【5HIT / 合計100%】ダメージ"
   },
   {
-    "id": 20283010001,
+    "id": 20283010002,
     "asset_id": "2028301",
     "ai_id": "0",
     "skill_type": 10,
     "timeline": "Attack",
     "name": "",
-    "description": "敵1体に【1HIT / 合計100%】ダメージ"
+    "description": "敵1体に【5HIT / 合計100%】ダメージ"
   },
   {
-    "id": 20284010001,
+    "id": 20284010002,
     "asset_id": "2028401",
     "ai_id": "0",
     "skill_type": 10,
     "timeline": "Attack",
     "name": "",
-    "description": "敵1体に【1HIT / 合計100%】ダメージ"
+    "description": "敵1体に【5HIT / 合計100%】ダメージ"
   },
   {
-    "id": 20285010001,
+    "id": 20285010002,
     "asset_id": "2028501",
     "ai_id": "0",
     "skill_type": 10,
     "timeline": "Attack",
     "name": "",
-    "description": "敵1体に【1HIT / 合計100%】ダメージ"
+    "description": "敵1体に【5HIT / 合計100%】ダメージ"
   },
   {
     "id": 20290010001,
@@ -4921,5 +4921,41 @@
     "timeline": "Skill002",
     "name": "審判",
     "description": "敵全体に【4HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック（小） / 麻痺【15秒 / 成功率:100%}】を付与 / 自身の信仰Lvに応じて味方全体に最大HP【5～40%】分の回復 / 自身の信仰Lvが最大になる"
+  },
+  {
+    "id": 20010040001,
+    "asset_id": "2001004",
+    "ai_id": "0",
+    "skill_type": 10,
+    "timeline": "Attack",
+    "name": "",
+    "description": "敵1体に【4HIT / 合計100%】ダメージ"
+  },
+  {
+    "id": 20280020001,
+    "asset_id": "2028002",
+    "ai_id": "0",
+    "skill_type": 10,
+    "timeline": "Attack",
+    "name": "",
+    "description": "敵1体に【5HIT / 合計100%】ダメージ"
+  },
+  {
+    "id": 20150020001,
+    "asset_id": "2015002",
+    "ai_id": "0",
+    "skill_type": 10,
+    "timeline": "Attack",
+    "name": "",
+    "description": "敵1体に【4HIT / 合計100%】ダメージ"
+  },
+  {
+    "id": 20150020002,
+    "asset_id": "2015002",
+    "ai_id": "0",
+    "skill_type": 20,
+    "timeline": "Skill01",
+    "name": "シールドバッシュ",
+    "description": "敵1体に【1HIT / 合計340%】ダメージ"
   }
 ]

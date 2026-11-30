@@ -286,5 +286,53 @@
     "restrict_param_1": 100006106,
     "restrict_param_2": 0,
     "description": "クリスタルハント6 をクリア"
+  },
+  {
+    "id": 43,
+    "m_event_miner_quest_id": 100007102,
+    "restrict_type": 1,
+    "restrict_param_1": 100007101,
+    "restrict_param_2": 0,
+    "description": "クリスタルハント1 をクリア"
+  },
+  {
+    "id": 44,
+    "m_event_miner_quest_id": 100007103,
+    "restrict_type": 1,
+    "restrict_param_1": 100007102,
+    "restrict_param_2": 0,
+    "description": "クリスタルハント2 をクリア"
+  },
+  {
+    "id": 45,
+    "m_event_miner_quest_id": 100007104,
+    "restrict_type": 1,
+    "restrict_param_1": 100007103,
+    "restrict_param_2": 0,
+    "description": "クリスタルハント3 をクリア"
+  },
+  {
+    "id": 46,
+    "m_event_miner_quest_id": 100007105,
+    "restrict_type": 1,
+    "restrict_param_1": 100007104,
+    "restrict_param_2": 0,
+    "description": "クリスタルハント4 をクリア"
+  },
+  {
+    "id": 47,
+    "m_event_miner_quest_id": 100007106,
+    "restrict_type": 1,
+    "restrict_param_1": 100007105,
+    "restrict_param_2": 0,
+    "description": "クリスタルハント5 をクリア"
+  },
+  {
+    "id": 48,
+    "m_event_miner_quest_id": 100007201,
+    "restrict_type": 1,
+    "restrict_param_1": 100007106,
+    "restrict_param_2": 0,
+    "description": "クリスタルハント6 をクリア"
   }
 ]

@@ -470,5 +470,29 @@
     "open_at": "2026-11-25 10:00:00",
     "close_at": "2026-11-30 11:59:59",
     "display_order": 8929
+  },
+  {
+    "id": 62,
+    "m_payment_lineups_id_1": 10315,
+    "m_payment_lineups_id_2": 0,
+    "open_at": "2026-11-30 13:00:00",
+    "close_at": "2026-12-29 11:59:59",
+    "display_order": 8918
+  },
+  {
+    "id": 63,
+    "m_payment_lineups_id_1": 10313,
+    "m_payment_lineups_id_2": 10314,
+    "open_at": "2026-11-30 13:00:00",
+    "close_at": "2026-12-29 11:59:59",
+    "display_order": 8919
+  },
+  {
+    "id": 64,
+    "m_payment_lineups_id_1": 10309,
+    "m_payment_lineups_id_2": 10311,
+    "open_at": "2026-11-30 13:00:00",
+    "close_at": "2026-12-29 11:59:59",
+    "display_order": 8920
   }
 ]

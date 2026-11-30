@@ -6219,6 +6219,384 @@
     "is_show_description": 0
   },
   {
+    "id": 4106102081,
+    "m_enemy_id": 410610208,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106103061,
+    "m_enemy_id": 410610306,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106104061,
+    "m_enemy_id": 410610406,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106106071,
+    "m_enemy_id": 410610607,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106107061,
+    "m_enemy_id": 410610706,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106108061,
+    "m_enemy_id": 410610806,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106202061,
+    "m_enemy_id": 410620206,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106202101,
+    "m_enemy_id": 410620210,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106203061,
+    "m_enemy_id": 410620306,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106203081,
+    "m_enemy_id": 410620308,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106203091,
+    "m_enemy_id": 410620309,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106203101,
+    "m_enemy_id": 410620310,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106204091,
+    "m_enemy_id": 410620409,
+    "order": 0,
+    "ability_no": 40002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106205081,
+    "m_enemy_id": 410620508,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106205091,
+    "m_enemy_id": 410620509,
+    "order": 0,
+    "ability_no": 40002,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106206011,
+    "m_enemy_id": 410620601,
+    "order": 0,
+    "ability_no": 40002,
+    "ability_lv": 9,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106206061,
+    "m_enemy_id": 410620606,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106206081,
+    "m_enemy_id": 410620608,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106206091,
+    "m_enemy_id": 410620609,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106206101,
+    "m_enemy_id": 410620610,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106301031,
+    "m_enemy_id": 410630103,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106301051,
+    "m_enemy_id": 410630105,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106301061,
+    "m_enemy_id": 410630106,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106301081,
+    "m_enemy_id": 410630108,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106301091,
+    "m_enemy_id": 410630109,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106301101,
+    "m_enemy_id": 410630110,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106302031,
+    "m_enemy_id": 410630203,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106302051,
+    "m_enemy_id": 410630205,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106302061,
+    "m_enemy_id": 410630206,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106302081,
+    "m_enemy_id": 410630208,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106302091,
+    "m_enemy_id": 410630209,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106302101,
+    "m_enemy_id": 410630210,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106303031,
+    "m_enemy_id": 410630303,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106303041,
+    "m_enemy_id": 410630304,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106303081,
+    "m_enemy_id": 410630308,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106303091,
+    "m_enemy_id": 410630309,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106303101,
+    "m_enemy_id": 410630310,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106304031,
+    "m_enemy_id": 410630403,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106304041,
+    "m_enemy_id": 410630404,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106304081,
+    "m_enemy_id": 410630408,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106304091,
+    "m_enemy_id": 410630409,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4106304101,
+    "m_enemy_id": 410630410,
+    "order": 0,
+    "ability_no": 40001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
     "id": 4200103121,
     "m_enemy_id": 420010312,
     "order": 0,
@@ -13626,6 +14004,1122 @@
     "is_show_description": 1
   },
   {
+    "id": 4400711031,
+    "m_enemy_id": 440071103,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711061,
+    "m_enemy_id": 440071106,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711131,
+    "m_enemy_id": 440071113,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711151,
+    "m_enemy_id": 440071115,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711161,
+    "m_enemy_id": 440071116,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400711211,
+    "m_enemy_id": 440071121,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711231,
+    "m_enemy_id": 440071123,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711241,
+    "m_enemy_id": 440071124,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400711271,
+    "m_enemy_id": 440071127,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711301,
+    "m_enemy_id": 440071130,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711321,
+    "m_enemy_id": 440071132,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711371,
+    "m_enemy_id": 440071137,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711401,
+    "m_enemy_id": 440071140,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711421,
+    "m_enemy_id": 440071142,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711471,
+    "m_enemy_id": 440071147,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711501,
+    "m_enemy_id": 440071150,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400711521,
+    "m_enemy_id": 440071152,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712031,
+    "m_enemy_id": 440071203,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712061,
+    "m_enemy_id": 440071206,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712131,
+    "m_enemy_id": 440071213,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712151,
+    "m_enemy_id": 440071215,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712161,
+    "m_enemy_id": 440071216,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400712211,
+    "m_enemy_id": 440071221,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712231,
+    "m_enemy_id": 440071223,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712241,
+    "m_enemy_id": 440071224,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400712271,
+    "m_enemy_id": 440071227,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712301,
+    "m_enemy_id": 440071230,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712321,
+    "m_enemy_id": 440071232,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712371,
+    "m_enemy_id": 440071237,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712401,
+    "m_enemy_id": 440071240,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712421,
+    "m_enemy_id": 440071242,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712471,
+    "m_enemy_id": 440071247,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712501,
+    "m_enemy_id": 440071250,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400712521,
+    "m_enemy_id": 440071252,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721031,
+    "m_enemy_id": 440072103,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721061,
+    "m_enemy_id": 440072106,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721081,
+    "m_enemy_id": 440072108,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721141,
+    "m_enemy_id": 440072114,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721161,
+    "m_enemy_id": 440072116,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721171,
+    "m_enemy_id": 440072117,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400721221,
+    "m_enemy_id": 440072122,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721241,
+    "m_enemy_id": 440072124,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721251,
+    "m_enemy_id": 440072125,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400721281,
+    "m_enemy_id": 440072128,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721311,
+    "m_enemy_id": 440072131,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721331,
+    "m_enemy_id": 440072133,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721391,
+    "m_enemy_id": 440072139,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721421,
+    "m_enemy_id": 440072142,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721441,
+    "m_enemy_id": 440072144,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721501,
+    "m_enemy_id": 440072150,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721531,
+    "m_enemy_id": 440072153,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400721551,
+    "m_enemy_id": 440072155,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722031,
+    "m_enemy_id": 440072203,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722061,
+    "m_enemy_id": 440072206,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722081,
+    "m_enemy_id": 440072208,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722141,
+    "m_enemy_id": 440072214,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722161,
+    "m_enemy_id": 440072216,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722171,
+    "m_enemy_id": 440072217,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400722221,
+    "m_enemy_id": 440072222,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722241,
+    "m_enemy_id": 440072224,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722251,
+    "m_enemy_id": 440072225,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400722281,
+    "m_enemy_id": 440072228,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722311,
+    "m_enemy_id": 440072231,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722331,
+    "m_enemy_id": 440072233,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722391,
+    "m_enemy_id": 440072239,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722421,
+    "m_enemy_id": 440072242,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722441,
+    "m_enemy_id": 440072244,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722501,
+    "m_enemy_id": 440072250,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722531,
+    "m_enemy_id": 440072253,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400722551,
+    "m_enemy_id": 440072255,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731031,
+    "m_enemy_id": 440073103,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731061,
+    "m_enemy_id": 440073106,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731081,
+    "m_enemy_id": 440073108,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731151,
+    "m_enemy_id": 440073115,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731171,
+    "m_enemy_id": 440073117,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731181,
+    "m_enemy_id": 440073118,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400731231,
+    "m_enemy_id": 440073123,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731251,
+    "m_enemy_id": 440073125,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731261,
+    "m_enemy_id": 440073126,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400731291,
+    "m_enemy_id": 440073129,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731321,
+    "m_enemy_id": 440073132,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731341,
+    "m_enemy_id": 440073134,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731411,
+    "m_enemy_id": 440073141,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731441,
+    "m_enemy_id": 440073144,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731461,
+    "m_enemy_id": 440073146,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731531,
+    "m_enemy_id": 440073153,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731561,
+    "m_enemy_id": 440073156,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400731581,
+    "m_enemy_id": 440073158,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732031,
+    "m_enemy_id": 440073203,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732061,
+    "m_enemy_id": 440073206,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732081,
+    "m_enemy_id": 440073208,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732151,
+    "m_enemy_id": 440073215,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732171,
+    "m_enemy_id": 440073217,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732181,
+    "m_enemy_id": 440073218,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400732231,
+    "m_enemy_id": 440073223,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732251,
+    "m_enemy_id": 440073225,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732261,
+    "m_enemy_id": 440073226,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400732301,
+    "m_enemy_id": 440073230,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732321,
+    "m_enemy_id": 440073232,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732371,
+    "m_enemy_id": 440073237,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732421,
+    "m_enemy_id": 440073242,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732441,
+    "m_enemy_id": 440073244,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732491,
+    "m_enemy_id": 440073249,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732541,
+    "m_enemy_id": 440073254,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732561,
+    "m_enemy_id": 440073256,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400732611,
+    "m_enemy_id": 440073261,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733031,
+    "m_enemy_id": 440073303,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733061,
+    "m_enemy_id": 440073306,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733081,
+    "m_enemy_id": 440073308,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733161,
+    "m_enemy_id": 440073316,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733181,
+    "m_enemy_id": 440073318,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733191,
+    "m_enemy_id": 440073319,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400733241,
+    "m_enemy_id": 440073324,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733261,
+    "m_enemy_id": 440073326,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733271,
+    "m_enemy_id": 440073327,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4400733311,
+    "m_enemy_id": 440073331,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733331,
+    "m_enemy_id": 440073333,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733391,
+    "m_enemy_id": 440073339,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733441,
+    "m_enemy_id": 440073344,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733461,
+    "m_enemy_id": 440073346,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733521,
+    "m_enemy_id": 440073352,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733571,
+    "m_enemy_id": 440073357,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733591,
+    "m_enemy_id": 440073359,
+    "order": 0,
+    "ability_no": 50002,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4400733651,
+    "m_enemy_id": 440073365,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
     "id": 4500102141,
     "m_enemy_id": 450010214,
     "order": 0,
@@ -14398,5 +15892,194 @@
     "ability_lv": 3,
     "quality": 0,
     "is_show_description": 0
+  },
+  {
+    "id": 5002101011,
+    "m_enemy_id": 500210101,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002101051,
+    "m_enemy_id": 500210105,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002101071,
+    "m_enemy_id": 500210107,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 5002101072,
+    "m_enemy_id": 500210107,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 10,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002103011,
+    "m_enemy_id": 500210301,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 5002103012,
+    "m_enemy_id": 500210301,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 10,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002103031,
+    "m_enemy_id": 500210303,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002201011,
+    "m_enemy_id": 500220101,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 4,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002201051,
+    "m_enemy_id": 500220105,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 4,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002201071,
+    "m_enemy_id": 500220107,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 5002201072,
+    "m_enemy_id": 500220107,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 10,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002203011,
+    "m_enemy_id": 500220301,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 5002203012,
+    "m_enemy_id": 500220301,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 10,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002203031,
+    "m_enemy_id": 500220303,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 4,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002301011,
+    "m_enemy_id": 500230101,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002301051,
+    "m_enemy_id": 500230105,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002301071,
+    "m_enemy_id": 500230107,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 5002301072,
+    "m_enemy_id": 500230107,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 10,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002303011,
+    "m_enemy_id": 500230301,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 3,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 5002303012,
+    "m_enemy_id": 500230301,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 10,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 5002303031,
+    "m_enemy_id": 500230303,
+    "order": 0,
+    "ability_no": 100038,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
   }
 ]

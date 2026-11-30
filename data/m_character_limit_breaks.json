@@ -7747,5 +7747,215 @@
     "limit_break_count": 9,
     "effect_type": 2,
     "effect_param": 10
+  },
+  {
+    "id": 130006301,
+    "m_character_id": 1300063,
+    "limit_break_count": 1,
+    "effect_type": 2,
+    "effect_param": 2
+  },
+  {
+    "id": 130006302,
+    "m_character_id": 1300063,
+    "limit_break_count": 1,
+    "effect_type": 1,
+    "effect_param": 130006301
+  },
+  {
+    "id": 130006303,
+    "m_character_id": 1300063,
+    "limit_break_count": 1,
+    "effect_type": 1,
+    "effect_param": 130006302
+  },
+  {
+    "id": 130006304,
+    "m_character_id": 1300063,
+    "limit_break_count": 2,
+    "effect_type": 1,
+    "effect_param": 130006303
+  },
+  {
+    "id": 130006305,
+    "m_character_id": 1300063,
+    "limit_break_count": 2,
+    "effect_type": 2,
+    "effect_param": 3
+  },
+  {
+    "id": 130006306,
+    "m_character_id": 1300063,
+    "limit_break_count": 3,
+    "effect_type": 1,
+    "effect_param": 130006301
+  },
+  {
+    "id": 130006307,
+    "m_character_id": 1300063,
+    "limit_break_count": 3,
+    "effect_type": 2,
+    "effect_param": 4
+  },
+  {
+    "id": 130006308,
+    "m_character_id": 1300063,
+    "limit_break_count": 4,
+    "effect_type": 1,
+    "effect_param": 130006302
+  },
+  {
+    "id": 130006309,
+    "m_character_id": 1300063,
+    "limit_break_count": 4,
+    "effect_type": 2,
+    "effect_param": 5
+  },
+  {
+    "id": 130006310,
+    "m_character_id": 1300063,
+    "limit_break_count": 4,
+    "effect_type": 1,
+    "effect_param": 130006303
+  },
+  {
+    "id": 130006312,
+    "m_character_id": 1300063,
+    "limit_break_count": 5,
+    "effect_type": 2,
+    "effect_param": 6
+  },
+  {
+    "id": 130006313,
+    "m_character_id": 1300063,
+    "limit_break_count": 6,
+    "effect_type": 2,
+    "effect_param": 7
+  },
+  {
+    "id": 130006314,
+    "m_character_id": 1300063,
+    "limit_break_count": 7,
+    "effect_type": 2,
+    "effect_param": 8
+  },
+  {
+    "id": 130006315,
+    "m_character_id": 1300063,
+    "limit_break_count": 8,
+    "effect_type": 2,
+    "effect_param": 9
+  },
+  {
+    "id": 130006316,
+    "m_character_id": 1300063,
+    "limit_break_count": 9,
+    "effect_type": 2,
+    "effect_param": 10
+  },
+  {
+    "id": 130006401,
+    "m_character_id": 1300064,
+    "limit_break_count": 1,
+    "effect_type": 2,
+    "effect_param": 2
+  },
+  {
+    "id": 130006402,
+    "m_character_id": 1300064,
+    "limit_break_count": 1,
+    "effect_type": 1,
+    "effect_param": 130006401
+  },
+  {
+    "id": 130006403,
+    "m_character_id": 1300064,
+    "limit_break_count": 1,
+    "effect_type": 1,
+    "effect_param": 130006402
+  },
+  {
+    "id": 130006404,
+    "m_character_id": 1300064,
+    "limit_break_count": 2,
+    "effect_type": 1,
+    "effect_param": 130006403
+  },
+  {
+    "id": 130006405,
+    "m_character_id": 1300064,
+    "limit_break_count": 2,
+    "effect_type": 2,
+    "effect_param": 3
+  },
+  {
+    "id": 130006406,
+    "m_character_id": 1300064,
+    "limit_break_count": 3,
+    "effect_type": 1,
+    "effect_param": 130006401
+  },
+  {
+    "id": 130006407,
+    "m_character_id": 1300064,
+    "limit_break_count": 3,
+    "effect_type": 2,
+    "effect_param": 4
+  },
+  {
+    "id": 130006408,
+    "m_character_id": 1300064,
+    "limit_break_count": 4,
+    "effect_type": 1,
+    "effect_param": 130006402
+  },
+  {
+    "id": 130006409,
+    "m_character_id": 1300064,
+    "limit_break_count": 4,
+    "effect_type": 2,
+    "effect_param": 5
+  },
+  {
+    "id": 130006410,
+    "m_character_id": 1300064,
+    "limit_break_count": 4,
+    "effect_type": 1,
+    "effect_param": 130006403
+  },
+  {
+    "id": 130006412,
+    "m_character_id": 1300064,
+    "limit_break_count": 5,
+    "effect_type": 2,
+    "effect_param": 6
+  },
+  {
+    "id": 130006413,
+    "m_character_id": 1300064,
+    "limit_break_count": 6,
+    "effect_type": 2,
+    "effect_param": 7
+  },
+  {
+    "id": 130006414,
+    "m_character_id": 1300064,
+    "limit_break_count": 7,
+    "effect_type": 2,
+    "effect_param": 8
+  },
+  {
+    "id": 130006415,
+    "m_character_id": 1300064,
+    "limit_break_count": 8,
+    "effect_type": 2,
+    "effect_param": 9
+  },
+  {
+    "id": 130006416,
+    "m_character_id": 1300064,
+    "limit_break_count": 9,
+    "effect_type": 2,
+    "effect_param": 10
   }
 ]

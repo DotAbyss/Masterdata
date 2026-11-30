@@ -78,5 +78,29 @@
     "restrict_type": 1,
     "restrict_param": 500005101,
     "open_at": "2026-11-15 10:00:00"
+  },
+  {
+    "id": 11,
+    "m_event_id": 500006,
+    "m_novel_event_id": 50000601,
+    "restrict_type": 0,
+    "restrict_param": 0,
+    "open_at": "2026-11-30 13:00:00"
+  },
+  {
+    "id": 12,
+    "m_event_id": 500006,
+    "m_novel_event_id": 50000602,
+    "restrict_type": 0,
+    "restrict_param": 0,
+    "open_at": "2026-11-30 13:00:00"
+  },
+  {
+    "id": 13,
+    "m_event_id": 500006,
+    "m_novel_event_id": 50000603,
+    "restrict_type": 1,
+    "restrict_param": 500006101,
+    "open_at": "2026-12-05 10:00:00"
   }
 ]

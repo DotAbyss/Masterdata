@@ -1097,5 +1097,33 @@
     "level": 6,
     "condition_type": 2,
     "condition_value": 15
+  },
+  {
+    "id": 160,
+    "m_character_ability_id": 130006303,
+    "level": 1,
+    "condition_type": 2,
+    "condition_value": 5
+  },
+  {
+    "id": 161,
+    "m_character_ability_id": 130006303,
+    "level": 6,
+    "condition_type": 2,
+    "condition_value": 15
+  },
+  {
+    "id": 162,
+    "m_character_ability_id": 130006403,
+    "level": 1,
+    "condition_type": 2,
+    "condition_value": 5
+  },
+  {
+    "id": 163,
+    "m_character_ability_id": 130006403,
+    "level": 6,
+    "condition_type": 2,
+    "condition_value": 15
   }
 ]

@@ -298,5 +298,77 @@
     "m_event_hunt_quest_id": 500005206,
     "m_event_hunt_quest_restrict_id": 500005205,
     "description": "アシュリー＆ファリス LV80をクリアで開放"
+  },
+  {
+    "id": 51,
+    "m_event_hunt_quest_id": 500006102,
+    "m_event_hunt_quest_restrict_id": 500006101,
+    "description": "アルバ模擬戦 Lv10をクリアで開放"
+  },
+  {
+    "id": 52,
+    "m_event_hunt_quest_id": 500006103,
+    "m_event_hunt_quest_restrict_id": 500006102,
+    "description": "アルバ模擬戦 Lv30をクリアで開放"
+  },
+  {
+    "id": 53,
+    "m_event_hunt_quest_id": 500006104,
+    "m_event_hunt_quest_restrict_id": 500006103,
+    "description": "アルバ模擬戦 Lv40をクリアで開放"
+  },
+  {
+    "id": 54,
+    "m_event_hunt_quest_id": 500006106,
+    "m_event_hunt_quest_restrict_id": 500006105,
+    "description": "シュリ模擬戦 Lv20をクリアで開放"
+  },
+  {
+    "id": 55,
+    "m_event_hunt_quest_id": 500006107,
+    "m_event_hunt_quest_restrict_id": 500006106,
+    "description": "シュリ模擬戦 Lv40をクリアで開放"
+  },
+  {
+    "id": 56,
+    "m_event_hunt_quest_id": 500006108,
+    "m_event_hunt_quest_restrict_id": 500006107,
+    "description": "シュリ模擬戦 Lv55をクリアで開放"
+  },
+  {
+    "id": 57,
+    "m_event_hunt_quest_id": 500006202,
+    "m_event_hunt_quest_restrict_id": 500006201,
+    "description": "アルバ LV40をクリアで開放"
+  },
+  {
+    "id": 58,
+    "m_event_hunt_quest_id": 500006203,
+    "m_event_hunt_quest_restrict_id": 500006202,
+    "description": "アルバ LV60をクリアで開放"
+  },
+  {
+    "id": 59,
+    "m_event_hunt_quest_id": 500006205,
+    "m_event_hunt_quest_restrict_id": 500006204,
+    "description": "アルバ＆シュリ LV50をクリアで開放"
+  },
+  {
+    "id": 60,
+    "m_event_hunt_quest_id": 500006206,
+    "m_event_hunt_quest_restrict_id": 500006205,
+    "description": "アルバ＆シュリ LV80をクリアで開放"
+  },
+  {
+    "id": 61,
+    "m_event_hunt_quest_id": 500006302,
+    "m_event_hunt_quest_restrict_id": 500006301,
+    "description": "鏡影の精鋭チーム Lv90をクリアで開放"
+  },
+  {
+    "id": 62,
+    "m_event_hunt_quest_id": 500006304,
+    "m_event_hunt_quest_restrict_id": 500006303,
+    "description": "鏡影のドリームチーム Lv100をクリアで開放"
   }
 ]

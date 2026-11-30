@@ -420,6 +420,16 @@
     "m_character_id": 1300048
   },
   {
+    "id": 96,
+    "m_enemy_id": 4196,
+    "m_character_id": 1300048
+  },
+  {
+    "id": 107,
+    "m_enemy_id": 4207,
+    "m_character_id": 1300048
+  },
+  {
     "id": 117,
     "m_enemy_id": 4217,
     "m_character_id": 1300048
@@ -2407,6 +2417,586 @@
   {
     "id": 410520610,
     "m_enemy_id": 410520610,
+    "m_character_id": 1300041
+  },
+  {
+    "id": 410610101,
+    "m_enemy_id": 410610101,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410610102,
+    "m_enemy_id": 410610102,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410610201,
+    "m_enemy_id": 410610201,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410610202,
+    "m_enemy_id": 410610202,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410610301,
+    "m_enemy_id": 410610301,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410610302,
+    "m_enemy_id": 410610302,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410610401,
+    "m_enemy_id": 410610401,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410610402,
+    "m_enemy_id": 410610402,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410610501,
+    "m_enemy_id": 410610501,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410610502,
+    "m_enemy_id": 410610502,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410610601,
+    "m_enemy_id": 410610601,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410610602,
+    "m_enemy_id": 410610602,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410610701,
+    "m_enemy_id": 410610701,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410610702,
+    "m_enemy_id": 410610702,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410610801,
+    "m_enemy_id": 410610801,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410610802,
+    "m_enemy_id": 410610802,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410620101,
+    "m_enemy_id": 410620101,
+    "m_character_id": 1200006
+  },
+  {
+    "id": 410620102,
+    "m_enemy_id": 410620102,
+    "m_character_id": 1200015
+  },
+  {
+    "id": 410620103,
+    "m_enemy_id": 410620103,
+    "m_character_id": 1100007
+  },
+  {
+    "id": 410620104,
+    "m_enemy_id": 410620104,
+    "m_character_id": 1100012
+  },
+  {
+    "id": 410620105,
+    "m_enemy_id": 410620105,
+    "m_character_id": 1200002
+  },
+  {
+    "id": 410620106,
+    "m_enemy_id": 410620106,
+    "m_character_id": 1100011
+  },
+  {
+    "id": 410620107,
+    "m_enemy_id": 410620107,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410620108,
+    "m_enemy_id": 410620108,
+    "m_character_id": 1200003
+  },
+  {
+    "id": 410620109,
+    "m_enemy_id": 410620109,
+    "m_character_id": 1200014
+  },
+  {
+    "id": 410620110,
+    "m_enemy_id": 410620110,
+    "m_character_id": 1100009
+  },
+  {
+    "id": 410620201,
+    "m_enemy_id": 410620201,
+    "m_character_id": 1200006
+  },
+  {
+    "id": 410620202,
+    "m_enemy_id": 410620202,
+    "m_character_id": 1200015
+  },
+  {
+    "id": 410620203,
+    "m_enemy_id": 410620203,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410620204,
+    "m_enemy_id": 410620204,
+    "m_character_id": 1100012
+  },
+  {
+    "id": 410620205,
+    "m_enemy_id": 410620205,
+    "m_character_id": 1200002
+  },
+  {
+    "id": 410620206,
+    "m_enemy_id": 410620206,
+    "m_character_id": 1300051
+  },
+  {
+    "id": 410620207,
+    "m_enemy_id": 410620207,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410620208,
+    "m_enemy_id": 410620208,
+    "m_character_id": 1200003
+  },
+  {
+    "id": 410620209,
+    "m_enemy_id": 410620209,
+    "m_character_id": 1200014
+  },
+  {
+    "id": 410620210,
+    "m_enemy_id": 410620210,
+    "m_character_id": 1300041
+  },
+  {
+    "id": 410620301,
+    "m_enemy_id": 410620301,
+    "m_character_id": 1300002
+  },
+  {
+    "id": 410620302,
+    "m_enemy_id": 410620302,
+    "m_character_id": 1300016
+  },
+  {
+    "id": 410620303,
+    "m_enemy_id": 410620303,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410620304,
+    "m_enemy_id": 410620304,
+    "m_character_id": 1300007
+  },
+  {
+    "id": 410620305,
+    "m_enemy_id": 410620305,
+    "m_character_id": 1300027
+  },
+  {
+    "id": 410620306,
+    "m_enemy_id": 410620306,
+    "m_character_id": 1300051
+  },
+  {
+    "id": 410620307,
+    "m_enemy_id": 410620307,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410620308,
+    "m_enemy_id": 410620308,
+    "m_character_id": 1300006
+  },
+  {
+    "id": 410620309,
+    "m_enemy_id": 410620309,
+    "m_character_id": 1300054
+  },
+  {
+    "id": 410620310,
+    "m_enemy_id": 410620310,
+    "m_character_id": 1300041
+  },
+  {
+    "id": 410620401,
+    "m_enemy_id": 410620401,
+    "m_character_id": 1200001
+  },
+  {
+    "id": 410620402,
+    "m_enemy_id": 410620402,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410620403,
+    "m_enemy_id": 410620403,
+    "m_character_id": 1200016
+  },
+  {
+    "id": 410620404,
+    "m_enemy_id": 410620404,
+    "m_character_id": 1200006
+  },
+  {
+    "id": 410620405,
+    "m_enemy_id": 410620405,
+    "m_character_id": 1200011
+  },
+  {
+    "id": 410620406,
+    "m_enemy_id": 410620406,
+    "m_character_id": 1100012
+  },
+  {
+    "id": 410620407,
+    "m_enemy_id": 410620407,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410620408,
+    "m_enemy_id": 410620408,
+    "m_character_id": 1200003
+  },
+  {
+    "id": 410620409,
+    "m_enemy_id": 410620409,
+    "m_character_id": 1200004
+  },
+  {
+    "id": 410620410,
+    "m_enemy_id": 410620410,
+    "m_character_id": 1200014
+  },
+  {
+    "id": 410620501,
+    "m_enemy_id": 410620501,
+    "m_character_id": 1200001
+  },
+  {
+    "id": 410620502,
+    "m_enemy_id": 410620502,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410620503,
+    "m_enemy_id": 410620503,
+    "m_character_id": 1300036
+  },
+  {
+    "id": 410620504,
+    "m_enemy_id": 410620504,
+    "m_character_id": 1300050
+  },
+  {
+    "id": 410620505,
+    "m_enemy_id": 410620505,
+    "m_character_id": 1200005
+  },
+  {
+    "id": 410620506,
+    "m_enemy_id": 410620506,
+    "m_character_id": 1100012
+  },
+  {
+    "id": 410620507,
+    "m_enemy_id": 410620507,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410620508,
+    "m_enemy_id": 410620508,
+    "m_character_id": 1300054
+  },
+  {
+    "id": 410620509,
+    "m_enemy_id": 410620509,
+    "m_character_id": 1200004
+  },
+  {
+    "id": 410620510,
+    "m_enemy_id": 410620510,
+    "m_character_id": 1200014
+  },
+  {
+    "id": 410620601,
+    "m_enemy_id": 410620601,
+    "m_character_id": 1300057
+  },
+  {
+    "id": 410620602,
+    "m_enemy_id": 410620602,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410620603,
+    "m_enemy_id": 410620603,
+    "m_character_id": 1300036
+  },
+  {
+    "id": 410620604,
+    "m_enemy_id": 410620604,
+    "m_character_id": 1300053
+  },
+  {
+    "id": 410620605,
+    "m_enemy_id": 410620605,
+    "m_character_id": 1300050
+  },
+  {
+    "id": 410620606,
+    "m_enemy_id": 410620606,
+    "m_character_id": 1300009
+  },
+  {
+    "id": 410620607,
+    "m_enemy_id": 410620607,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410620608,
+    "m_enemy_id": 410620608,
+    "m_character_id": 1300054
+  },
+  {
+    "id": 410620609,
+    "m_enemy_id": 410620609,
+    "m_character_id": 1300052
+  },
+  {
+    "id": 410620610,
+    "m_enemy_id": 410620610,
+    "m_character_id": 1300041
+  },
+  {
+    "id": 410630101,
+    "m_enemy_id": 410630101,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410630102,
+    "m_enemy_id": 410630102,
+    "m_character_id": 1300027
+  },
+  {
+    "id": 410630103,
+    "m_enemy_id": 410630103,
+    "m_character_id": 1300051
+  },
+  {
+    "id": 410630104,
+    "m_enemy_id": 410630104,
+    "m_character_id": 1300055
+  },
+  {
+    "id": 410630105,
+    "m_enemy_id": 410630105,
+    "m_character_id": 1300058
+  },
+  {
+    "id": 410630106,
+    "m_enemy_id": 410630106,
+    "m_character_id": 1300013
+  },
+  {
+    "id": 410630107,
+    "m_enemy_id": 410630107,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410630108,
+    "m_enemy_id": 410630108,
+    "m_character_id": 1300006
+  },
+  {
+    "id": 410630109,
+    "m_enemy_id": 410630109,
+    "m_character_id": 1300054
+  },
+  {
+    "id": 410630110,
+    "m_enemy_id": 410630110,
+    "m_character_id": 1300041
+  },
+  {
+    "id": 410630201,
+    "m_enemy_id": 410630201,
+    "m_character_id": 1300029
+  },
+  {
+    "id": 410630202,
+    "m_enemy_id": 410630202,
+    "m_character_id": 1300027
+  },
+  {
+    "id": 410630203,
+    "m_enemy_id": 410630203,
+    "m_character_id": 1300051
+  },
+  {
+    "id": 410630204,
+    "m_enemy_id": 410630204,
+    "m_character_id": 1300055
+  },
+  {
+    "id": 410630205,
+    "m_enemy_id": 410630205,
+    "m_character_id": 1300058
+  },
+  {
+    "id": 410630206,
+    "m_enemy_id": 410630206,
+    "m_character_id": 1300013
+  },
+  {
+    "id": 410630207,
+    "m_enemy_id": 410630207,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410630208,
+    "m_enemy_id": 410630208,
+    "m_character_id": 1300006
+  },
+  {
+    "id": 410630209,
+    "m_enemy_id": 410630209,
+    "m_character_id": 1300054
+  },
+  {
+    "id": 410630210,
+    "m_enemy_id": 410630210,
+    "m_character_id": 1300041
+  },
+  {
+    "id": 410630301,
+    "m_enemy_id": 410630301,
+    "m_character_id": 1300043
+  },
+  {
+    "id": 410630302,
+    "m_enemy_id": 410630302,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410630303,
+    "m_enemy_id": 410630303,
+    "m_character_id": 1300037
+  },
+  {
+    "id": 410630304,
+    "m_enemy_id": 410630304,
+    "m_character_id": 1300040
+  },
+  {
+    "id": 410630305,
+    "m_enemy_id": 410630305,
+    "m_character_id": 1300061
+  },
+  {
+    "id": 410630306,
+    "m_enemy_id": 410630306,
+    "m_character_id": 1300050
+  },
+  {
+    "id": 410630307,
+    "m_enemy_id": 410630307,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410630308,
+    "m_enemy_id": 410630308,
+    "m_character_id": 1300054
+  },
+  {
+    "id": 410630309,
+    "m_enemy_id": 410630309,
+    "m_character_id": 1300052
+  },
+  {
+    "id": 410630310,
+    "m_enemy_id": 410630310,
+    "m_character_id": 1300041
+  },
+  {
+    "id": 410630401,
+    "m_enemy_id": 410630401,
+    "m_character_id": 1300043
+  },
+  {
+    "id": 410630402,
+    "m_enemy_id": 410630402,
+    "m_character_id": 1300064
+  },
+  {
+    "id": 410630403,
+    "m_enemy_id": 410630403,
+    "m_character_id": 1300037
+  },
+  {
+    "id": 410630404,
+    "m_enemy_id": 410630404,
+    "m_character_id": 1300040
+  },
+  {
+    "id": 410630405,
+    "m_enemy_id": 410630405,
+    "m_character_id": 1300061
+  },
+  {
+    "id": 410630406,
+    "m_enemy_id": 410630406,
+    "m_character_id": 1300050
+  },
+  {
+    "id": 410630407,
+    "m_enemy_id": 410630407,
+    "m_character_id": 1300063
+  },
+  {
+    "id": 410630408,
+    "m_enemy_id": 410630408,
+    "m_character_id": 1300054
+  },
+  {
+    "id": 410630409,
+    "m_enemy_id": 410630409,
+    "m_character_id": 1300052
+  },
+  {
+    "id": 410630410,
+    "m_enemy_id": 410630410,
     "m_character_id": 1300041
   }
 ]
