@@ -610,6 +610,56 @@
     "is_notify": 0
   },
   {
+    "id": 300035,
+    "m_building_id": 300,
+    "skill_type": 3000,
+    "skill_level": 36,
+    "building_exp": 10,
+    "name": "装備点検：体力",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300036,
+    "m_building_id": 300,
+    "skill_type": 3000,
+    "skill_level": 37,
+    "building_exp": 10,
+    "name": "装備点検：体力",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300037,
+    "m_building_id": 300,
+    "skill_type": 3000,
+    "skill_level": 38,
+    "building_exp": 10,
+    "name": "装備点検：体力",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300038,
+    "m_building_id": 300,
+    "skill_type": 3000,
+    "skill_level": 39,
+    "building_exp": 10,
+    "name": "装備点検：体力",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300039,
+    "m_building_id": 300,
+    "skill_type": 3000,
+    "skill_level": 40,
+    "building_exp": 10,
+    "name": "装備点検：体力",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
     "id": 300100,
     "m_building_id": 300,
     "skill_type": 3001,
@@ -960,6 +1010,56 @@
     "is_notify": 0
   },
   {
+    "id": 300135,
+    "m_building_id": 300,
+    "skill_type": 3001,
+    "skill_level": 36,
+    "building_exp": 10,
+    "name": "装備点検：攻撃",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300136,
+    "m_building_id": 300,
+    "skill_type": 3001,
+    "skill_level": 37,
+    "building_exp": 10,
+    "name": "装備点検：攻撃",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300137,
+    "m_building_id": 300,
+    "skill_type": 3001,
+    "skill_level": 38,
+    "building_exp": 10,
+    "name": "装備点検：攻撃",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300138,
+    "m_building_id": 300,
+    "skill_type": 3001,
+    "skill_level": 39,
+    "building_exp": 10,
+    "name": "装備点検：攻撃",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300139,
+    "m_building_id": 300,
+    "skill_type": 3001,
+    "skill_level": 40,
+    "building_exp": 10,
+    "name": "装備点検：攻撃",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
     "id": 300200,
     "m_building_id": 300,
     "skill_type": 3002,
@@ -1304,6 +1404,56 @@
     "m_building_id": 300,
     "skill_type": 3002,
     "skill_level": 35,
+    "building_exp": 10,
+    "name": "装備点検：防御",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300235,
+    "m_building_id": 300,
+    "skill_type": 3002,
+    "skill_level": 36,
+    "building_exp": 10,
+    "name": "装備点検：防御",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300236,
+    "m_building_id": 300,
+    "skill_type": 3002,
+    "skill_level": 37,
+    "building_exp": 10,
+    "name": "装備点検：防御",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300237,
+    "m_building_id": 300,
+    "skill_type": 3002,
+    "skill_level": 38,
+    "building_exp": 10,
+    "name": "装備点検：防御",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300238,
+    "m_building_id": 300,
+    "skill_type": 3002,
+    "skill_level": 39,
+    "building_exp": 10,
+    "name": "装備点検：防御",
+    "is_hidden": 0,
+    "is_notify": 0
+  },
+  {
+    "id": 300239,
+    "m_building_id": 300,
+    "skill_type": 3002,
+    "skill_level": 40,
     "building_exp": 10,
     "name": "装備点検：防御",
     "is_hidden": 0,

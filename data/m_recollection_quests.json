@@ -100,6 +100,26 @@
     "display_order": 960
   },
   {
+    "id": 20001006,
+    "difficulty": 1,
+    "name": "福音の大厄災",
+    "recommended_power": 75729,
+    "stage_type": 2,
+    "stage_id": 1109001,
+    "stage_effect_no": 0,
+    "image_id": "2053001",
+    "bgm_id": "30000",
+    "m_fixed_party_id": 0,
+    "m_fixed_fort_id": 0,
+    "m_ally_id_1": 0,
+    "m_ally_id_2": 0,
+    "suggest_elements": "1;4",
+    "time_limit": 360,
+    "m_party_restriction_group_no": 0,
+    "ref_m_disaster_quest_id": 10370201,
+    "display_order": 950
+  },
+  {
     "id": 20002001,
     "difficulty": 2,
     "name": "氷河の厄災 ",
@@ -200,6 +220,26 @@
     "display_order": 960
   },
   {
+    "id": 20002006,
+    "difficulty": 2,
+    "name": "福音の大厄災",
+    "recommended_power": 115911,
+    "stage_type": 2,
+    "stage_id": 1209001,
+    "stage_effect_no": 101,
+    "image_id": "2053001",
+    "bgm_id": "30000",
+    "m_fixed_party_id": 0,
+    "m_fixed_fort_id": 0,
+    "m_ally_id_1": 0,
+    "m_ally_id_2": 0,
+    "suggest_elements": "1;4",
+    "time_limit": 360,
+    "m_party_restriction_group_no": 0,
+    "ref_m_disaster_quest_id": 10370201,
+    "display_order": 950
+  },
+  {
     "id": 20003001,
     "difficulty": 3,
     "name": "氷河の厄災 ",
@@ -298,5 +338,25 @@
     "m_party_restriction_group_no": 0,
     "ref_m_disaster_quest_id": 10270201,
     "display_order": 960
+  },
+  {
+    "id": 20003006,
+    "difficulty": 3,
+    "name": "福音の大厄災",
+    "recommended_power": 185985,
+    "stage_type": 2,
+    "stage_id": 1309001,
+    "stage_effect_no": 102,
+    "image_id": "2053001",
+    "bgm_id": "30000",
+    "m_fixed_party_id": 0,
+    "m_fixed_fort_id": 0,
+    "m_ally_id_1": 0,
+    "m_ally_id_2": 0,
+    "suggest_elements": "1;4",
+    "time_limit": 360,
+    "m_party_restriction_group_no": 0,
+    "ref_m_disaster_quest_id": 10370201,
+    "display_order": 950
   }
 ]

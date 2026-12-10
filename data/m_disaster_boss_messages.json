@@ -5,7 +5,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "熱波の厄災の討伐依頼が発行されています！"
+    "message": "熱波の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 1001,
@@ -53,7 +53,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "砕氷の厄災の討伐依頼が発行されています！"
+    "message": "砕氷の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 1101,
@@ -101,7 +101,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "砂嵐の厄災の討伐依頼が発行されています！"
+    "message": "砂嵐の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 1201,
@@ -149,7 +149,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "渦雷の厄災の討伐依頼が発行されています！"
+    "message": "渦雷の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 1301,
@@ -197,7 +197,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "情欲の厄災の討伐依頼が発行されています！"
+    "message": "情欲の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 1401,
@@ -237,7 +237,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "無気力の厄災の討伐依頼が発行されています！"
+    "message": "無気力の厄災の討伐依頼\nが発行されています！"
   },
   {
     "id": 1501,
@@ -317,7 +317,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "飢餓の厄災の討伐依頼が発行されています！"
+    "message": "飢餓の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 2101,
@@ -357,7 +357,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "天使の厄災の討伐依頼が発行されています！"
+    "message": "天使の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 2201,
@@ -397,7 +397,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "煉獄の厄災の討伐依頼が発行されています！"
+    "message": "煉獄の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 2301,
@@ -437,7 +437,7 @@
     "message_type": 1,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,
-    "message": "彗星の厄災の討伐依頼が発行されています！"
+    "message": "彗星の厄災の討伐依頼が\n発行されています！"
   },
   {
     "id": 2401,
@@ -466,6 +466,46 @@
   {
     "id": 2405,
     "m_disaster_boss_id": 2023301,
+    "message_type": 6,
+    "prefab_id": "DotNovelCharaIcon300201000",
+    "icon_face_type": 0,
+    "message": "特殊な個体が出現しています！"
+  },
+  {
+    "id": 2500,
+    "m_disaster_boss_id": 2053001,
+    "message_type": 1,
+    "prefab_id": "DotNovelCharaIcon300201000",
+    "icon_face_type": 0,
+    "message": "福音の大厄災の討伐依頼が\n発行されています！"
+  },
+  {
+    "id": 2501,
+    "m_disaster_boss_id": 2053001,
+    "message_type": 2,
+    "prefab_id": "DotNovelCharaIcon300201000",
+    "icon_face_type": 0,
+    "message": "神々しいのに不吉な……！"
+  },
+  {
+    "id": 2503,
+    "m_disaster_boss_id": 2053001,
+    "message_type": 4,
+    "prefab_id": "DotNovelCharaIcon300201000",
+    "icon_face_type": 0,
+    "message": "福音の大厄災、迎撃されました！"
+  },
+  {
+    "id": 2504,
+    "m_disaster_boss_id": 2053001,
+    "message_type": 5,
+    "prefab_id": "DotNovelCharaIcon300201000",
+    "icon_face_type": 0,
+    "message": "福音の大厄災、消滅しました…"
+  },
+  {
+    "id": 2505,
+    "m_disaster_boss_id": 2053001,
     "message_type": 6,
     "prefab_id": "DotNovelCharaIcon300201000",
     "icon_face_type": 0,

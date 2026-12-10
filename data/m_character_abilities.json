@@ -1870,5 +1870,53 @@
     "name": "酒豪の極み",
     "ability_no": 10234,
     "order": 3
+  },
+  {
+    "id": 130006501,
+    "m_character_id": 1300065,
+    "asset_id": "Ability_SpecialAssist_01",
+    "name": "スターライト・チアーズ",
+    "ability_no": 10235,
+    "order": 1
+  },
+  {
+    "id": 130006502,
+    "m_character_id": 1300065,
+    "asset_id": "Ability_Attack_01",
+    "name": "フレア・ユニゾン",
+    "ability_no": 10236,
+    "order": 2
+  },
+  {
+    "id": 130006503,
+    "m_character_id": 1300065,
+    "asset_id": "Ability_Impact_01",
+    "name": "アイドルの極光",
+    "ability_no": 10237,
+    "order": 3
+  },
+  {
+    "id": 130006601,
+    "m_character_id": 1300066,
+    "asset_id": "Ability_SpecialAttack_01",
+    "name": "サテライト・アンコール",
+    "ability_no": 10238,
+    "order": 1
+  },
+  {
+    "id": 130006602,
+    "m_character_id": 1300066,
+    "asset_id": "Ability_Attack_01",
+    "name": "アクア・シンフォニア",
+    "ability_no": 10239,
+    "order": 2
+  },
+  {
+    "id": 130006603,
+    "m_character_id": 1300066,
+    "asset_id": "Ability_Attack_01",
+    "name": "ネットアイドルの蒼光",
+    "ability_no": 10240,
+    "order": 3
   }
 ]

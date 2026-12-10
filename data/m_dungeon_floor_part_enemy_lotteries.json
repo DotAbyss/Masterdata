@@ -9344,6 +9344,982 @@
     "m_dungeon_floor_part_enemy_group_id": 13085010207
   },
   {
+    "id": 11091010001,
+    "lottery_id": 110910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091010201
+  },
+  {
+    "id": 11091010002,
+    "lottery_id": 110910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091010202
+  },
+  {
+    "id": 11091010003,
+    "lottery_id": 110910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091010203
+  },
+  {
+    "id": 11091010004,
+    "lottery_id": 110910100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091010204
+  },
+  {
+    "id": 11091010005,
+    "lottery_id": 110910100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091010205
+  },
+  {
+    "id": 11091010006,
+    "lottery_id": 110910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091010206
+  },
+  {
+    "id": 11091010007,
+    "lottery_id": 110910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091010207
+  },
+  {
+    "id": 11091020001,
+    "lottery_id": 110910200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091020201
+  },
+  {
+    "id": 11091020002,
+    "lottery_id": 110910200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091020202
+  },
+  {
+    "id": 11091020003,
+    "lottery_id": 110910200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091020203
+  },
+  {
+    "id": 11091020004,
+    "lottery_id": 110910200,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091020204
+  },
+  {
+    "id": 11091020005,
+    "lottery_id": 110910200,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091020205
+  },
+  {
+    "id": 11091020006,
+    "lottery_id": 110910200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091020206
+  },
+  {
+    "id": 11091020007,
+    "lottery_id": 110910200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11091020207
+  },
+  {
+    "id": 11092010001,
+    "lottery_id": 110920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092010201
+  },
+  {
+    "id": 11092010002,
+    "lottery_id": 110920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092010202
+  },
+  {
+    "id": 11092010003,
+    "lottery_id": 110920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092010203
+  },
+  {
+    "id": 11092010004,
+    "lottery_id": 110920100,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092010204
+  },
+  {
+    "id": 11092010005,
+    "lottery_id": 110920100,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092010205
+  },
+  {
+    "id": 11092010006,
+    "lottery_id": 110920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092010206
+  },
+  {
+    "id": 11092010007,
+    "lottery_id": 110920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092010207
+  },
+  {
+    "id": 11092020001,
+    "lottery_id": 110920200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092020201
+  },
+  {
+    "id": 11092020002,
+    "lottery_id": 110920200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092020202
+  },
+  {
+    "id": 11092020003,
+    "lottery_id": 110920200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092020203
+  },
+  {
+    "id": 11092020004,
+    "lottery_id": 110920200,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092020204
+  },
+  {
+    "id": 11092020005,
+    "lottery_id": 110920200,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11092020205
+  },
+  {
+    "id": 11093020001,
+    "lottery_id": 110930200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020201
+  },
+  {
+    "id": 11093020002,
+    "lottery_id": 110930200,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020202
+  },
+  {
+    "id": 11093020003,
+    "lottery_id": 110930200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020203
+  },
+  {
+    "id": 11093020004,
+    "lottery_id": 110930200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020204
+  },
+  {
+    "id": 11093020005,
+    "lottery_id": 110930200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020205
+  },
+  {
+    "id": 11093020006,
+    "lottery_id": 110930200,
+    "weight": 7,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020206
+  },
+  {
+    "id": 11093020007,
+    "lottery_id": 110930200,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020207
+  },
+  {
+    "id": 11093020008,
+    "lottery_id": 110930200,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11093020208
+  },
+  {
+    "id": 11094010001,
+    "lottery_id": 110940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094010201
+  },
+  {
+    "id": 11094010002,
+    "lottery_id": 110940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094010202
+  },
+  {
+    "id": 11094010003,
+    "lottery_id": 110940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094010203
+  },
+  {
+    "id": 11094010004,
+    "lottery_id": 110940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094010204
+  },
+  {
+    "id": 11094010005,
+    "lottery_id": 110940100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11094010205
+  },
+  {
+    "id": 11094010006,
+    "lottery_id": 110940100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11094010206
+  },
+  {
+    "id": 11094020001,
+    "lottery_id": 110940200,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094020201
+  },
+  {
+    "id": 11094020002,
+    "lottery_id": 110940200,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094020202
+  },
+  {
+    "id": 11094020003,
+    "lottery_id": 110940200,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094020203
+  },
+  {
+    "id": 11094020004,
+    "lottery_id": 110940200,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 11094020204
+  },
+  {
+    "id": 11094020005,
+    "lottery_id": 110940200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11094020205
+  },
+  {
+    "id": 11094020006,
+    "lottery_id": 110940200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11094020206
+  },
+  {
+    "id": 11095010001,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11095010201
+  },
+  {
+    "id": 11095010002,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11095010202
+  },
+  {
+    "id": 11095010003,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11095010203
+  },
+  {
+    "id": 11095010004,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11095010204
+  },
+  {
+    "id": 11095010005,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11095010205
+  },
+  {
+    "id": 11095010006,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 11095010206
+  },
+  {
+    "id": 11095010007,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 11095010207
+  },
+  {
+    "id": 11095010008,
+    "lottery_id": 110950100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 3,
+    "m_dungeon_floor_part_enemy_group_id": 11095010208
+  },
+  {
+    "id": 12091010001,
+    "lottery_id": 120910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12091010201
+  },
+  {
+    "id": 12091010002,
+    "lottery_id": 120910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12091010202
+  },
+  {
+    "id": 12091010003,
+    "lottery_id": 120910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12091010203
+  },
+  {
+    "id": 12091010004,
+    "lottery_id": 120910100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12091010204
+  },
+  {
+    "id": 12091010005,
+    "lottery_id": 120910100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12091010205
+  },
+  {
+    "id": 12091010006,
+    "lottery_id": 120910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12091010206
+  },
+  {
+    "id": 12091010007,
+    "lottery_id": 120910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12091010207
+  },
+  {
+    "id": 12092010001,
+    "lottery_id": 120920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12092010201
+  },
+  {
+    "id": 12092010002,
+    "lottery_id": 120920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12092010202
+  },
+  {
+    "id": 12092010003,
+    "lottery_id": 120920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12092010203
+  },
+  {
+    "id": 12092010004,
+    "lottery_id": 120920100,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12092010204
+  },
+  {
+    "id": 12092010005,
+    "lottery_id": 120920100,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12092010205
+  },
+  {
+    "id": 12093010001,
+    "lottery_id": 120930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010201
+  },
+  {
+    "id": 12093010002,
+    "lottery_id": 120930100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010202
+  },
+  {
+    "id": 12093010003,
+    "lottery_id": 120930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010203
+  },
+  {
+    "id": 12093010004,
+    "lottery_id": 120930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010204
+  },
+  {
+    "id": 12093010005,
+    "lottery_id": 120930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010205
+  },
+  {
+    "id": 12093010006,
+    "lottery_id": 120930100,
+    "weight": 7,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010206
+  },
+  {
+    "id": 12093010007,
+    "lottery_id": 120930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010207
+  },
+  {
+    "id": 12093010008,
+    "lottery_id": 120930100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12093010208
+  },
+  {
+    "id": 12094010001,
+    "lottery_id": 120940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 12094010201
+  },
+  {
+    "id": 12094010002,
+    "lottery_id": 120940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 12094010202
+  },
+  {
+    "id": 12094010003,
+    "lottery_id": 120940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 12094010203
+  },
+  {
+    "id": 12094010004,
+    "lottery_id": 120940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 12094010204
+  },
+  {
+    "id": 12094010005,
+    "lottery_id": 120940100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12094010205
+  },
+  {
+    "id": 12094010006,
+    "lottery_id": 120940100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12094010206
+  },
+  {
+    "id": 12095010001,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12095010201
+  },
+  {
+    "id": 12095010002,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12095010202
+  },
+  {
+    "id": 12095010003,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12095010203
+  },
+  {
+    "id": 12095010004,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12095010204
+  },
+  {
+    "id": 12095010005,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12095010205
+  },
+  {
+    "id": 12095010006,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 12095010206
+  },
+  {
+    "id": 12095010007,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 12095010207
+  },
+  {
+    "id": 12095010008,
+    "lottery_id": 120950100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 3,
+    "m_dungeon_floor_part_enemy_group_id": 12095010208
+  },
+  {
+    "id": 13091010001,
+    "lottery_id": 130910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13091010201
+  },
+  {
+    "id": 13091010002,
+    "lottery_id": 130910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13091010202
+  },
+  {
+    "id": 13091010003,
+    "lottery_id": 130910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13091010203
+  },
+  {
+    "id": 13091010004,
+    "lottery_id": 130910100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13091010204
+  },
+  {
+    "id": 13091010005,
+    "lottery_id": 130910100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13091010205
+  },
+  {
+    "id": 13091010006,
+    "lottery_id": 130910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13091010206
+  },
+  {
+    "id": 13091010007,
+    "lottery_id": 130910100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13091010207
+  },
+  {
+    "id": 13092010001,
+    "lottery_id": 130920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13092010201
+  },
+  {
+    "id": 13092010002,
+    "lottery_id": 130920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13092010202
+  },
+  {
+    "id": 13092010003,
+    "lottery_id": 130920100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13092010203
+  },
+  {
+    "id": 13092010004,
+    "lottery_id": 130920100,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13092010204
+  },
+  {
+    "id": 13092010005,
+    "lottery_id": 130920100,
+    "weight": 15,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13092010205
+  },
+  {
+    "id": 13093010001,
+    "lottery_id": 130930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010201
+  },
+  {
+    "id": 13093010002,
+    "lottery_id": 130930100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010202
+  },
+  {
+    "id": 13093010003,
+    "lottery_id": 130930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010203
+  },
+  {
+    "id": 13093010004,
+    "lottery_id": 130930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010204
+  },
+  {
+    "id": 13093010005,
+    "lottery_id": 130930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010205
+  },
+  {
+    "id": 13093010006,
+    "lottery_id": 130930100,
+    "weight": 7,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010206
+  },
+  {
+    "id": 13093010007,
+    "lottery_id": 130930100,
+    "weight": 10,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010207
+  },
+  {
+    "id": 13093010008,
+    "lottery_id": 130930100,
+    "weight": 5,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13093010208
+  },
+  {
+    "id": 13094010001,
+    "lottery_id": 130940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 13094010201
+  },
+  {
+    "id": 13094010002,
+    "lottery_id": 130940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 13094010202
+  },
+  {
+    "id": 13094010003,
+    "lottery_id": 130940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 13094010203
+  },
+  {
+    "id": 13094010004,
+    "lottery_id": 130940100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 13094010204
+  },
+  {
+    "id": 13094010005,
+    "lottery_id": 130940100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13094010205
+  },
+  {
+    "id": 13094010006,
+    "lottery_id": 130940100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13094010206
+  },
+  {
+    "id": 13095010001,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13095010201
+  },
+  {
+    "id": 13095010002,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13095010202
+  },
+  {
+    "id": 13095010003,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13095010203
+  },
+  {
+    "id": 13095010004,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13095010204
+  },
+  {
+    "id": 13095010005,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13095010205
+  },
+  {
+    "id": 13095010006,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 13095010206
+  },
+  {
+    "id": 13095010007,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 13095010207
+  },
+  {
+    "id": 13095010008,
+    "lottery_id": 130950100,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 3,
+    "m_dungeon_floor_part_enemy_group_id": 13095010208
+  },
+  {
     "id": 16001020001,
     "lottery_id": 160010200,
     "weight": 1000,
@@ -15662,6 +16638,518 @@
     "appearance_type": 0,
     "guarantee_type": 0,
     "m_dungeon_floor_part_enemy_group_id": 16016320208
+  },
+  {
+    "id": 16007260001,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16007260201
+  },
+  {
+    "id": 16007260002,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16007260202
+  },
+  {
+    "id": 16007260003,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16007260203
+  },
+  {
+    "id": 16007260004,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16007260204
+  },
+  {
+    "id": 16007260005,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007260205
+  },
+  {
+    "id": 16007260006,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007260206
+  },
+  {
+    "id": 16007260007,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007260207
+  },
+  {
+    "id": 16007260008,
+    "lottery_id": 160072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007260208
+  },
+  {
+    "id": 16007270001,
+    "lottery_id": 160072700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007270201
+  },
+  {
+    "id": 16007270002,
+    "lottery_id": 160072700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007270202
+  },
+  {
+    "id": 16007270003,
+    "lottery_id": 160072700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007270203
+  },
+  {
+    "id": 16007270004,
+    "lottery_id": 160072700,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007270204
+  },
+  {
+    "id": 16007270005,
+    "lottery_id": 160072700,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007270205
+  },
+  {
+    "id": 16007270006,
+    "lottery_id": 160072700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007270206
+  },
+  {
+    "id": 16007270007,
+    "lottery_id": 160072700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16007270207
+  },
+  {
+    "id": 16007270008,
+    "lottery_id": 160072700,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16007270208
+  },
+  {
+    "id": 16010260001,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16010260201
+  },
+  {
+    "id": 16010260002,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16010260202
+  },
+  {
+    "id": 16010260003,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16010260203
+  },
+  {
+    "id": 16010260004,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16010260204
+  },
+  {
+    "id": 16010260005,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010260205
+  },
+  {
+    "id": 16010260006,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010260206
+  },
+  {
+    "id": 16010260007,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010260207
+  },
+  {
+    "id": 16010260008,
+    "lottery_id": 160102600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010260208
+  },
+  {
+    "id": 16010270001,
+    "lottery_id": 160102700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010270201
+  },
+  {
+    "id": 16010270002,
+    "lottery_id": 160102700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010270202
+  },
+  {
+    "id": 16010270003,
+    "lottery_id": 160102700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010270203
+  },
+  {
+    "id": 16010270004,
+    "lottery_id": 160102700,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010270204
+  },
+  {
+    "id": 16010270005,
+    "lottery_id": 160102700,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010270205
+  },
+  {
+    "id": 16010270006,
+    "lottery_id": 160102700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010270206
+  },
+  {
+    "id": 16010270007,
+    "lottery_id": 160102700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16010270207
+  },
+  {
+    "id": 16010270008,
+    "lottery_id": 160102700,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16010270208
+  },
+  {
+    "id": 16013260001,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16013260201
+  },
+  {
+    "id": 16013260002,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16013260202
+  },
+  {
+    "id": 16013260003,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16013260203
+  },
+  {
+    "id": 16013260004,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16013260204
+  },
+  {
+    "id": 16013260005,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013260205
+  },
+  {
+    "id": 16013260006,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013260206
+  },
+  {
+    "id": 16013260007,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013260207
+  },
+  {
+    "id": 16013260008,
+    "lottery_id": 160132600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013260208
+  },
+  {
+    "id": 16013270001,
+    "lottery_id": 160132700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013270201
+  },
+  {
+    "id": 16013270002,
+    "lottery_id": 160132700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013270202
+  },
+  {
+    "id": 16013270003,
+    "lottery_id": 160132700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013270203
+  },
+  {
+    "id": 16013270004,
+    "lottery_id": 160132700,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013270204
+  },
+  {
+    "id": 16013270005,
+    "lottery_id": 160132700,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013270205
+  },
+  {
+    "id": 16013270006,
+    "lottery_id": 160132700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013270206
+  },
+  {
+    "id": 16013270007,
+    "lottery_id": 160132700,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16013270207
+  },
+  {
+    "id": 16013270008,
+    "lottery_id": 160132700,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16013270208
+  },
+  {
+    "id": 16016350001,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16016350201
+  },
+  {
+    "id": 16016350002,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16016350202
+  },
+  {
+    "id": 16016350003,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 2,
+    "m_dungeon_floor_part_enemy_group_id": 16016350203
+  },
+  {
+    "id": 16016350004,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16016350204
+  },
+  {
+    "id": 16016350005,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016350205
+  },
+  {
+    "id": 16016350006,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016350206
+  },
+  {
+    "id": 16016350007,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016350207
+  },
+  {
+    "id": 16016350008,
+    "lottery_id": 160163500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016350208
+  },
+  {
+    "id": 16016360001,
+    "lottery_id": 160163600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016360201
+  },
+  {
+    "id": 16016360002,
+    "lottery_id": 160163600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016360202
+  },
+  {
+    "id": 16016360003,
+    "lottery_id": 160163600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016360203
+  },
+  {
+    "id": 16016360004,
+    "lottery_id": 160163600,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016360204
+  },
+  {
+    "id": 16016360005,
+    "lottery_id": 160163600,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016360205
+  },
+  {
+    "id": 16016360006,
+    "lottery_id": 160163600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016360206
+  },
+  {
+    "id": 16016360007,
+    "lottery_id": 160163600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 16016360207
+  },
+  {
+    "id": 16016360008,
+    "lottery_id": 160163600,
+    "weight": 1000,
+    "appearance_type": 1,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 16016360208
   },
   {
     "id": 21000010001,
@@ -24726,6 +26214,1062 @@
     "appearance_type": 0,
     "guarantee_type": 0,
     "m_dungeon_floor_part_enemy_group_id": 43006340208
+  },
+  {
+    "id": 43007110001,
+    "lottery_id": 430071100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007110201
+  },
+  {
+    "id": 43007110002,
+    "lottery_id": 430071100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 43007110202
+  },
+  {
+    "id": 43007110003,
+    "lottery_id": 430071100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007110203
+  },
+  {
+    "id": 43007110004,
+    "lottery_id": 430071100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007110204
+  },
+  {
+    "id": 43007110005,
+    "lottery_id": 430071100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007110205
+  },
+  {
+    "id": 43007110006,
+    "lottery_id": 430071100,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007110206
+  },
+  {
+    "id": 43007110007,
+    "lottery_id": 430071100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007110207
+  },
+  {
+    "id": 43007120001,
+    "lottery_id": 430071200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120201
+  },
+  {
+    "id": 43007120002,
+    "lottery_id": 430071200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120202
+  },
+  {
+    "id": 43007120003,
+    "lottery_id": 430071200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120203
+  },
+  {
+    "id": 43007120004,
+    "lottery_id": 430071200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120204
+  },
+  {
+    "id": 43007120005,
+    "lottery_id": 430071200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120205
+  },
+  {
+    "id": 43007120006,
+    "lottery_id": 430071200,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120206
+  },
+  {
+    "id": 43007120007,
+    "lottery_id": 430071200,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120207
+  },
+  {
+    "id": 43007120008,
+    "lottery_id": 430071200,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120208
+  },
+  {
+    "id": 43007120009,
+    "lottery_id": 430071200,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007120209
+  },
+  {
+    "id": 43007130001,
+    "lottery_id": 430071300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007130201
+  },
+  {
+    "id": 43007130002,
+    "lottery_id": 430071300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 1,
+    "m_dungeon_floor_part_enemy_group_id": 43007130202
+  },
+  {
+    "id": 43007130003,
+    "lottery_id": 430071300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007130203
+  },
+  {
+    "id": 43007130004,
+    "lottery_id": 430071300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007130204
+  },
+  {
+    "id": 43007130005,
+    "lottery_id": 430071300,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007130205
+  },
+  {
+    "id": 43007130006,
+    "lottery_id": 430071300,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007130206
+  },
+  {
+    "id": 43007130007,
+    "lottery_id": 430071300,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007130207
+  },
+  {
+    "id": 43007130008,
+    "lottery_id": 430071300,
+    "weight": 2000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007130208
+  },
+  {
+    "id": 43007210001,
+    "lottery_id": 430072100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210201
+  },
+  {
+    "id": 43007210002,
+    "lottery_id": 430072100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210202
+  },
+  {
+    "id": 43007210003,
+    "lottery_id": 430072100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210203
+  },
+  {
+    "id": 43007210004,
+    "lottery_id": 430072100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210204
+  },
+  {
+    "id": 43007210005,
+    "lottery_id": 430072100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210205
+  },
+  {
+    "id": 43007210006,
+    "lottery_id": 430072100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210206
+  },
+  {
+    "id": 43007210007,
+    "lottery_id": 430072100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210207
+  },
+  {
+    "id": 43007210008,
+    "lottery_id": 430072100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007210208
+  },
+  {
+    "id": 43007220001,
+    "lottery_id": 430072200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220201
+  },
+  {
+    "id": 43007220002,
+    "lottery_id": 430072200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220202
+  },
+  {
+    "id": 43007220003,
+    "lottery_id": 430072200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220203
+  },
+  {
+    "id": 43007220004,
+    "lottery_id": 430072200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220204
+  },
+  {
+    "id": 43007220005,
+    "lottery_id": 430072200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220205
+  },
+  {
+    "id": 43007220006,
+    "lottery_id": 430072200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220206
+  },
+  {
+    "id": 43007220007,
+    "lottery_id": 430072200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220207
+  },
+  {
+    "id": 43007220008,
+    "lottery_id": 430072200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220208
+  },
+  {
+    "id": 43007220009,
+    "lottery_id": 430072200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007220209
+  },
+  {
+    "id": 43007230001,
+    "lottery_id": 430072300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230201
+  },
+  {
+    "id": 43007230002,
+    "lottery_id": 430072300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230202
+  },
+  {
+    "id": 43007230003,
+    "lottery_id": 430072300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230203
+  },
+  {
+    "id": 43007230004,
+    "lottery_id": 430072300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230204
+  },
+  {
+    "id": 43007230005,
+    "lottery_id": 430072300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230205
+  },
+  {
+    "id": 43007230006,
+    "lottery_id": 430072300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230206
+  },
+  {
+    "id": 43007230007,
+    "lottery_id": 430072300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230207
+  },
+  {
+    "id": 43007230008,
+    "lottery_id": 430072300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230208
+  },
+  {
+    "id": 43007230009,
+    "lottery_id": 430072300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007230209
+  },
+  {
+    "id": 43007310001,
+    "lottery_id": 430073100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310201
+  },
+  {
+    "id": 43007310002,
+    "lottery_id": 430073100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310202
+  },
+  {
+    "id": 43007310003,
+    "lottery_id": 430073100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310203
+  },
+  {
+    "id": 43007310004,
+    "lottery_id": 430073100,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310204
+  },
+  {
+    "id": 43007310005,
+    "lottery_id": 430073100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310205
+  },
+  {
+    "id": 43007310006,
+    "lottery_id": 430073100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310206
+  },
+  {
+    "id": 43007310007,
+    "lottery_id": 430073100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310207
+  },
+  {
+    "id": 43007310008,
+    "lottery_id": 430073100,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007310208
+  },
+  {
+    "id": 43007320001,
+    "lottery_id": 430073200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320201
+  },
+  {
+    "id": 43007320002,
+    "lottery_id": 430073200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320202
+  },
+  {
+    "id": 43007320003,
+    "lottery_id": 430073200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320203
+  },
+  {
+    "id": 43007320004,
+    "lottery_id": 430073200,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320204
+  },
+  {
+    "id": 43007320005,
+    "lottery_id": 430073200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320205
+  },
+  {
+    "id": 43007320006,
+    "lottery_id": 430073200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320206
+  },
+  {
+    "id": 43007320007,
+    "lottery_id": 430073200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320207
+  },
+  {
+    "id": 43007320008,
+    "lottery_id": 430073200,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007320208
+  },
+  {
+    "id": 43007140001,
+    "lottery_id": 430071400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140201
+  },
+  {
+    "id": 43007140002,
+    "lottery_id": 430071400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140202
+  },
+  {
+    "id": 43007140003,
+    "lottery_id": 430071400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140203
+  },
+  {
+    "id": 43007140004,
+    "lottery_id": 430071400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140204
+  },
+  {
+    "id": 43007140005,
+    "lottery_id": 430071400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140205
+  },
+  {
+    "id": 43007140006,
+    "lottery_id": 430071400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140206
+  },
+  {
+    "id": 43007140007,
+    "lottery_id": 430071400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140207
+  },
+  {
+    "id": 43007140008,
+    "lottery_id": 430071400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007140208
+  },
+  {
+    "id": 43007150001,
+    "lottery_id": 430071500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150201
+  },
+  {
+    "id": 43007150002,
+    "lottery_id": 430071500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150202
+  },
+  {
+    "id": 43007150003,
+    "lottery_id": 430071500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150203
+  },
+  {
+    "id": 43007150004,
+    "lottery_id": 430071500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150204
+  },
+  {
+    "id": 43007150005,
+    "lottery_id": 430071500,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150205
+  },
+  {
+    "id": 43007150006,
+    "lottery_id": 430071500,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150206
+  },
+  {
+    "id": 43007150007,
+    "lottery_id": 430071500,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150207
+  },
+  {
+    "id": 43007150008,
+    "lottery_id": 430071500,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150208
+  },
+  {
+    "id": 43007150009,
+    "lottery_id": 430071500,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007150209
+  },
+  {
+    "id": 43007160001,
+    "lottery_id": 430071600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160201
+  },
+  {
+    "id": 43007160002,
+    "lottery_id": 430071600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160202
+  },
+  {
+    "id": 43007160003,
+    "lottery_id": 430071600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160203
+  },
+  {
+    "id": 43007160004,
+    "lottery_id": 430071600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160204
+  },
+  {
+    "id": 43007160005,
+    "lottery_id": 430071600,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160205
+  },
+  {
+    "id": 43007160006,
+    "lottery_id": 430071600,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160206
+  },
+  {
+    "id": 43007160007,
+    "lottery_id": 430071600,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160207
+  },
+  {
+    "id": 43007160008,
+    "lottery_id": 430071600,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007160208
+  },
+  {
+    "id": 43007240001,
+    "lottery_id": 430072400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240201
+  },
+  {
+    "id": 43007240002,
+    "lottery_id": 430072400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240202
+  },
+  {
+    "id": 43007240003,
+    "lottery_id": 430072400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240203
+  },
+  {
+    "id": 43007240004,
+    "lottery_id": 430072400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240204
+  },
+  {
+    "id": 43007240005,
+    "lottery_id": 430072400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240205
+  },
+  {
+    "id": 43007240006,
+    "lottery_id": 430072400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240206
+  },
+  {
+    "id": 43007240007,
+    "lottery_id": 430072400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240207
+  },
+  {
+    "id": 43007240008,
+    "lottery_id": 430072400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007240208
+  },
+  {
+    "id": 43007250001,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250201
+  },
+  {
+    "id": 43007250002,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250202
+  },
+  {
+    "id": 43007250003,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250203
+  },
+  {
+    "id": 43007250004,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250204
+  },
+  {
+    "id": 43007250005,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250205
+  },
+  {
+    "id": 43007250006,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250206
+  },
+  {
+    "id": 43007250007,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250207
+  },
+  {
+    "id": 43007250008,
+    "lottery_id": 430072500,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007250208
+  },
+  {
+    "id": 43007260001,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260201
+  },
+  {
+    "id": 43007260002,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260202
+  },
+  {
+    "id": 43007260003,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260203
+  },
+  {
+    "id": 43007260004,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260204
+  },
+  {
+    "id": 43007260005,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260205
+  },
+  {
+    "id": 43007260006,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260206
+  },
+  {
+    "id": 43007260007,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260207
+  },
+  {
+    "id": 43007260008,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260208
+  },
+  {
+    "id": 43007260009,
+    "lottery_id": 430072600,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007260209
+  },
+  {
+    "id": 43007330001,
+    "lottery_id": 430073300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330201
+  },
+  {
+    "id": 43007330002,
+    "lottery_id": 430073300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330202
+  },
+  {
+    "id": 43007330003,
+    "lottery_id": 430073300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330203
+  },
+  {
+    "id": 43007330004,
+    "lottery_id": 430073300,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330204
+  },
+  {
+    "id": 43007330005,
+    "lottery_id": 430073300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330205
+  },
+  {
+    "id": 43007330006,
+    "lottery_id": 430073300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330206
+  },
+  {
+    "id": 43007330007,
+    "lottery_id": 430073300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330207
+  },
+  {
+    "id": 43007330008,
+    "lottery_id": 430073300,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007330208
+  },
+  {
+    "id": 43007340001,
+    "lottery_id": 430073400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340201
+  },
+  {
+    "id": 43007340002,
+    "lottery_id": 430073400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340202
+  },
+  {
+    "id": 43007340003,
+    "lottery_id": 430073400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340203
+  },
+  {
+    "id": 43007340004,
+    "lottery_id": 430073400,
+    "weight": 1000,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340204
+  },
+  {
+    "id": 43007340005,
+    "lottery_id": 430073400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340205
+  },
+  {
+    "id": 43007340006,
+    "lottery_id": 430073400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340206
+  },
+  {
+    "id": 43007340007,
+    "lottery_id": 430073400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340207
+  },
+  {
+    "id": 43007340008,
+    "lottery_id": 430073400,
+    "weight": 500,
+    "appearance_type": 0,
+    "guarantee_type": 0,
+    "m_dungeon_floor_part_enemy_group_id": 43007340208
   },
   {
     "id": 45001010001,

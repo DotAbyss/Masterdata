@@ -286,5 +286,41 @@
     "recommended_power": 67860,
     "drop_per_chara_exp": 0,
     "explore_reward_group_id": 24
+  },
+  {
+    "id": 25,
+    "level": 25,
+    "require_point": 1170,
+    "item_rank": 18,
+    "max_equipment_rank": 4,
+    "encounter_quest_slot_count": 12,
+    "enemy_level": 66,
+    "recommended_power": 67860,
+    "drop_per_chara_exp": 0,
+    "explore_reward_group_id": 25
+  },
+  {
+    "id": 26,
+    "level": 26,
+    "require_point": 1220,
+    "item_rank": 18,
+    "max_equipment_rank": 4,
+    "encounter_quest_slot_count": 12,
+    "enemy_level": 67,
+    "recommended_power": 67860,
+    "drop_per_chara_exp": 0,
+    "explore_reward_group_id": 26
+  },
+  {
+    "id": 27,
+    "level": 27,
+    "require_point": 1270,
+    "item_rank": 18,
+    "max_equipment_rank": 4,
+    "encounter_quest_slot_count": 12,
+    "enemy_level": 68,
+    "recommended_power": 67860,
+    "drop_per_chara_exp": 0,
+    "explore_reward_group_id": 27
   }
 ]

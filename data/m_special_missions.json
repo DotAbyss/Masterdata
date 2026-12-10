@@ -37,5 +37,18 @@
     "bg_name": "abg11000b",
     "logo_id": 1200004,
     "display_order": 100
+  },
+  {
+    "id": 104,
+    "name": "ハフバ記念\n特別ミッション",
+    "category": 3,
+    "start_at": "2026-12-11 05:00:00",
+    "end_at": "2027-01-08 11:59:59",
+    "valid_day": 0,
+    "complete_m_mission_reward_group_id": 70371,
+    "m_character_skins_id": 130005601,
+    "bg_name": "abg11000b",
+    "logo_id": 1200005,
+    "display_order": 200
   }
 ]

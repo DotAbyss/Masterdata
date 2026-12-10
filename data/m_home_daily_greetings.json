@@ -2151,6 +2151,60 @@
     "direction_type": 0
   },
   {
+    "id": 130006501,
+    "m_character_id": 1300065,
+    "intimacy_level": 1,
+    "m_novel_home_id": 11180100001,
+    "m_home_greeting_position_id": 9,
+    "m_home_greeting_reward_group_id": 15,
+    "direction_type": 0
+  },
+  {
+    "id": 130006502,
+    "m_character_id": 1300065,
+    "intimacy_level": 5,
+    "m_novel_home_id": 11180100002,
+    "m_home_greeting_position_id": 1,
+    "m_home_greeting_reward_group_id": 20,
+    "direction_type": 0
+  },
+  {
+    "id": 130006503,
+    "m_character_id": 1300065,
+    "intimacy_level": 15,
+    "m_novel_home_id": 11180100003,
+    "m_home_greeting_position_id": 7,
+    "m_home_greeting_reward_group_id": 2,
+    "direction_type": 0
+  },
+  {
+    "id": 130006601,
+    "m_character_id": 1300066,
+    "intimacy_level": 1,
+    "m_novel_home_id": 11190100001,
+    "m_home_greeting_position_id": 2,
+    "m_home_greeting_reward_group_id": 13,
+    "direction_type": 0
+  },
+  {
+    "id": 130006602,
+    "m_character_id": 1300066,
+    "intimacy_level": 5,
+    "m_novel_home_id": 11190100002,
+    "m_home_greeting_position_id": 1,
+    "m_home_greeting_reward_group_id": 19,
+    "direction_type": 0
+  },
+  {
+    "id": 130006603,
+    "m_character_id": 1300066,
+    "intimacy_level": 15,
+    "m_novel_home_id": 11190100003,
+    "m_home_greeting_position_id": 7,
+    "m_home_greeting_reward_group_id": 2,
+    "direction_type": 0
+  },
+  {
     "id": 147,
     "m_character_id": 1200001,
     "intimacy_level": 0,
@@ -3044,6 +3098,24 @@
   {
     "id": 130006400,
     "m_character_id": 1300064,
+    "intimacy_level": 0,
+    "m_novel_home_id": 0,
+    "m_home_greeting_position_id": 0,
+    "m_home_greeting_reward_group_id": 1,
+    "direction_type": 0
+  },
+  {
+    "id": 130006500,
+    "m_character_id": 1300065,
+    "intimacy_level": 0,
+    "m_novel_home_id": 0,
+    "m_home_greeting_position_id": 0,
+    "m_home_greeting_reward_group_id": 1,
+    "direction_type": 0
+  },
+  {
+    "id": 130006600,
+    "m_character_id": 1300066,
     "intimacy_level": 0,
     "m_novel_home_id": 0,
     "m_home_greeting_position_id": 0,

@@ -30,6 +30,11 @@
     "m_event_currency_id": 3005
   },
   {
+    "id": 300007,
+    "m_event_id": 300007,
+    "m_event_currency_id": 3006
+  },
+  {
     "id": 5000010,
     "m_event_id": 500001,
     "m_event_currency_id": 5000
@@ -158,5 +163,10 @@
     "id": 1200001,
     "m_event_id": 1200001,
     "m_event_currency_id": 10000
+  },
+  {
+    "id": 1300001,
+    "m_event_id": 1300001,
+    "m_event_currency_id": 11000
   }
 ]

@@ -42,6 +42,13 @@
     "bg_asset_id": "abg11500a"
   },
   {
+    "id": 30000701,
+    "m_event_id": 300007,
+    "tips_asset_id": "1020008",
+    "logo_asset_id": "1020008",
+    "bg_asset_id": "abg21200b"
+  },
+  {
     "id": 50000101,
     "m_event_id": 500001,
     "tips_asset_id": "1030002",
@@ -271,5 +278,12 @@
     "tips_asset_id": "1092001",
     "logo_asset_id": "1092001",
     "bg_asset_id": "abg16000a"
+  },
+  {
+    "id": 130000101,
+    "m_event_id": 1300001,
+    "tips_asset_id": "1093001",
+    "logo_asset_id": "1093001",
+    "bg_asset_id": "Functionbg019"
   }
 ]

@@ -502,5 +502,68 @@
     "content_type": 30,
     "content_id": 180001,
     "amount": 31
+  },
+  {
+    "id": 25000,
+    "group_id": 25,
+    "content_type": 110,
+    "content_id": 0,
+    "amount": 1219
+  },
+  {
+    "id": 25001,
+    "group_id": 25,
+    "content_type": 50,
+    "content_id": 0,
+    "amount": 976
+  },
+  {
+    "id": 25002,
+    "group_id": 25,
+    "content_type": 30,
+    "content_id": 180001,
+    "amount": 31
+  },
+  {
+    "id": 26000,
+    "group_id": 26,
+    "content_type": 110,
+    "content_id": 0,
+    "amount": 1268
+  },
+  {
+    "id": 26001,
+    "group_id": 26,
+    "content_type": 50,
+    "content_id": 0,
+    "amount": 1015
+  },
+  {
+    "id": 26002,
+    "group_id": 26,
+    "content_type": 30,
+    "content_id": 180001,
+    "amount": 31
+  },
+  {
+    "id": 27000,
+    "group_id": 27,
+    "content_type": 110,
+    "content_id": 0,
+    "amount": 1319
+  },
+  {
+    "id": 27001,
+    "group_id": 27,
+    "content_type": 50,
+    "content_id": 0,
+    "amount": 1056
+  },
+  {
+    "id": 27002,
+    "group_id": 27,
+    "content_type": 30,
+    "content_id": 180001,
+    "amount": 31
   }
 ]

@@ -192,6 +192,30 @@
     "m_idle_exploration_power_bonus_id": 24
   },
   {
+    "id": 1009,
+    "m_idle_exploration_map_area_id": 109,
+    "difficulty": 1,
+    "m_idle_exploration_drop_rule_id": 100910,
+    "m_idle_exploration_encounter_rule_id": 9,
+    "m_idle_exploration_power_bonus_id": 25
+  },
+  {
+    "id": 2009,
+    "m_idle_exploration_map_area_id": 109,
+    "difficulty": 2,
+    "m_idle_exploration_drop_rule_id": 100910,
+    "m_idle_exploration_encounter_rule_id": 9,
+    "m_idle_exploration_power_bonus_id": 26
+  },
+  {
+    "id": 3009,
+    "m_idle_exploration_map_area_id": 109,
+    "difficulty": 3,
+    "m_idle_exploration_drop_rule_id": 100910,
+    "m_idle_exploration_encounter_rule_id": 9,
+    "m_idle_exploration_power_bonus_id": 27
+  },
+  {
     "id": 7001,
     "m_idle_exploration_map_area_id": 701,
     "difficulty": 1,

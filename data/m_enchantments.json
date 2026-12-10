@@ -1594,5 +1594,754 @@
     "enchantment_ability_no": 105101,
     "display_order": 1,
     "is_unique": 1
+  },
+  {
+    "id": 248,
+    "enchantment_no": 1052,
+    "enchantment_ability_no": 105201,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 249,
+    "enchantment_no": 1052,
+    "enchantment_ability_no": 105202,
+    "display_order": 2,
+    "is_unique": 1
+  },
+  {
+    "id": 251,
+    "enchantment_no": 301,
+    "enchantment_ability_no": 30101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 252,
+    "enchantment_no": 302,
+    "enchantment_ability_no": 30102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 253,
+    "enchantment_no": 303,
+    "enchantment_ability_no": 30103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 254,
+    "enchantment_no": 311,
+    "enchantment_ability_no": 31101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 255,
+    "enchantment_no": 312,
+    "enchantment_ability_no": 31102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 256,
+    "enchantment_no": 313,
+    "enchantment_ability_no": 31103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 257,
+    "enchantment_no": 321,
+    "enchantment_ability_no": 32101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 258,
+    "enchantment_no": 322,
+    "enchantment_ability_no": 32102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 259,
+    "enchantment_no": 323,
+    "enchantment_ability_no": 32103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 260,
+    "enchantment_no": 331,
+    "enchantment_ability_no": 33101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 261,
+    "enchantment_no": 332,
+    "enchantment_ability_no": 33102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 262,
+    "enchantment_no": 333,
+    "enchantment_ability_no": 33103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 263,
+    "enchantment_no": 341,
+    "enchantment_ability_no": 34101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 264,
+    "enchantment_no": 342,
+    "enchantment_ability_no": 34102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 265,
+    "enchantment_no": 343,
+    "enchantment_ability_no": 34103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 266,
+    "enchantment_no": 351,
+    "enchantment_ability_no": 35101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 267,
+    "enchantment_no": 352,
+    "enchantment_ability_no": 35102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 268,
+    "enchantment_no": 353,
+    "enchantment_ability_no": 35103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 269,
+    "enchantment_no": 361,
+    "enchantment_ability_no": 36101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 270,
+    "enchantment_no": 362,
+    "enchantment_ability_no": 36102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 271,
+    "enchantment_no": 363,
+    "enchantment_ability_no": 36103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 272,
+    "enchantment_no": 371,
+    "enchantment_ability_no": 37101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 273,
+    "enchantment_no": 372,
+    "enchantment_ability_no": 37102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 274,
+    "enchantment_no": 373,
+    "enchantment_ability_no": 37103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 275,
+    "enchantment_no": 381,
+    "enchantment_ability_no": 38101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 276,
+    "enchantment_no": 382,
+    "enchantment_ability_no": 38102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 277,
+    "enchantment_no": 383,
+    "enchantment_ability_no": 38103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 278,
+    "enchantment_no": 391,
+    "enchantment_ability_no": 39101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 279,
+    "enchantment_no": 392,
+    "enchantment_ability_no": 39102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 280,
+    "enchantment_no": 393,
+    "enchantment_ability_no": 39103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 281,
+    "enchantment_no": 401,
+    "enchantment_ability_no": 40101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 282,
+    "enchantment_no": 402,
+    "enchantment_ability_no": 40102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 283,
+    "enchantment_no": 403,
+    "enchantment_ability_no": 40103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 284,
+    "enchantment_no": 411,
+    "enchantment_ability_no": 41101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 285,
+    "enchantment_no": 412,
+    "enchantment_ability_no": 41102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 286,
+    "enchantment_no": 413,
+    "enchantment_ability_no": 41103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 287,
+    "enchantment_no": 421,
+    "enchantment_ability_no": 42101,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 288,
+    "enchantment_no": 422,
+    "enchantment_ability_no": 42102,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 289,
+    "enchantment_no": 423,
+    "enchantment_ability_no": 42103,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 290,
+    "enchantment_no": 431,
+    "enchantment_ability_no": 43101,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 291,
+    "enchantment_no": 432,
+    "enchantment_ability_no": 43102,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 292,
+    "enchantment_no": 433,
+    "enchantment_ability_no": 43103,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 293,
+    "enchantment_no": 441,
+    "enchantment_ability_no": 44101,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 294,
+    "enchantment_no": 442,
+    "enchantment_ability_no": 44102,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 295,
+    "enchantment_no": 443,
+    "enchantment_ability_no": 44103,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 296,
+    "enchantment_no": 451,
+    "enchantment_ability_no": 45101,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 297,
+    "enchantment_no": 452,
+    "enchantment_ability_no": 45102,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 298,
+    "enchantment_no": 453,
+    "enchantment_ability_no": 45103,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 299,
+    "enchantment_no": 461,
+    "enchantment_ability_no": 46101,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 300,
+    "enchantment_no": 462,
+    "enchantment_ability_no": 46102,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 301,
+    "enchantment_no": 463,
+    "enchantment_ability_no": 46103,
+    "display_order": 1,
+    "is_unique": 1
+  },
+  {
+    "id": 303,
+    "enchantment_no": 100001,
+    "enchantment_ability_no": 10101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 304,
+    "enchantment_no": 100001,
+    "enchantment_ability_no": 161001,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 305,
+    "enchantment_no": 100002,
+    "enchantment_ability_no": 10102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 306,
+    "enchantment_no": 100002,
+    "enchantment_ability_no": 161002,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 307,
+    "enchantment_no": 100003,
+    "enchantment_ability_no": 10103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 308,
+    "enchantment_no": 100003,
+    "enchantment_ability_no": 161003,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 309,
+    "enchantment_no": 100011,
+    "enchantment_ability_no": 13101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 310,
+    "enchantment_no": 100011,
+    "enchantment_ability_no": 160501,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 311,
+    "enchantment_no": 100012,
+    "enchantment_ability_no": 13102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 312,
+    "enchantment_no": 100012,
+    "enchantment_ability_no": 160502,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 313,
+    "enchantment_no": 100013,
+    "enchantment_ability_no": 13103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 314,
+    "enchantment_no": 100013,
+    "enchantment_ability_no": 160503,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 315,
+    "enchantment_no": 100021,
+    "enchantment_ability_no": 11101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 316,
+    "enchantment_no": 100021,
+    "enchantment_ability_no": 130901,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 317,
+    "enchantment_no": 100022,
+    "enchantment_ability_no": 11102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 318,
+    "enchantment_no": 100022,
+    "enchantment_ability_no": 130902,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 319,
+    "enchantment_no": 100023,
+    "enchantment_ability_no": 11103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 320,
+    "enchantment_no": 100023,
+    "enchantment_ability_no": 130903,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 321,
+    "enchantment_no": 100031,
+    "enchantment_ability_no": 11101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 322,
+    "enchantment_no": 100031,
+    "enchantment_ability_no": 131701,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 323,
+    "enchantment_no": 100032,
+    "enchantment_ability_no": 11102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 324,
+    "enchantment_no": 100032,
+    "enchantment_ability_no": 131702,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 325,
+    "enchantment_no": 100033,
+    "enchantment_ability_no": 11103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 326,
+    "enchantment_no": 100033,
+    "enchantment_ability_no": 131703,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 327,
+    "enchantment_no": 100041,
+    "enchantment_ability_no": 11101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 328,
+    "enchantment_no": 100041,
+    "enchantment_ability_no": 131101,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 329,
+    "enchantment_no": 100042,
+    "enchantment_ability_no": 11102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 330,
+    "enchantment_no": 100042,
+    "enchantment_ability_no": 131102,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 331,
+    "enchantment_no": 100043,
+    "enchantment_ability_no": 11103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 332,
+    "enchantment_no": 100043,
+    "enchantment_ability_no": 131103,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 333,
+    "enchantment_no": 100051,
+    "enchantment_ability_no": 13101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 334,
+    "enchantment_no": 100051,
+    "enchantment_ability_no": 160101,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 335,
+    "enchantment_no": 100052,
+    "enchantment_ability_no": 13102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 336,
+    "enchantment_no": 100052,
+    "enchantment_ability_no": 160102,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 337,
+    "enchantment_no": 100053,
+    "enchantment_ability_no": 13103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 338,
+    "enchantment_no": 100053,
+    "enchantment_ability_no": 160103,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 339,
+    "enchantment_no": 100061,
+    "enchantment_ability_no": 10101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 340,
+    "enchantment_no": 100061,
+    "enchantment_ability_no": 130501,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 341,
+    "enchantment_no": 100062,
+    "enchantment_ability_no": 10102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 342,
+    "enchantment_no": 100062,
+    "enchantment_ability_no": 130502,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 343,
+    "enchantment_no": 100063,
+    "enchantment_ability_no": 10103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 344,
+    "enchantment_no": 100063,
+    "enchantment_ability_no": 130503,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 345,
+    "enchantment_no": 100071,
+    "enchantment_ability_no": 11101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 346,
+    "enchantment_no": 100071,
+    "enchantment_ability_no": 13101,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 347,
+    "enchantment_no": 100072,
+    "enchantment_ability_no": 11102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 348,
+    "enchantment_no": 100072,
+    "enchantment_ability_no": 13102,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 349,
+    "enchantment_no": 100073,
+    "enchantment_ability_no": 11103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 350,
+    "enchantment_no": 100073,
+    "enchantment_ability_no": 13103,
+    "display_order": 2,
+    "is_unique": 0
+  },
+  {
+    "id": 351,
+    "enchantment_no": 100081,
+    "enchantment_ability_no": 10101,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 352,
+    "enchantment_no": 100081,
+    "enchantment_ability_no": 42101,
+    "display_order": 2,
+    "is_unique": 1
+  },
+  {
+    "id": 353,
+    "enchantment_no": 100082,
+    "enchantment_ability_no": 10102,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 354,
+    "enchantment_no": 100082,
+    "enchantment_ability_no": 42102,
+    "display_order": 2,
+    "is_unique": 1
+  },
+  {
+    "id": 355,
+    "enchantment_no": 100083,
+    "enchantment_ability_no": 10103,
+    "display_order": 1,
+    "is_unique": 0
+  },
+  {
+    "id": 356,
+    "enchantment_no": 100083,
+    "enchantment_ability_no": 42103,
+    "display_order": 2,
+    "is_unique": 1
   }
 ]

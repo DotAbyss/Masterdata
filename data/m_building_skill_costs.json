@@ -1016,6 +1016,126 @@
     "require_amount": 60
   },
   {
+    "id": 3000350,
+    "m_building_skill_level_id": 300035,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50009,
+    "require_amount": 20
+  },
+  {
+    "id": 3000351,
+    "m_building_skill_level_id": 300035,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50008,
+    "require_amount": 40
+  },
+  {
+    "id": 3000352,
+    "m_building_skill_level_id": 300035,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50007,
+    "require_amount": 100
+  },
+  {
+    "id": 3000360,
+    "m_building_skill_level_id": 300036,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50009,
+    "require_amount": 20
+  },
+  {
+    "id": 3000361,
+    "m_building_skill_level_id": 300036,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50008,
+    "require_amount": 40
+  },
+  {
+    "id": 3000362,
+    "m_building_skill_level_id": 300036,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50007,
+    "require_amount": 100
+  },
+  {
+    "id": 3000370,
+    "m_building_skill_level_id": 300037,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50009,
+    "require_amount": 20
+  },
+  {
+    "id": 3000371,
+    "m_building_skill_level_id": 300037,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50008,
+    "require_amount": 40
+  },
+  {
+    "id": 3000372,
+    "m_building_skill_level_id": 300037,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50007,
+    "require_amount": 100
+  },
+  {
+    "id": 3000380,
+    "m_building_skill_level_id": 300038,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50009,
+    "require_amount": 20
+  },
+  {
+    "id": 3000381,
+    "m_building_skill_level_id": 300038,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50008,
+    "require_amount": 40
+  },
+  {
+    "id": 3000382,
+    "m_building_skill_level_id": 300038,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50007,
+    "require_amount": 100
+  },
+  {
+    "id": 3000390,
+    "m_building_skill_level_id": 300039,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50012,
+    "require_amount": 20
+  },
+  {
+    "id": 3000391,
+    "m_building_skill_level_id": 300039,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50009,
+    "require_amount": 40
+  },
+  {
+    "id": 3000392,
+    "m_building_skill_level_id": 300039,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50008,
+    "require_amount": 60
+  },
+  {
     "id": 3001000,
     "m_building_skill_level_id": 300100,
     "display_order": 1,
@@ -1560,6 +1680,126 @@
     "require_amount": 60
   },
   {
+    "id": 3001350,
+    "m_building_skill_level_id": 300135,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50006,
+    "require_amount": 20
+  },
+  {
+    "id": 3001351,
+    "m_building_skill_level_id": 300135,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50005,
+    "require_amount": 40
+  },
+  {
+    "id": 3001352,
+    "m_building_skill_level_id": 300135,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50004,
+    "require_amount": 100
+  },
+  {
+    "id": 3001360,
+    "m_building_skill_level_id": 300136,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50006,
+    "require_amount": 20
+  },
+  {
+    "id": 3001361,
+    "m_building_skill_level_id": 300136,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50005,
+    "require_amount": 40
+  },
+  {
+    "id": 3001362,
+    "m_building_skill_level_id": 300136,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50004,
+    "require_amount": 100
+  },
+  {
+    "id": 3001370,
+    "m_building_skill_level_id": 300137,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50006,
+    "require_amount": 20
+  },
+  {
+    "id": 3001371,
+    "m_building_skill_level_id": 300137,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50005,
+    "require_amount": 40
+  },
+  {
+    "id": 3001372,
+    "m_building_skill_level_id": 300137,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50004,
+    "require_amount": 100
+  },
+  {
+    "id": 3001380,
+    "m_building_skill_level_id": 300138,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50006,
+    "require_amount": 20
+  },
+  {
+    "id": 3001381,
+    "m_building_skill_level_id": 300138,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50005,
+    "require_amount": 40
+  },
+  {
+    "id": 3001382,
+    "m_building_skill_level_id": 300138,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50004,
+    "require_amount": 100
+  },
+  {
+    "id": 3001390,
+    "m_building_skill_level_id": 300139,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50011,
+    "require_amount": 20
+  },
+  {
+    "id": 3001391,
+    "m_building_skill_level_id": 300139,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50006,
+    "require_amount": 40
+  },
+  {
+    "id": 3001392,
+    "m_building_skill_level_id": 300139,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50005,
+    "require_amount": 60
+  },
+  {
     "id": 3002000,
     "m_building_skill_level_id": 300200,
     "display_order": 1,
@@ -2098,6 +2338,126 @@
   {
     "id": 3002342,
     "m_building_skill_level_id": 300234,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50002,
+    "require_amount": 60
+  },
+  {
+    "id": 3002350,
+    "m_building_skill_level_id": 300235,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50003,
+    "require_amount": 20
+  },
+  {
+    "id": 3002351,
+    "m_building_skill_level_id": 300235,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50002,
+    "require_amount": 40
+  },
+  {
+    "id": 3002352,
+    "m_building_skill_level_id": 300235,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50001,
+    "require_amount": 100
+  },
+  {
+    "id": 3002360,
+    "m_building_skill_level_id": 300236,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50003,
+    "require_amount": 20
+  },
+  {
+    "id": 3002361,
+    "m_building_skill_level_id": 300236,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50002,
+    "require_amount": 40
+  },
+  {
+    "id": 3002362,
+    "m_building_skill_level_id": 300236,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50001,
+    "require_amount": 100
+  },
+  {
+    "id": 3002370,
+    "m_building_skill_level_id": 300237,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50003,
+    "require_amount": 20
+  },
+  {
+    "id": 3002371,
+    "m_building_skill_level_id": 300237,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50002,
+    "require_amount": 40
+  },
+  {
+    "id": 3002372,
+    "m_building_skill_level_id": 300237,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50001,
+    "require_amount": 100
+  },
+  {
+    "id": 3002380,
+    "m_building_skill_level_id": 300238,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50003,
+    "require_amount": 20
+  },
+  {
+    "id": 3002381,
+    "m_building_skill_level_id": 300238,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50002,
+    "require_amount": 40
+  },
+  {
+    "id": 3002382,
+    "m_building_skill_level_id": 300238,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50001,
+    "require_amount": 100
+  },
+  {
+    "id": 3002390,
+    "m_building_skill_level_id": 300239,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50013,
+    "require_amount": 20
+  },
+  {
+    "id": 3002391,
+    "m_building_skill_level_id": 300239,
+    "display_order": 1,
+    "content_type": 30,
+    "content_id": 50003,
+    "require_amount": 40
+  },
+  {
+    "id": 3002392,
+    "m_building_skill_level_id": 300239,
     "display_order": 1,
     "content_type": 30,
     "content_id": 50002,

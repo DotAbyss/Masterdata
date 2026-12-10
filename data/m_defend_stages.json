@@ -11,7 +11,9 @@
     "m_enemy_id": 1,
     "m_drop_group_group_id": 101013,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 10,
@@ -25,7 +27,9 @@
     "m_enemy_id": 1001,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 0
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 201,
@@ -39,7 +43,9 @@
     "m_enemy_id": 20101,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 0
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 202,
@@ -53,7 +59,9 @@
     "m_enemy_id": 20201,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 0
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 203,
@@ -67,7 +75,9 @@
     "m_enemy_id": 20301,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 0
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 301,
@@ -81,7 +91,9 @@
     "m_enemy_id": 30101,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 302,
@@ -95,7 +107,9 @@
     "m_enemy_id": 30201,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 303,
@@ -109,7 +123,9 @@
     "m_enemy_id": 30301,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 304,
@@ -123,7 +139,9 @@
     "m_enemy_id": 30401,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 305,
@@ -137,7 +155,9 @@
     "m_enemy_id": 30501,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 306,
@@ -151,7 +171,9 @@
     "m_enemy_id": 30601,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 20001,
@@ -165,7 +187,25 @@
     "m_enemy_id": 2000101,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 20002,
+    "name": "福音テスト",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 0,
+    "map_asset_id": "200101001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 2000201,
+    "m_drop_group_group_id": 0,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1101001,
@@ -179,7 +219,9 @@
     "m_enemy_id": 110100101,
     "m_drop_group_group_id": 101021,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1102001,
@@ -193,7 +235,9 @@
     "m_enemy_id": 110200101,
     "m_drop_group_group_id": 101012,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1104001,
@@ -207,7 +251,9 @@
     "m_enemy_id": 110400101,
     "m_drop_group_group_id": 101044,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1106001,
@@ -221,7 +267,9 @@
     "m_enemy_id": 110600101,
     "m_drop_group_group_id": 101036,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1202001,
@@ -235,7 +283,9 @@
     "m_enemy_id": 120200101,
     "m_drop_group_group_id": 101063,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1204001,
@@ -249,7 +299,9 @@
     "m_enemy_id": 120400101,
     "m_drop_group_group_id": 101068,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1206001,
@@ -263,7 +315,9 @@
     "m_enemy_id": 120600101,
     "m_drop_group_group_id": 101072,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1302001,
@@ -277,7 +331,9 @@
     "m_enemy_id": 130200101,
     "m_drop_group_group_id": 101065,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1304001,
@@ -291,7 +347,9 @@
     "m_enemy_id": 130400101,
     "m_drop_group_group_id": 101070,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1306001,
@@ -305,7 +363,9 @@
     "m_enemy_id": 130600101,
     "m_drop_group_group_id": 101073,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1107001,
@@ -319,7 +379,9 @@
     "m_enemy_id": 110700101,
     "m_drop_group_group_id": 101006,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1207001,
@@ -333,7 +395,9 @@
     "m_enemy_id": 120700101,
     "m_drop_group_group_id": 101086,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1307001,
@@ -347,7 +411,9 @@
     "m_enemy_id": 130700101,
     "m_drop_group_group_id": 101087,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1108001,
@@ -361,7 +427,9 @@
     "m_enemy_id": 110800101,
     "m_drop_group_group_id": 101026,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 4
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1208001,
@@ -375,7 +443,9 @@
     "m_enemy_id": 120800101,
     "m_drop_group_group_id": 101089,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 4
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 1308001,
@@ -389,7 +459,57 @@
     "m_enemy_id": 130800101,
     "m_drop_group_group_id": 101090,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 4
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 1109001,
+    "name": "福音の大厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 110900101,
+    "map_asset_id": "200801001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 110900101,
+    "m_drop_group_group_id": 101056,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "bgm0054",
+    "last_phase_bgm_id": "bgm0054"
+  },
+  {
+    "id": 1209001,
+    "name": "福音の大厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 120900101,
+    "map_asset_id": "200801001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 120900101,
+    "m_drop_group_group_id": 101114,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "bgm0054",
+    "last_phase_bgm_id": "bgm0054"
+  },
+  {
+    "id": 1309001,
+    "name": "福音の大厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 130900101,
+    "map_asset_id": "200801001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 130900101,
+    "m_drop_group_group_id": 101115,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "bgm0054",
+    "last_phase_bgm_id": "bgm0054"
   },
   {
     "id": 2200101,
@@ -403,7 +523,9 @@
     "m_enemy_id": 220010101,
     "m_drop_group_group_id": 101001,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200102,
@@ -417,7 +539,9 @@
     "m_enemy_id": 220010201,
     "m_drop_group_group_id": 101011,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200103,
@@ -431,7 +555,9 @@
     "m_enemy_id": 220010301,
     "m_drop_group_group_id": 101021,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200104,
@@ -445,7 +571,9 @@
     "m_enemy_id": 220010401,
     "m_drop_group_group_id": 101031,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200105,
@@ -459,7 +587,9 @@
     "m_enemy_id": 220010501,
     "m_drop_group_group_id": 101041,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200106,
@@ -473,7 +603,9 @@
     "m_enemy_id": 220010601,
     "m_drop_group_group_id": 101051,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200107,
@@ -487,7 +619,9 @@
     "m_enemy_id": 220010701,
     "m_drop_group_group_id": 101021,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200201,
@@ -501,7 +635,9 @@
     "m_enemy_id": 220020101,
     "m_drop_group_group_id": 101002,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200202,
@@ -515,7 +651,9 @@
     "m_enemy_id": 220020201,
     "m_drop_group_group_id": 101012,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200203,
@@ -529,7 +667,9 @@
     "m_enemy_id": 220020301,
     "m_drop_group_group_id": 101022,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200204,
@@ -543,7 +683,9 @@
     "m_enemy_id": 220020401,
     "m_drop_group_group_id": 101032,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200205,
@@ -557,7 +699,9 @@
     "m_enemy_id": 220020501,
     "m_drop_group_group_id": 101042,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200206,
@@ -571,7 +715,9 @@
     "m_enemy_id": 220020601,
     "m_drop_group_group_id": 101052,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200207,
@@ -585,7 +731,9 @@
     "m_enemy_id": 220020701,
     "m_drop_group_group_id": 101061,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200301,
@@ -599,7 +747,9 @@
     "m_enemy_id": 220030101,
     "m_drop_group_group_id": 101003,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200302,
@@ -613,7 +763,9 @@
     "m_enemy_id": 220030201,
     "m_drop_group_group_id": 101013,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200303,
@@ -627,7 +779,9 @@
     "m_enemy_id": 220030301,
     "m_drop_group_group_id": 101023,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200304,
@@ -641,7 +795,9 @@
     "m_enemy_id": 220030401,
     "m_drop_group_group_id": 101033,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200305,
@@ -655,7 +811,9 @@
     "m_enemy_id": 220030501,
     "m_drop_group_group_id": 101043,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200306,
@@ -669,7 +827,9 @@
     "m_enemy_id": 220030601,
     "m_drop_group_group_id": 101053,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200307,
@@ -683,7 +843,9 @@
     "m_enemy_id": 220030701,
     "m_drop_group_group_id": 101066,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200401,
@@ -697,7 +859,9 @@
     "m_enemy_id": 220040101,
     "m_drop_group_group_id": 101004,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200402,
@@ -711,7 +875,9 @@
     "m_enemy_id": 220040201,
     "m_drop_group_group_id": 101014,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200403,
@@ -725,7 +891,9 @@
     "m_enemy_id": 220040301,
     "m_drop_group_group_id": 101024,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200404,
@@ -739,7 +907,9 @@
     "m_enemy_id": 220040401,
     "m_drop_group_group_id": 101034,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200405,
@@ -753,7 +923,9 @@
     "m_enemy_id": 220040501,
     "m_drop_group_group_id": 101044,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200406,
@@ -767,7 +939,9 @@
     "m_enemy_id": 220040601,
     "m_drop_group_group_id": 101054,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200407,
@@ -781,7 +955,9 @@
     "m_enemy_id": 220040701,
     "m_drop_group_group_id": 101071,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200501,
@@ -795,7 +971,9 @@
     "m_enemy_id": 220050101,
     "m_drop_group_group_id": 101005,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200502,
@@ -809,7 +987,9 @@
     "m_enemy_id": 220050201,
     "m_drop_group_group_id": 101015,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200503,
@@ -823,7 +1003,9 @@
     "m_enemy_id": 220050301,
     "m_drop_group_group_id": 101025,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200504,
@@ -837,7 +1019,9 @@
     "m_enemy_id": 220050401,
     "m_drop_group_group_id": 101035,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200505,
@@ -851,7 +1035,9 @@
     "m_enemy_id": 220050501,
     "m_drop_group_group_id": 101045,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200506,
@@ -865,7 +1051,9 @@
     "m_enemy_id": 220050601,
     "m_drop_group_group_id": 101055,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200507,
@@ -879,7 +1067,9 @@
     "m_enemy_id": 220050701,
     "m_drop_group_group_id": 101062,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200601,
@@ -893,7 +1083,9 @@
     "m_enemy_id": 220060101,
     "m_drop_group_group_id": 101006,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200602,
@@ -907,7 +1099,9 @@
     "m_enemy_id": 220060201,
     "m_drop_group_group_id": 101016,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200603,
@@ -921,7 +1115,9 @@
     "m_enemy_id": 220060301,
     "m_drop_group_group_id": 101026,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200604,
@@ -935,7 +1131,9 @@
     "m_enemy_id": 220060401,
     "m_drop_group_group_id": 101036,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200605,
@@ -949,7 +1147,9 @@
     "m_enemy_id": 220060501,
     "m_drop_group_group_id": 101046,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200606,
@@ -963,7 +1163,9 @@
     "m_enemy_id": 220060601,
     "m_drop_group_group_id": 101056,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200607,
@@ -977,7 +1179,9 @@
     "m_enemy_id": 220060701,
     "m_drop_group_group_id": 101067,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200701,
@@ -991,7 +1195,9 @@
     "m_enemy_id": 220070101,
     "m_drop_group_group_id": 101007,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200702,
@@ -1005,7 +1211,9 @@
     "m_enemy_id": 220070201,
     "m_drop_group_group_id": 101017,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200703,
@@ -1019,7 +1227,9 @@
     "m_enemy_id": 220070301,
     "m_drop_group_group_id": 101027,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200704,
@@ -1033,7 +1243,9 @@
     "m_enemy_id": 220070401,
     "m_drop_group_group_id": 101037,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200705,
@@ -1047,7 +1259,9 @@
     "m_enemy_id": 220070501,
     "m_drop_group_group_id": 101047,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200706,
@@ -1061,7 +1275,9 @@
     "m_enemy_id": 220070601,
     "m_drop_group_group_id": 101057,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200707,
@@ -1075,7 +1291,9 @@
     "m_enemy_id": 220070701,
     "m_drop_group_group_id": 101063,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200708,
@@ -1089,7 +1307,9 @@
     "m_enemy_id": 220070801,
     "m_drop_group_group_id": 101068,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200801,
@@ -1103,7 +1323,9 @@
     "m_enemy_id": 220080101,
     "m_drop_group_group_id": 101007,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200802,
@@ -1117,7 +1339,9 @@
     "m_enemy_id": 220080201,
     "m_drop_group_group_id": 101017,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200803,
@@ -1131,7 +1355,9 @@
     "m_enemy_id": 220080301,
     "m_drop_group_group_id": 101027,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200804,
@@ -1145,7 +1371,9 @@
     "m_enemy_id": 220080401,
     "m_drop_group_group_id": 101037,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200805,
@@ -1159,7 +1387,9 @@
     "m_enemy_id": 220080501,
     "m_drop_group_group_id": 101047,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200806,
@@ -1173,7 +1403,9 @@
     "m_enemy_id": 220080601,
     "m_drop_group_group_id": 101057,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200807,
@@ -1187,7 +1419,9 @@
     "m_enemy_id": 220080701,
     "m_drop_group_group_id": 101072,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200901,
@@ -1201,7 +1435,9 @@
     "m_enemy_id": 220090101,
     "m_drop_group_group_id": 101007,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200902,
@@ -1215,7 +1451,9 @@
     "m_enemy_id": 220090201,
     "m_drop_group_group_id": 101017,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200903,
@@ -1229,7 +1467,9 @@
     "m_enemy_id": 220090301,
     "m_drop_group_group_id": 101027,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200904,
@@ -1243,7 +1483,9 @@
     "m_enemy_id": 220090401,
     "m_drop_group_group_id": 101037,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200905,
@@ -1257,7 +1499,9 @@
     "m_enemy_id": 220090501,
     "m_drop_group_group_id": 101047,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200906,
@@ -1271,7 +1515,9 @@
     "m_enemy_id": 220090601,
     "m_drop_group_group_id": 101057,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2200907,
@@ -1285,7 +1531,9 @@
     "m_enemy_id": 220090701,
     "m_drop_group_group_id": 101072,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201001,
@@ -1299,7 +1547,9 @@
     "m_enemy_id": 220100101,
     "m_drop_group_group_id": 101008,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201002,
@@ -1313,7 +1563,9 @@
     "m_enemy_id": 220100201,
     "m_drop_group_group_id": 101018,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201003,
@@ -1327,7 +1579,9 @@
     "m_enemy_id": 220100301,
     "m_drop_group_group_id": 101028,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201004,
@@ -1341,7 +1595,9 @@
     "m_enemy_id": 220100401,
     "m_drop_group_group_id": 101038,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201005,
@@ -1355,7 +1611,9 @@
     "m_enemy_id": 220100501,
     "m_drop_group_group_id": 101048,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201006,
@@ -1369,7 +1627,9 @@
     "m_enemy_id": 220100601,
     "m_drop_group_group_id": 101058,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201007,
@@ -1383,7 +1643,9 @@
     "m_enemy_id": 220100701,
     "m_drop_group_group_id": 101064,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201101,
@@ -1397,7 +1659,9 @@
     "m_enemy_id": 220110101,
     "m_drop_group_group_id": 101008,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201102,
@@ -1411,7 +1675,9 @@
     "m_enemy_id": 220110201,
     "m_drop_group_group_id": 101018,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201103,
@@ -1425,7 +1691,9 @@
     "m_enemy_id": 220110301,
     "m_drop_group_group_id": 101028,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201104,
@@ -1439,7 +1707,9 @@
     "m_enemy_id": 220110401,
     "m_drop_group_group_id": 101038,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201105,
@@ -1453,7 +1723,9 @@
     "m_enemy_id": 220110501,
     "m_drop_group_group_id": 101048,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201106,
@@ -1467,7 +1739,9 @@
     "m_enemy_id": 220110601,
     "m_drop_group_group_id": 101058,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201107,
@@ -1481,7 +1755,9 @@
     "m_enemy_id": 220110701,
     "m_drop_group_group_id": 101064,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201201,
@@ -1495,7 +1771,9 @@
     "m_enemy_id": 220120101,
     "m_drop_group_group_id": 101008,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201202,
@@ -1509,7 +1787,9 @@
     "m_enemy_id": 220120201,
     "m_drop_group_group_id": 101018,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201203,
@@ -1523,7 +1803,9 @@
     "m_enemy_id": 220120301,
     "m_drop_group_group_id": 101028,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201204,
@@ -1537,7 +1819,9 @@
     "m_enemy_id": 220120401,
     "m_drop_group_group_id": 101038,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201205,
@@ -1551,7 +1835,9 @@
     "m_enemy_id": 220120501,
     "m_drop_group_group_id": 101048,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201206,
@@ -1565,7 +1851,9 @@
     "m_enemy_id": 220120601,
     "m_drop_group_group_id": 101058,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201207,
@@ -1579,7 +1867,9 @@
     "m_enemy_id": 220120701,
     "m_drop_group_group_id": 101069,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201301,
@@ -1593,7 +1883,9 @@
     "m_enemy_id": 220130101,
     "m_drop_group_group_id": 101009,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201302,
@@ -1607,7 +1899,9 @@
     "m_enemy_id": 220130201,
     "m_drop_group_group_id": 101019,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201303,
@@ -1621,7 +1915,9 @@
     "m_enemy_id": 220130301,
     "m_drop_group_group_id": 101029,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201304,
@@ -1635,7 +1931,9 @@
     "m_enemy_id": 220130401,
     "m_drop_group_group_id": 101039,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201305,
@@ -1649,7 +1947,9 @@
     "m_enemy_id": 220130501,
     "m_drop_group_group_id": 101049,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201306,
@@ -1663,7 +1963,9 @@
     "m_enemy_id": 220130601,
     "m_drop_group_group_id": 101059,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201307,
@@ -1677,7 +1979,9 @@
     "m_enemy_id": 220130701,
     "m_drop_group_group_id": 101070,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201401,
@@ -1691,7 +1995,9 @@
     "m_enemy_id": 220140101,
     "m_drop_group_group_id": 101009,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201402,
@@ -1705,7 +2011,9 @@
     "m_enemy_id": 220140201,
     "m_drop_group_group_id": 101019,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201403,
@@ -1719,7 +2027,9 @@
     "m_enemy_id": 220140301,
     "m_drop_group_group_id": 101029,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201404,
@@ -1733,7 +2043,9 @@
     "m_enemy_id": 220140401,
     "m_drop_group_group_id": 101039,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201405,
@@ -1747,7 +2059,9 @@
     "m_enemy_id": 220140501,
     "m_drop_group_group_id": 101049,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201406,
@@ -1761,7 +2075,9 @@
     "m_enemy_id": 220140601,
     "m_drop_group_group_id": 101059,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201407,
@@ -1775,7 +2091,9 @@
     "m_enemy_id": 220140701,
     "m_drop_group_group_id": 101073,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201501,
@@ -1789,7 +2107,9 @@
     "m_enemy_id": 220150101,
     "m_drop_group_group_id": 101009,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201502,
@@ -1803,7 +2123,9 @@
     "m_enemy_id": 220150201,
     "m_drop_group_group_id": 101019,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201503,
@@ -1817,7 +2139,9 @@
     "m_enemy_id": 220150301,
     "m_drop_group_group_id": 101029,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201504,
@@ -1831,7 +2155,9 @@
     "m_enemy_id": 220150401,
     "m_drop_group_group_id": 101039,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201505,
@@ -1845,7 +2171,9 @@
     "m_enemy_id": 220150501,
     "m_drop_group_group_id": 101049,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201506,
@@ -1859,7 +2187,9 @@
     "m_enemy_id": 220150601,
     "m_drop_group_group_id": 101059,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201507,
@@ -1873,7 +2203,9 @@
     "m_enemy_id": 220150701,
     "m_drop_group_group_id": 101065,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201508,
@@ -1887,7 +2219,9 @@
     "m_enemy_id": 220150801,
     "m_drop_group_group_id": 101070,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201509,
@@ -1901,7 +2235,9 @@
     "m_enemy_id": 220150901,
     "m_drop_group_group_id": 101073,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201601,
@@ -1915,7 +2251,9 @@
     "m_enemy_id": 220160101,
     "m_drop_group_group_id": 101010,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201602,
@@ -1929,7 +2267,9 @@
     "m_enemy_id": 220160201,
     "m_drop_group_group_id": 101020,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201603,
@@ -1943,7 +2283,9 @@
     "m_enemy_id": 220160301,
     "m_drop_group_group_id": 101030,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201604,
@@ -1957,7 +2299,9 @@
     "m_enemy_id": 220160401,
     "m_drop_group_group_id": 101040,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201605,
@@ -1971,7 +2315,9 @@
     "m_enemy_id": 220160501,
     "m_drop_group_group_id": 101050,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201606,
@@ -1985,7 +2331,9 @@
     "m_enemy_id": 220160601,
     "m_drop_group_group_id": 101060,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201607,
@@ -1999,7 +2347,9 @@
     "m_enemy_id": 220160701,
     "m_drop_group_group_id": 101087,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201701,
@@ -2013,7 +2363,9 @@
     "m_enemy_id": 220170101,
     "m_drop_group_group_id": 101080,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201801,
@@ -2027,7 +2379,9 @@
     "m_enemy_id": 220180101,
     "m_drop_group_group_id": 101082,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2201901,
@@ -2041,7 +2395,9 @@
     "m_enemy_id": 220190101,
     "m_drop_group_group_id": 101084,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202001,
@@ -2055,7 +2411,9 @@
     "m_enemy_id": 220200101,
     "m_drop_group_group_id": 101080,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202002,
@@ -2069,7 +2427,9 @@
     "m_enemy_id": 220200201,
     "m_drop_group_group_id": 101082,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202003,
@@ -2083,7 +2443,9 @@
     "m_enemy_id": 220200301,
     "m_drop_group_group_id": 101084,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202004,
@@ -2097,7 +2459,9 @@
     "m_enemy_id": 220200401,
     "m_drop_group_group_id": 101087,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202101,
@@ -2111,7 +2475,9 @@
     "m_enemy_id": 220210101,
     "m_drop_group_group_id": 101074,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202102,
@@ -2125,7 +2491,9 @@
     "m_enemy_id": 220210201,
     "m_drop_group_group_id": 101075,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202103,
@@ -2139,7 +2507,9 @@
     "m_enemy_id": 220210301,
     "m_drop_group_group_id": 101076,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202104,
@@ -2153,7 +2523,9 @@
     "m_enemy_id": 220210401,
     "m_drop_group_group_id": 101077,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202105,
@@ -2167,7 +2539,9 @@
     "m_enemy_id": 220210501,
     "m_drop_group_group_id": 101078,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202106,
@@ -2181,7 +2555,9 @@
     "m_enemy_id": 220210601,
     "m_drop_group_group_id": 101079,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202107,
@@ -2195,7 +2571,9 @@
     "m_enemy_id": 220210701,
     "m_drop_group_group_id": 101081,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202201,
@@ -2209,7 +2587,9 @@
     "m_enemy_id": 220220101,
     "m_drop_group_group_id": 101083,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202301,
@@ -2223,7 +2603,9 @@
     "m_enemy_id": 220230101,
     "m_drop_group_group_id": 101085,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202401,
@@ -2237,7 +2619,9 @@
     "m_enemy_id": 220240101,
     "m_drop_group_group_id": 101088,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202501,
@@ -2251,7 +2635,9 @@
     "m_enemy_id": 220250101,
     "m_drop_group_group_id": 101081,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202502,
@@ -2265,7 +2651,9 @@
     "m_enemy_id": 220250201,
     "m_drop_group_group_id": 101083,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202503,
@@ -2279,7 +2667,9 @@
     "m_enemy_id": 220250301,
     "m_drop_group_group_id": 101085,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202504,
@@ -2293,7 +2683,9 @@
     "m_enemy_id": 220250401,
     "m_drop_group_group_id": 101088,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202701,
@@ -2307,7 +2699,9 @@
     "m_enemy_id": 220270101,
     "m_drop_group_group_id": 101092,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202702,
@@ -2321,7 +2715,9 @@
     "m_enemy_id": 220270201,
     "m_drop_group_group_id": 101093,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202703,
@@ -2335,7 +2731,9 @@
     "m_enemy_id": 220270301,
     "m_drop_group_group_id": 101094,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202704,
@@ -2349,7 +2747,9 @@
     "m_enemy_id": 220270401,
     "m_drop_group_group_id": 101095,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202705,
@@ -2363,7 +2763,9 @@
     "m_enemy_id": 220270501,
     "m_drop_group_group_id": 101096,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202706,
@@ -2377,7 +2779,9 @@
     "m_enemy_id": 220270601,
     "m_drop_group_group_id": 101097,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202707,
@@ -2391,7 +2795,9 @@
     "m_enemy_id": 220270701,
     "m_drop_group_group_id": 101112,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 4
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202801,
@@ -2405,7 +2811,9 @@
     "m_enemy_id": 220280101,
     "m_drop_group_group_id": 101104,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2202901,
@@ -2419,7 +2827,9 @@
     "m_enemy_id": 220290101,
     "m_drop_group_group_id": 101106,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203001,
@@ -2433,7 +2843,9 @@
     "m_enemy_id": 220300101,
     "m_drop_group_group_id": 101108,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203101,
@@ -2447,7 +2859,9 @@
     "m_enemy_id": 220310101,
     "m_drop_group_group_id": 101110,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203207,
@@ -2461,7 +2875,9 @@
     "m_enemy_id": 220320701,
     "m_drop_group_group_id": 101113,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 4
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203301,
@@ -2475,7 +2891,9 @@
     "m_enemy_id": 220330101,
     "m_drop_group_group_id": 101105,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203302,
@@ -2489,7 +2907,9 @@
     "m_enemy_id": 220330201,
     "m_drop_group_group_id": 101107,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203401,
@@ -2503,7 +2923,9 @@
     "m_enemy_id": 220340101,
     "m_drop_group_group_id": 101109,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203402,
@@ -2517,7 +2939,9 @@
     "m_enemy_id": 220340201,
     "m_drop_group_group_id": 101111,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203501,
@@ -2531,7 +2955,9 @@
     "m_enemy_id": 220350101,
     "m_drop_group_group_id": 101113,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 4
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203601,
@@ -2545,7 +2971,9 @@
     "m_enemy_id": 220360101,
     "m_drop_group_group_id": 101105,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203602,
@@ -2559,7 +2987,9 @@
     "m_enemy_id": 220360201,
     "m_drop_group_group_id": 101107,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 3
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203603,
@@ -2573,7 +3003,9 @@
     "m_enemy_id": 220360301,
     "m_drop_group_group_id": 101109,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203604,
@@ -2587,7 +3019,9 @@
     "m_enemy_id": 220360401,
     "m_drop_group_group_id": 101111,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203605,
@@ -2601,7 +3035,9 @@
     "m_enemy_id": 220360501,
     "m_drop_group_group_id": 101113,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 4
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203201,
@@ -2615,7 +3051,9 @@
     "m_enemy_id": 220320101,
     "m_drop_group_group_id": 101098,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203202,
@@ -2629,7 +3067,9 @@
     "m_enemy_id": 220320201,
     "m_drop_group_group_id": 101099,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203203,
@@ -2643,7 +3083,9 @@
     "m_enemy_id": 220320301,
     "m_drop_group_group_id": 101100,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203204,
@@ -2657,7 +3099,9 @@
     "m_enemy_id": 220320401,
     "m_drop_group_group_id": 101101,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203205,
@@ -2671,7 +3115,9 @@
     "m_enemy_id": 220320501,
     "m_drop_group_group_id": 101102,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 2203206,
@@ -2685,7 +3131,505 @@
     "m_enemy_id": 220320601,
     "m_drop_group_group_id": 101103,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 1
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203701,
+    "name": "熱波の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220370101,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220370101,
+    "m_drop_group_group_id": 101116,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203702,
+    "name": "砕氷の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220370201,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220370201,
+    "m_drop_group_group_id": 101117,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203703,
+    "name": "砂嵐の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220370301,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220370301,
+    "m_drop_group_group_id": 101118,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203704,
+    "name": "渦雷の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220370401,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220370401,
+    "m_drop_group_group_id": 101119,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203705,
+    "name": "情欲の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220370501,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220370501,
+    "m_drop_group_group_id": 101120,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203706,
+    "name": "無気力の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220370601,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220370601,
+    "m_drop_group_group_id": 101121,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203707,
+    "name": "福音の大厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220370701,
+    "map_asset_id": "200601001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220370701,
+    "m_drop_group_group_id": 101138,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "bgm0054",
+    "last_phase_bgm_id": "bgm0054"
+  },
+  {
+    "id": 2203801,
+    "name": "氷河の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220380101,
+    "map_asset_id": "200201001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220380101,
+    "m_drop_group_group_id": 101128,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2203901,
+    "name": "飢餓の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220390101,
+    "map_asset_id": "200101001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220390101,
+    "m_drop_group_group_id": 101130,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204001,
+    "name": "天使の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220400101,
+    "map_asset_id": "200601001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220400101,
+    "m_drop_group_group_id": 101132,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204101,
+    "name": "煉獄の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 0,
+    "map_asset_id": "200301001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220410101,
+    "m_drop_group_group_id": 101134,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204201,
+    "name": "熱波の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220420101,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220420101,
+    "m_drop_group_group_id": 101122,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204202,
+    "name": "砕氷の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220420201,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220420201,
+    "m_drop_group_group_id": 101123,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204203,
+    "name": "砂嵐の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220420301,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220420301,
+    "m_drop_group_group_id": 101124,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204204,
+    "name": "渦雷の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220420401,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220420401,
+    "m_drop_group_group_id": 101125,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204205,
+    "name": "情欲の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220420501,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220420501,
+    "m_drop_group_group_id": 101126,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204206,
+    "name": "無気力の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220420601,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220420601,
+    "m_drop_group_group_id": 101127,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204207,
+    "name": "彗星の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220420701,
+    "map_asset_id": "200401001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220420701,
+    "m_drop_group_group_id": 101137,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204301,
+    "name": "福音の大厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220430101,
+    "map_asset_id": "200601001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220430101,
+    "m_drop_group_group_id": 101139,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "bgm0054",
+    "last_phase_bgm_id": "bgm0054"
+  },
+  {
+    "id": 2204401,
+    "name": "氷河の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220440101,
+    "map_asset_id": "200201001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220440101,
+    "m_drop_group_group_id": 101129,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204402,
+    "name": "飢餓の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220440201,
+    "map_asset_id": "200101001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220440201,
+    "m_drop_group_group_id": 101131,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204403,
+    "name": "天使の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220440301,
+    "map_asset_id": "200601001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220440301,
+    "m_drop_group_group_id": 101133,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204501,
+    "name": "煉獄の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 0,
+    "map_asset_id": "200301001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220450101,
+    "m_drop_group_group_id": 101135,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204502,
+    "name": "彗星の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220450201,
+    "map_asset_id": "200401001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220450201,
+    "m_drop_group_group_id": 101137,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204503,
+    "name": "福音の大厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220450301,
+    "map_asset_id": "200601001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220450301,
+    "m_drop_group_group_id": 101139,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "bgm0054",
+    "last_phase_bgm_id": "bgm0054"
+  },
+  {
+    "id": 2204601,
+    "name": "氷河の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220460101,
+    "map_asset_id": "200201001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220460101,
+    "m_drop_group_group_id": 101129,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204602,
+    "name": "飢餓の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220460201,
+    "map_asset_id": "200101001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220460201,
+    "m_drop_group_group_id": 101131,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 3,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204603,
+    "name": "天使の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220460301,
+    "map_asset_id": "200601001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220460301,
+    "m_drop_group_group_id": 101133,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204604,
+    "name": "煉獄の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 0,
+    "map_asset_id": "200301001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220460401,
+    "m_drop_group_group_id": 101135,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204605,
+    "name": "彗星の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220460501,
+    "map_asset_id": "200401001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220460501,
+    "m_drop_group_group_id": 101137,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 4,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 2204606,
+    "name": "福音の大厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 220460601,
+    "map_asset_id": "200601001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 220460601,
+    "m_drop_group_group_id": 101139,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 0,
+    "battle_bgm_id": "bgm0054",
+    "last_phase_bgm_id": "bgm0054"
   },
   {
     "id": 4200101,
@@ -2699,7 +3643,9 @@
     "m_enemy_id": 420010101,
     "m_drop_group_group_id": 10001,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200102,
@@ -2713,7 +3659,9 @@
     "m_enemy_id": 420010201,
     "m_drop_group_group_id": 10002,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200103,
@@ -2727,7 +3675,9 @@
     "m_enemy_id": 420010301,
     "m_drop_group_group_id": 10003,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200104,
@@ -2741,7 +3691,9 @@
     "m_enemy_id": 420010401,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200105,
@@ -2755,7 +3707,9 @@
     "m_enemy_id": 420010501,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200201,
@@ -2769,7 +3723,9 @@
     "m_enemy_id": 420020101,
     "m_drop_group_group_id": 10004,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200202,
@@ -2783,7 +3739,9 @@
     "m_enemy_id": 420020201,
     "m_drop_group_group_id": 10005,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200203,
@@ -2797,7 +3755,9 @@
     "m_enemy_id": 420020301,
     "m_drop_group_group_id": 10006,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200204,
@@ -2811,7 +3771,9 @@
     "m_enemy_id": 420020401,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4200205,
@@ -2825,7 +3787,489 @@
     "m_enemy_id": 420020501,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101001,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100101,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100101,
+    "m_drop_group_group_id": 101001,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101002,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100201,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100201,
+    "m_drop_group_group_id": 101002,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101003,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100301,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100301,
+    "m_drop_group_group_id": 101003,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101004,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100401,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100401,
+    "m_drop_group_group_id": 101044,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101005,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100501,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100501,
+    "m_drop_group_group_id": 101045,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101006,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100601,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100601,
+    "m_drop_group_group_id": 101046,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101007,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100701,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100701,
+    "m_drop_group_group_id": 101007,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101008,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100801,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100801,
+    "m_drop_group_group_id": 101007,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101009,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510100901,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510100901,
+    "m_drop_group_group_id": 101007,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101010,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101001,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101001,
+    "m_drop_group_group_id": 101048,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101011,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101101,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101101,
+    "m_drop_group_group_id": 101048,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101012,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101201,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101201,
+    "m_drop_group_group_id": 101048,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101013,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101301,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101301,
+    "m_drop_group_group_id": 101009,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101014,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101401,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101401,
+    "m_drop_group_group_id": 101009,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101015,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101501,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101501,
+    "m_drop_group_group_id": 101009,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101016,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101601,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101601,
+    "m_drop_group_group_id": 101050,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101017,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101701,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101701,
+    "m_drop_group_group_id": 101050,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101018,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101801,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101801,
+    "m_drop_group_group_id": 101050,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101019,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510101901,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510101901,
+    "m_drop_group_group_id": 101010,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101020,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102001,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102001,
+    "m_drop_group_group_id": 101010,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101021,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102101,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102101,
+    "m_drop_group_group_id": 101074,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101022,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102201,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102201,
+    "m_drop_group_group_id": 101078,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101023,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102301,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102301,
+    "m_drop_group_group_id": 101078,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101024,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102401,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102401,
+    "m_drop_group_group_id": 101078,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101025,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102501,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102501,
+    "m_drop_group_group_id": 101074,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101026,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102601,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102601,
+    "m_drop_group_group_id": 101092,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101027,
+    "name": "狂恋の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102701,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102701,
+    "m_drop_group_group_id": 101092,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101028,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102801,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102801,
+    "m_drop_group_group_id": 101096,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101029,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510102901,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510102901,
+    "m_drop_group_group_id": 101096,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
+  },
+  {
+    "id": 5101030,
+    "name": "邪推の厄災",
+    "m_novel_id_start": 0,
+    "m_novel_id_end": 0,
+    "available_defence_line": 6,
+    "m_defend_stage_enemy_group_id": 510103001,
+    "map_asset_id": "200001001",
+    "layout_asset_id": "01",
+    "m_enemy_id": 510103001,
+    "m_drop_group_group_id": 101096,
+    "drop_exp": 0,
+    "m_recommended_defensive_unit_group_id": 1,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4000000000101,
@@ -2839,7 +4283,9 @@
     "m_enemy_id": 4200101011,
     "m_drop_group_group_id": 10001,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4000000000102,
@@ -2853,7 +4299,9 @@
     "m_enemy_id": 4200102011,
     "m_drop_group_group_id": 10002,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4000000000103,
@@ -2867,7 +4315,9 @@
     "m_enemy_id": 4200103011,
     "m_drop_group_group_id": 10003,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4000000000104,
@@ -2881,7 +4331,9 @@
     "m_enemy_id": 4200104011,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   },
   {
     "id": 4000000000105,
@@ -2895,6 +4347,8 @@
     "m_enemy_id": 4200105011,
     "m_drop_group_group_id": 0,
     "drop_exp": 0,
-    "m_recommended_defensive_unit_group_id": 2
+    "m_recommended_defensive_unit_group_id": 2,
+    "battle_bgm_id": "",
+    "last_phase_bgm_id": ""
   }
 ]

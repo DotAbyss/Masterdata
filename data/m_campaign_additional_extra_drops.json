@@ -172,5 +172,29 @@
     "m_campaign_id": 30,
     "effective_target": 2,
     "additional_probability": 1000
+  },
+  {
+    "id": 31,
+    "m_campaign_id": 32,
+    "effective_target": 4,
+    "additional_probability": 100
+  },
+  {
+    "id": 32,
+    "m_campaign_id": 33,
+    "effective_target": 1,
+    "additional_probability": 100
+  },
+  {
+    "id": 33,
+    "m_campaign_id": 33,
+    "effective_target": 6,
+    "additional_probability": 100
+  },
+  {
+    "id": 34,
+    "m_campaign_id": 33,
+    "effective_target": 7,
+    "additional_probability": 100
   }
 ]

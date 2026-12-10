@@ -1517,5 +1517,558 @@
     "asset_id": "Unique",
     "name": "調停神の権能：ピッケル",
     "description": "紋章：衝撃が消費されたとき、15秒間無属性の味方全体の会心率【{1}%】上昇（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 232,
+    "enchantment_no": 1052,
+    "asset_id": "Unique",
+    "name": "福音の権能：モニュメント",
+    "description": "攻撃力【{1}%】減少。被ダメージ【{2}%】減少。"
+  },
+  {
+    "id": 234,
+    "enchantment_no": 301,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "会心時、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 235,
+    "enchantment_no": 302,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "会心時、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 236,
+    "enchantment_no": 303,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "会心時、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 237,
+    "enchantment_no": 311,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心時、15秒間自身の会心率【{1}%】UP"
+  },
+  {
+    "id": 238,
+    "enchantment_no": 312,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心時、15秒間自身の会心率【{1}%】UP"
+  },
+  {
+    "id": 239,
+    "enchantment_no": 313,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心時、15秒間自身の会心率【{1}%】UP"
+  },
+  {
+    "id": 240,
+    "enchantment_no": 321,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "会心時、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 241,
+    "enchantment_no": 322,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "会心時、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 242,
+    "enchantment_no": 323,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "会心時、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 243,
+    "enchantment_no": 331,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "会心時、15秒間自身のスキルチャージ効率【{1}%】UP"
+  },
+  {
+    "id": 244,
+    "enchantment_no": 332,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "会心時、15秒間自身のスキルチャージ効率【{1}%】UP"
+  },
+  {
+    "id": 245,
+    "enchantment_no": 333,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "会心時、15秒間自身のスキルチャージ効率【{1}%】UP"
+  },
+  {
+    "id": 246,
+    "enchantment_no": 341,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "敵撃破時、15秒間自身の攻撃【{1}%】UP"
+  },
+  {
+    "id": 247,
+    "enchantment_no": 342,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "敵撃破時、15秒間自身の攻撃【{1}%】UP"
+  },
+  {
+    "id": 248,
+    "enchantment_no": 343,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "敵撃破時、15秒間自身の攻撃【{1}%】UP"
+  },
+  {
+    "id": 249,
+    "enchantment_no": 351,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "敵撃破時、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 250,
+    "enchantment_no": 352,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "敵撃破時、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 251,
+    "enchantment_no": 353,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "敵撃破時、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 252,
+    "enchantment_no": 361,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "敵撃破時、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 253,
+    "enchantment_no": 362,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "敵撃破時、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 254,
+    "enchantment_no": 363,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "敵撃破時、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 255,
+    "enchantment_no": 371,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "敵撃破時、15秒間自身のスキルチャージ効率【{1}%】UP"
+  },
+  {
+    "id": 256,
+    "enchantment_no": 372,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "敵撃破時、15秒間自身のスキルチャージ効率【{1}%】UP"
+  },
+  {
+    "id": 257,
+    "enchantment_no": 373,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "敵撃破時、15秒間自身のスキルチャージ効率【{1}%】UP"
+  },
+  {
+    "id": 258,
+    "enchantment_no": 381,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "30秒に1回、15秒間自身の攻撃【{1}%】UP"
+  },
+  {
+    "id": 259,
+    "enchantment_no": 382,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "30秒に1回、15秒間自身の攻撃【{1}%】UP"
+  },
+  {
+    "id": 260,
+    "enchantment_no": 383,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "30秒に1回、15秒間自身の攻撃【{1}%】UP"
+  },
+  {
+    "id": 261,
+    "enchantment_no": 391,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "30秒に1回、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 262,
+    "enchantment_no": 392,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "30秒に1回、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 263,
+    "enchantment_no": 393,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "30秒に1回、15秒間自身の防御【{1}%】UP"
+  },
+  {
+    "id": 264,
+    "enchantment_no": 401,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "30秒に1回、15秒間自身の会心率【{1}%】UP"
+  },
+  {
+    "id": 265,
+    "enchantment_no": 402,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "30秒に1回、15秒間自身の会心率【{1}%】UP"
+  },
+  {
+    "id": 266,
+    "enchantment_no": 403,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "30秒に1回、15秒間自身の会心率【{1}%】UP"
+  },
+  {
+    "id": 267,
+    "enchantment_no": 411,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "30秒に1回、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 268,
+    "enchantment_no": 412,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "30秒に1回、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 269,
+    "enchantment_no": 413,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "30秒に1回、15秒間自身の連撃率【{1}%】UP"
+  },
+  {
+    "id": 270,
+    "enchantment_no": 421,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "FC参加時、15秒間自身の攻撃【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 271,
+    "enchantment_no": 422,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "FC参加時、15秒間自身の攻撃【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 272,
+    "enchantment_no": 423,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "FC参加時、15秒間自身の攻撃【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 273,
+    "enchantment_no": 431,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "FC参加時、15秒間自身の防御【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 274,
+    "enchantment_no": 432,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "FC参加時、15秒間自身の防御【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 275,
+    "enchantment_no": 433,
+    "asset_id": "Defense",
+    "name": "防御UP",
+    "description": "FC参加時、15秒間自身の防御【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 276,
+    "enchantment_no": 441,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "FC参加時、15秒間自身の会心率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 277,
+    "enchantment_no": 442,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "FC参加時、15秒間自身の会心率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 278,
+    "enchantment_no": 443,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "FC参加時、15秒間自身の会心率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 279,
+    "enchantment_no": 451,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "FC参加時、15秒間自身の連撃率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 280,
+    "enchantment_no": 452,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "FC参加時、15秒間自身の連撃率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 281,
+    "enchantment_no": 453,
+    "asset_id": "Attack",
+    "name": "連撃率UP",
+    "description": "FC参加時、15秒間自身の連撃率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 282,
+    "enchantment_no": 461,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "FC参加時、15秒間自身のスキルチャージ効率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 283,
+    "enchantment_no": 462,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "FC参加時、15秒間自身のスキルチャージ効率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 284,
+    "enchantment_no": 463,
+    "asset_id": "SkillChargeUp",
+    "name": "スキルチャージ効率UP",
+    "description": "FC参加時、15秒間自身のスキルチャージ効率【{1}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 286,
+    "enchantment_no": 100001,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。クエスト開始時、自身に紋章：衝撃を【{2}】付与"
+  },
+  {
+    "id": 287,
+    "enchantment_no": 100002,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。クエスト開始時、自身に紋章：衝撃を【{2}】付与"
+  },
+  {
+    "id": 288,
+    "enchantment_no": 100003,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。クエスト開始時、自身に紋章：衝撃を【{2}】付与"
+  },
+  {
+    "id": 289,
+    "enchantment_no": 100011,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心率【{1}%】上昇。紋章：衝撃が消費されたとき、自分のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 290,
+    "enchantment_no": 100012,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心率【{1}%】上昇。紋章：衝撃が消費されたとき、自分のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 291,
+    "enchantment_no": 100013,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心率【{1}%】上昇。紋章：衝撃が消費されたとき、自分のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 292,
+    "enchantment_no": 100021,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。被ダメージ時、10%の確率で、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 293,
+    "enchantment_no": 100022,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。被ダメージ時、10%の確率で、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 294,
+    "enchantment_no": 100023,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。被ダメージ時、10%の確率で、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 295,
+    "enchantment_no": 100031,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。紋章：情熱1ごとに、自身のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 296,
+    "enchantment_no": 100032,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。紋章：情熱1ごとに、自身のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 297,
+    "enchantment_no": 100033,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。紋章：情熱1ごとに、自身のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 298,
+    "enchantment_no": 100041,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。クエスト開始時、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 299,
+    "enchantment_no": 100042,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。クエスト開始時、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 300,
+    "enchantment_no": 100043,
+    "asset_id": "Attack",
+    "name": "攻撃UP",
+    "description": "攻撃【{1}%】上昇。クエスト開始時、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 301,
+    "enchantment_no": 100051,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心率【{1}%】上昇。紋章：衝撃が消費されたとき、15秒間自身の攻撃【{2}%】UP"
+  },
+  {
+    "id": 302,
+    "enchantment_no": 100052,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心率【{1}%】上昇。紋章：衝撃が消費されたとき、15秒間自身の攻撃【{2}%】UP"
+  },
+  {
+    "id": 303,
+    "enchantment_no": 100053,
+    "asset_id": "CriticalRate",
+    "name": "会心率UP",
+    "description": "会心率【{1}%】上昇。紋章：衝撃が消費されたとき、15秒間自身の攻撃【{2}%】UP"
+  },
+  {
+    "id": 304,
+    "enchantment_no": 100061,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。紋章：情熱が付与されたとき、15秒間自分のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 305,
+    "enchantment_no": 100062,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。紋章：情熱が付与されたとき、15秒間自分のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 306,
+    "enchantment_no": 100063,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。紋章：情熱が付与されたとき、15秒間自分のスキルチャージ効率【{2}%】UP"
+  },
+  {
+    "id": 307,
+    "enchantment_no": 100071,
+    "asset_id": "Attack",
+    "name": "攻撃\u0026会心率UP",
+    "description": "攻撃【{1}%】上昇。会心率【{2}%】上昇。"
+  },
+  {
+    "id": 308,
+    "enchantment_no": 100072,
+    "asset_id": "Attack",
+    "name": "攻撃\u0026会心率UP",
+    "description": "攻撃【{1}%】上昇。会心率【{2}%】上昇。"
+  },
+  {
+    "id": 309,
+    "enchantment_no": 100073,
+    "asset_id": "Attack",
+    "name": "攻撃\u0026会心率UP",
+    "description": "攻撃【{1}%】上昇。会心率【{2}%】上昇。"
+  },
+  {
+    "id": 310,
+    "enchantment_no": 100081,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。FC参加時、15秒間自身の攻撃【{2}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 311,
+    "enchantment_no": 100082,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。FC参加時、15秒間自身の攻撃【{2}%】UP（1編成につき1本分のみ効果発動）"
+  },
+  {
+    "id": 312,
+    "enchantment_no": 100083,
+    "asset_id": "Hp",
+    "name": "HP上昇",
+    "description": "HP【{1}%】上昇。FC参加時、15秒間自身の攻撃【{2}%】UP（1編成につき1本分のみ効果発動）"
   }
 ]

@@ -736,5 +736,50 @@
     "display_order": 9430,
     "start_at": "2026-11-30 13:00:00",
     "end_at": "2026-12-05 9:59:59"
+  },
+  {
+    "id": 85,
+    "asset_id": "1020008_1",
+    "target_scene": 52,
+    "param": 300007,
+    "display_order": 9410,
+    "start_at": "2026-12-10 13:00:00",
+    "end_at": "2026-12-16 9:59:59"
+  },
+  {
+    "id": 86,
+    "asset_id": "1020008_2",
+    "target_scene": 52,
+    "param": 300007,
+    "display_order": 9410,
+    "start_at": "2026-12-16 10:00:00",
+    "end_at": "2026-12-21 11:59:59"
+  },
+  {
+    "id": 87,
+    "asset_id": "7020010",
+    "target_scene": 4,
+    "param": 191,
+    "display_order": 9412,
+    "start_at": "2026-12-10 13:00:00",
+    "end_at": "2026-12-29 11:59:59"
+  },
+  {
+    "id": 89,
+    "asset_id": "1093001",
+    "target_scene": 54,
+    "param": 1300001,
+    "display_order": 9000,
+    "start_at": "2026-12-10 13:00:00",
+    "end_at": "2026-12-21 11:59:59"
+  },
+  {
+    "id": 92,
+    "asset_id": "7070001",
+    "target_scene": 63,
+    "param": 101,
+    "display_order": 9413,
+    "start_at": "2026-12-10 13:00:00",
+    "end_at": "2026-12-29 11:59:59"
   }
 ]

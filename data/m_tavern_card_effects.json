@@ -2638,5 +2638,29 @@
     "random_num": 0,
     "effect_type": 10,
     "effect_param": 100
+  },
+  {
+    "id": 503000,
+    "target_type": 101,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 300
+  },
+  {
+    "id": 503001,
+    "target_type": 101,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 300
+  },
+  {
+    "id": 503002,
+    "target_type": 101,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 300
   }
 ]

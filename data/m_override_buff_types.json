@@ -16,5 +16,14 @@
     "name": "ステラレコード",
     "nameEN": "StellarRecord",
     "description": "ステラレコードの力を得た状態"
+  },
+  {
+    "id": 3,
+    "m_character_id": 1300066,
+    "m_buff_types_id": 170,
+    "icon_asset_id": "Aqua",
+    "name": "ブルースター",
+    "nameEN": "Blue Star",
+    "description": "いつもより輝き、力が溜まりきった状態"
   }
 ]

@@ -6226,5 +6226,2372 @@
     "weight": 100,
     "quality": 3,
     "base_power": 300
+  },
+  {
+    "id": 710,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10118,
+    "level": 5,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 711,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10118,
+    "level": 6,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 712,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10118,
+    "level": 7,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 713,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10118,
+    "level": 8,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 714,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10118,
+    "level": 9,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 715,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10118,
+    "level": 10,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 716,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 1,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 717,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 2,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 718,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 3,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 719,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 4,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 720,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 5,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 721,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 6,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 722,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 7,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 723,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 8,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 724,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 725,
+    "enchantment_ability_no": 30101,
+    "m_ability_effect_id": 10119,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 726,
+    "enchantment_ability_no": 30102,
+    "m_ability_effect_id": 10118,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 727,
+    "enchantment_ability_no": 30103,
+    "m_ability_effect_id": 10118,
+    "level": 4,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 728,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 3,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 729,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 4,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 730,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 5,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 731,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 6,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 732,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 7,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 733,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 8,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 734,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 9,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 735,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10120,
+    "level": 10,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 736,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10121,
+    "level": 1,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 737,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10121,
+    "level": 2,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 738,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10121,
+    "level": 3,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 739,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10121,
+    "level": 4,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 740,
+    "enchantment_ability_no": 31101,
+    "m_ability_effect_id": 10121,
+    "level": 5,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 741,
+    "enchantment_ability_no": 31102,
+    "m_ability_effect_id": 10120,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 742,
+    "enchantment_ability_no": 31103,
+    "m_ability_effect_id": 10120,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 743,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 3,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 744,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 4,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 745,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 5,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 746,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 6,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 747,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 7,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 748,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 8,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 749,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 9,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 750,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10122,
+    "level": 10,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 751,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10123,
+    "level": 1,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 752,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10123,
+    "level": 2,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 753,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10123,
+    "level": 3,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 754,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10123,
+    "level": 4,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 755,
+    "enchantment_ability_no": 32101,
+    "m_ability_effect_id": 10123,
+    "level": 5,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 756,
+    "enchantment_ability_no": 32102,
+    "m_ability_effect_id": 10122,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 757,
+    "enchantment_ability_no": 32103,
+    "m_ability_effect_id": 10122,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 758,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 3,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 759,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 4,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 760,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 5,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 761,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 6,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 762,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 7,
+    "weight": 150000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 763,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 8,
+    "weight": 150000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 764,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 765,
+    "enchantment_ability_no": 33101,
+    "m_ability_effect_id": 10124,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 766,
+    "enchantment_ability_no": 33102,
+    "m_ability_effect_id": 10124,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 767,
+    "enchantment_ability_no": 33103,
+    "m_ability_effect_id": 10124,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 768,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10126,
+    "level": 5,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 769,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10126,
+    "level": 6,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 770,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10126,
+    "level": 7,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 771,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10126,
+    "level": 8,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 772,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10126,
+    "level": 9,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 773,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10126,
+    "level": 10,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 774,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 1,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 775,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 2,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 776,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 3,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 777,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 4,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 778,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 5,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 779,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 6,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 780,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 7,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 781,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 8,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 782,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 783,
+    "enchantment_ability_no": 34101,
+    "m_ability_effect_id": 10127,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 784,
+    "enchantment_ability_no": 34102,
+    "m_ability_effect_id": 10126,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 785,
+    "enchantment_ability_no": 34103,
+    "m_ability_effect_id": 10126,
+    "level": 4,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 786,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10128,
+    "level": 5,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 787,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10128,
+    "level": 6,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 788,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10128,
+    "level": 7,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 789,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10128,
+    "level": 8,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 790,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10128,
+    "level": 9,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 791,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10128,
+    "level": 10,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 792,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 1,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 793,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 2,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 794,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 3,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 795,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 4,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 796,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 5,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 797,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 6,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 798,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 7,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 799,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 8,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 800,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 801,
+    "enchantment_ability_no": 35101,
+    "m_ability_effect_id": 10129,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 802,
+    "enchantment_ability_no": 35102,
+    "m_ability_effect_id": 10128,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 803,
+    "enchantment_ability_no": 35103,
+    "m_ability_effect_id": 10128,
+    "level": 4,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 804,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 3,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 805,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 4,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 806,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 5,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 807,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 6,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 808,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 7,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 809,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 8,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 810,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 9,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 811,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10130,
+    "level": 10,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 812,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10131,
+    "level": 1,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 813,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10131,
+    "level": 2,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 814,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10131,
+    "level": 3,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 815,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10131,
+    "level": 4,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 816,
+    "enchantment_ability_no": 36101,
+    "m_ability_effect_id": 10131,
+    "level": 5,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 817,
+    "enchantment_ability_no": 36102,
+    "m_ability_effect_id": 10130,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 818,
+    "enchantment_ability_no": 36103,
+    "m_ability_effect_id": 10130,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 819,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 3,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 820,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 4,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 821,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 5,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 822,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 6,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 823,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 7,
+    "weight": 150000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 824,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 8,
+    "weight": 150000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 825,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 826,
+    "enchantment_ability_no": 37101,
+    "m_ability_effect_id": 10132,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 827,
+    "enchantment_ability_no": 37102,
+    "m_ability_effect_id": 10132,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 828,
+    "enchantment_ability_no": 37103,
+    "m_ability_effect_id": 10132,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 829,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10134,
+    "level": 5,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 830,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10134,
+    "level": 6,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 831,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10134,
+    "level": 7,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 832,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10134,
+    "level": 8,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 833,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10134,
+    "level": 9,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 834,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10134,
+    "level": 10,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 835,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 1,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 836,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 2,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 837,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 3,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 838,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 4,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 839,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 5,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 840,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 6,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 841,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 7,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 842,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 8,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 843,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 844,
+    "enchantment_ability_no": 38101,
+    "m_ability_effect_id": 10135,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 845,
+    "enchantment_ability_no": 38102,
+    "m_ability_effect_id": 10134,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 846,
+    "enchantment_ability_no": 38103,
+    "m_ability_effect_id": 10134,
+    "level": 4,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 847,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10136,
+    "level": 5,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 848,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10136,
+    "level": 6,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 849,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10136,
+    "level": 7,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 850,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10136,
+    "level": 8,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 851,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10136,
+    "level": 9,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 852,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10136,
+    "level": 10,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 853,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 1,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 854,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 2,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 855,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 3,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 856,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 4,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 857,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 5,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 858,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 6,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 859,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 7,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 860,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 8,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 861,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 862,
+    "enchantment_ability_no": 39101,
+    "m_ability_effect_id": 10137,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 863,
+    "enchantment_ability_no": 39102,
+    "m_ability_effect_id": 10136,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 864,
+    "enchantment_ability_no": 39103,
+    "m_ability_effect_id": 10136,
+    "level": 4,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 865,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 3,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 866,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 4,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 867,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 5,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 868,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 6,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 869,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 7,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 870,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 8,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 871,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 9,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 872,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10138,
+    "level": 10,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 873,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10139,
+    "level": 1,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 874,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10139,
+    "level": 2,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 875,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10139,
+    "level": 3,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 876,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10139,
+    "level": 4,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 877,
+    "enchantment_ability_no": 40101,
+    "m_ability_effect_id": 10139,
+    "level": 5,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 878,
+    "enchantment_ability_no": 40102,
+    "m_ability_effect_id": 10138,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 879,
+    "enchantment_ability_no": 40103,
+    "m_ability_effect_id": 10138,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 880,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 3,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 881,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 4,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 882,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 5,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 883,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 6,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 884,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 7,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 885,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 8,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 886,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 9,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 887,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10140,
+    "level": 10,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 888,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10141,
+    "level": 1,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 889,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10141,
+    "level": 2,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 890,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10141,
+    "level": 3,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 891,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10141,
+    "level": 4,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 892,
+    "enchantment_ability_no": 41101,
+    "m_ability_effect_id": 10141,
+    "level": 5,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 893,
+    "enchantment_ability_no": 41102,
+    "m_ability_effect_id": 10140,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 894,
+    "enchantment_ability_no": 41103,
+    "m_ability_effect_id": 10140,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 895,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10142,
+    "level": 5,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 896,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10142,
+    "level": 6,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 897,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10142,
+    "level": 7,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 898,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10142,
+    "level": 8,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 899,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10142,
+    "level": 9,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 900,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10142,
+    "level": 10,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 901,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 1,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 902,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 2,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 903,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 3,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 904,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 4,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 905,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 5,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 906,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 6,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 907,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 7,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 908,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 8,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 909,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 910,
+    "enchantment_ability_no": 42101,
+    "m_ability_effect_id": 10143,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 911,
+    "enchantment_ability_no": 42102,
+    "m_ability_effect_id": 10142,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 912,
+    "enchantment_ability_no": 42103,
+    "m_ability_effect_id": 10142,
+    "level": 4,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 913,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10144,
+    "level": 5,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 914,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10144,
+    "level": 6,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 915,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10144,
+    "level": 7,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 916,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10144,
+    "level": 8,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 917,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10144,
+    "level": 9,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 918,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10144,
+    "level": 10,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 919,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 1,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 920,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 2,
+    "weight": 81250,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 921,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 3,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 922,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 4,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 923,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 5,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 924,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 6,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 925,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 7,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 926,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 8,
+    "weight": 50000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 927,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 928,
+    "enchantment_ability_no": 43101,
+    "m_ability_effect_id": 10145,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 929,
+    "enchantment_ability_no": 43102,
+    "m_ability_effect_id": 10144,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 930,
+    "enchantment_ability_no": 43103,
+    "m_ability_effect_id": 10144,
+    "level": 4,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 931,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 3,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 932,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 4,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 933,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 5,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 934,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 6,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 935,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 7,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 936,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 8,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 937,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 9,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 938,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10146,
+    "level": 10,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 939,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10147,
+    "level": 1,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 940,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10147,
+    "level": 2,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 941,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10147,
+    "level": 3,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 942,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10147,
+    "level": 4,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 943,
+    "enchantment_ability_no": 44101,
+    "m_ability_effect_id": 10147,
+    "level": 5,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 944,
+    "enchantment_ability_no": 44102,
+    "m_ability_effect_id": 10146,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 945,
+    "enchantment_ability_no": 44103,
+    "m_ability_effect_id": 10146,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 946,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 3,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 947,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 4,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 948,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 5,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 949,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 6,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 950,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 7,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 951,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 8,
+    "weight": 108333,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 952,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 9,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 953,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10148,
+    "level": 10,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 954,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10149,
+    "level": 1,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 955,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10149,
+    "level": 2,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 956,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10149,
+    "level": 3,
+    "weight": 60000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 957,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10149,
+    "level": 4,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 958,
+    "enchantment_ability_no": 45101,
+    "m_ability_effect_id": 10149,
+    "level": 5,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 959,
+    "enchantment_ability_no": 45102,
+    "m_ability_effect_id": 10148,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 960,
+    "enchantment_ability_no": 45103,
+    "m_ability_effect_id": 10148,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 961,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 3,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 962,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 4,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 963,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 5,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 964,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 6,
+    "weight": 162500,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 965,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 7,
+    "weight": 150000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 966,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 8,
+    "weight": 150000,
+    "quality": 2,
+    "base_power": 200
+  },
+  {
+    "id": 967,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 9,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 968,
+    "enchantment_ability_no": 46101,
+    "m_ability_effect_id": 10150,
+    "level": 10,
+    "weight": 25000,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 969,
+    "enchantment_ability_no": 46102,
+    "m_ability_effect_id": 10150,
+    "level": 1,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 970,
+    "enchantment_ability_no": 46103,
+    "m_ability_effect_id": 10150,
+    "level": 2,
+    "weight": 100,
+    "quality": 1,
+    "base_power": 100
+  },
+  {
+    "id": 972,
+    "enchantment_ability_no": 105201,
+    "m_ability_effect_id": 10511,
+    "level": 1,
+    "weight": 100,
+    "quality": 3,
+    "base_power": 300
+  },
+  {
+    "id": 973,
+    "enchantment_ability_no": 105202,
+    "m_ability_effect_id": 10014,
+    "level": 10,
+    "weight": 100,
+    "quality": 3,
+    "base_power": 300
   }
 ]

@@ -2916,6 +2916,24 @@
     "m_enemy_parameter_id": 20001013
   },
   {
+    "id": 20002011,
+    "m_enemy_id": 2000201,
+    "phase": 1,
+    "m_enemy_parameter_id": 20002011
+  },
+  {
+    "id": 20002012,
+    "m_enemy_id": 2000201,
+    "phase": 2,
+    "m_enemy_parameter_id": 20002012
+  },
+  {
+    "id": 20002013,
+    "m_enemy_id": 2000201,
+    "phase": 3,
+    "m_enemy_parameter_id": 20002013
+  },
+  {
     "id": 1101001011,
     "m_enemy_id": 110100101,
     "phase": 1,
@@ -3166,6 +3184,60 @@
     "m_enemy_id": 130800101,
     "phase": 3,
     "m_enemy_parameter_id": 1308001013
+  },
+  {
+    "id": 1109001011,
+    "m_enemy_id": 110900101,
+    "phase": 1,
+    "m_enemy_parameter_id": 1109001011
+  },
+  {
+    "id": 1109001012,
+    "m_enemy_id": 110900101,
+    "phase": 2,
+    "m_enemy_parameter_id": 1109001012
+  },
+  {
+    "id": 1109001013,
+    "m_enemy_id": 110900101,
+    "phase": 3,
+    "m_enemy_parameter_id": 1109001013
+  },
+  {
+    "id": 1209001011,
+    "m_enemy_id": 120900101,
+    "phase": 1,
+    "m_enemy_parameter_id": 1209001011
+  },
+  {
+    "id": 1209001012,
+    "m_enemy_id": 120900101,
+    "phase": 2,
+    "m_enemy_parameter_id": 1209001012
+  },
+  {
+    "id": 1209001013,
+    "m_enemy_id": 120900101,
+    "phase": 3,
+    "m_enemy_parameter_id": 1209001013
+  },
+  {
+    "id": 1309001011,
+    "m_enemy_id": 130900101,
+    "phase": 1,
+    "m_enemy_parameter_id": 1309001011
+  },
+  {
+    "id": 1309001012,
+    "m_enemy_id": 130900101,
+    "phase": 2,
+    "m_enemy_parameter_id": 1309001012
+  },
+  {
+    "id": 1309001013,
+    "m_enemy_id": 130900101,
+    "phase": 3,
+    "m_enemy_parameter_id": 1309001013
   },
   {
     "id": 2200101011,
@@ -6120,6 +6192,564 @@
     "m_enemy_parameter_id": 2203206013
   },
   {
+    "id": 2203701011,
+    "m_enemy_id": 220370101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203701011
+  },
+  {
+    "id": 2203701012,
+    "m_enemy_id": 220370101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203701012
+  },
+  {
+    "id": 2203701013,
+    "m_enemy_id": 220370101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203701013
+  },
+  {
+    "id": 2203702011,
+    "m_enemy_id": 220370201,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203702011
+  },
+  {
+    "id": 2203702012,
+    "m_enemy_id": 220370201,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203702012
+  },
+  {
+    "id": 2203702013,
+    "m_enemy_id": 220370201,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203702013
+  },
+  {
+    "id": 2203703011,
+    "m_enemy_id": 220370301,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203703011
+  },
+  {
+    "id": 2203703012,
+    "m_enemy_id": 220370301,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203703012
+  },
+  {
+    "id": 2203703013,
+    "m_enemy_id": 220370301,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203703013
+  },
+  {
+    "id": 2203704011,
+    "m_enemy_id": 220370401,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203704011
+  },
+  {
+    "id": 2203704012,
+    "m_enemy_id": 220370401,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203704012
+  },
+  {
+    "id": 2203704013,
+    "m_enemy_id": 220370401,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203704013
+  },
+  {
+    "id": 2203705011,
+    "m_enemy_id": 220370501,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203705011
+  },
+  {
+    "id": 2203705012,
+    "m_enemy_id": 220370501,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203705012
+  },
+  {
+    "id": 2203705013,
+    "m_enemy_id": 220370501,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203705013
+  },
+  {
+    "id": 2203706011,
+    "m_enemy_id": 220370601,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203706011
+  },
+  {
+    "id": 2203706012,
+    "m_enemy_id": 220370601,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203706012
+  },
+  {
+    "id": 2203706013,
+    "m_enemy_id": 220370601,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203706013
+  },
+  {
+    "id": 2203707011,
+    "m_enemy_id": 220370701,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203707011
+  },
+  {
+    "id": 2203707012,
+    "m_enemy_id": 220370701,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203707012
+  },
+  {
+    "id": 2203707013,
+    "m_enemy_id": 220370701,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203707013
+  },
+  {
+    "id": 2203801011,
+    "m_enemy_id": 220380101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203801011
+  },
+  {
+    "id": 2203801012,
+    "m_enemy_id": 220380101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203801012
+  },
+  {
+    "id": 2203801013,
+    "m_enemy_id": 220380101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203801013
+  },
+  {
+    "id": 2203901011,
+    "m_enemy_id": 220390101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2203901011
+  },
+  {
+    "id": 2203901012,
+    "m_enemy_id": 220390101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2203901012
+  },
+  {
+    "id": 2203901013,
+    "m_enemy_id": 220390101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2203901013
+  },
+  {
+    "id": 2204001011,
+    "m_enemy_id": 220400101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204001011
+  },
+  {
+    "id": 2204001012,
+    "m_enemy_id": 220400101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204001012
+  },
+  {
+    "id": 2204001013,
+    "m_enemy_id": 220400101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204001013
+  },
+  {
+    "id": 2204101011,
+    "m_enemy_id": 220410101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204101011
+  },
+  {
+    "id": 2204101012,
+    "m_enemy_id": 220410101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204101012
+  },
+  {
+    "id": 2204101013,
+    "m_enemy_id": 220410101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204101013
+  },
+  {
+    "id": 2204207012,
+    "m_enemy_id": 220420701,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204207012
+  },
+  {
+    "id": 2204207013,
+    "m_enemy_id": 220420701,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204207013
+  },
+  {
+    "id": 2204201011,
+    "m_enemy_id": 220420101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204201011
+  },
+  {
+    "id": 2204201012,
+    "m_enemy_id": 220420101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204201012
+  },
+  {
+    "id": 2204201013,
+    "m_enemy_id": 220420101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204201013
+  },
+  {
+    "id": 2204202011,
+    "m_enemy_id": 220420201,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204202011
+  },
+  {
+    "id": 2204202012,
+    "m_enemy_id": 220420201,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204202012
+  },
+  {
+    "id": 2204202013,
+    "m_enemy_id": 220420201,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204202013
+  },
+  {
+    "id": 2204203011,
+    "m_enemy_id": 220420301,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204203011
+  },
+  {
+    "id": 2204203012,
+    "m_enemy_id": 220420301,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204203012
+  },
+  {
+    "id": 2204203013,
+    "m_enemy_id": 220420301,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204203013
+  },
+  {
+    "id": 2204204011,
+    "m_enemy_id": 220420401,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204204011
+  },
+  {
+    "id": 2204204012,
+    "m_enemy_id": 220420401,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204204012
+  },
+  {
+    "id": 2204204013,
+    "m_enemy_id": 220420401,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204204013
+  },
+  {
+    "id": 2204205011,
+    "m_enemy_id": 220420501,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204205011
+  },
+  {
+    "id": 2204205012,
+    "m_enemy_id": 220420501,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204205012
+  },
+  {
+    "id": 2204205013,
+    "m_enemy_id": 220420501,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204205013
+  },
+  {
+    "id": 2204206011,
+    "m_enemy_id": 220420601,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204206011
+  },
+  {
+    "id": 2204206012,
+    "m_enemy_id": 220420601,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204206012
+  },
+  {
+    "id": 2204206013,
+    "m_enemy_id": 220420601,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204206013
+  },
+  {
+    "id": 2204207011,
+    "m_enemy_id": 220420701,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204207011
+  },
+  {
+    "id": 2204301011,
+    "m_enemy_id": 220430101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204301011
+  },
+  {
+    "id": 2204301012,
+    "m_enemy_id": 220430101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204301012
+  },
+  {
+    "id": 2204301013,
+    "m_enemy_id": 220430101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204301013
+  },
+  {
+    "id": 2204401011,
+    "m_enemy_id": 220440101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204401011
+  },
+  {
+    "id": 2204401012,
+    "m_enemy_id": 220440101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204401012
+  },
+  {
+    "id": 2204401013,
+    "m_enemy_id": 220440101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204401013
+  },
+  {
+    "id": 2204402011,
+    "m_enemy_id": 220440201,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204402011
+  },
+  {
+    "id": 2204402012,
+    "m_enemy_id": 220440201,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204402012
+  },
+  {
+    "id": 2204402013,
+    "m_enemy_id": 220440201,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204402013
+  },
+  {
+    "id": 2204403011,
+    "m_enemy_id": 220440301,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204403011
+  },
+  {
+    "id": 2204403012,
+    "m_enemy_id": 220440301,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204403012
+  },
+  {
+    "id": 2204403013,
+    "m_enemy_id": 220440301,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204403013
+  },
+  {
+    "id": 2204501011,
+    "m_enemy_id": 220450101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204501011
+  },
+  {
+    "id": 2204501012,
+    "m_enemy_id": 220450101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204501012
+  },
+  {
+    "id": 2204501013,
+    "m_enemy_id": 220450101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204501013
+  },
+  {
+    "id": 2204502011,
+    "m_enemy_id": 220450201,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204502011
+  },
+  {
+    "id": 2204502012,
+    "m_enemy_id": 220450201,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204502012
+  },
+  {
+    "id": 2204502013,
+    "m_enemy_id": 220450201,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204502013
+  },
+  {
+    "id": 2204503011,
+    "m_enemy_id": 220450301,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204503011
+  },
+  {
+    "id": 2204503012,
+    "m_enemy_id": 220450301,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204503012
+  },
+  {
+    "id": 2204503013,
+    "m_enemy_id": 220450301,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204503013
+  },
+  {
+    "id": 2204601011,
+    "m_enemy_id": 220460101,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204601011
+  },
+  {
+    "id": 2204601012,
+    "m_enemy_id": 220460101,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204601012
+  },
+  {
+    "id": 2204601013,
+    "m_enemy_id": 220460101,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204601013
+  },
+  {
+    "id": 2204602011,
+    "m_enemy_id": 220460201,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204602011
+  },
+  {
+    "id": 2204602012,
+    "m_enemy_id": 220460201,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204602012
+  },
+  {
+    "id": 2204602013,
+    "m_enemy_id": 220460201,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204602013
+  },
+  {
+    "id": 2204603011,
+    "m_enemy_id": 220460301,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204603011
+  },
+  {
+    "id": 2204603012,
+    "m_enemy_id": 220460301,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204603012
+  },
+  {
+    "id": 2204603013,
+    "m_enemy_id": 220460301,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204603013
+  },
+  {
+    "id": 2204604011,
+    "m_enemy_id": 220460401,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204604011
+  },
+  {
+    "id": 2204604012,
+    "m_enemy_id": 220460401,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204604012
+  },
+  {
+    "id": 2204604013,
+    "m_enemy_id": 220460401,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204604013
+  },
+  {
+    "id": 2204605011,
+    "m_enemy_id": 220460501,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204605011
+  },
+  {
+    "id": 2204605012,
+    "m_enemy_id": 220460501,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204605012
+  },
+  {
+    "id": 2204605013,
+    "m_enemy_id": 220460501,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204605013
+  },
+  {
+    "id": 2204606011,
+    "m_enemy_id": 220460601,
+    "phase": 1,
+    "m_enemy_parameter_id": 2204606011
+  },
+  {
+    "id": 2204606012,
+    "m_enemy_id": 220460601,
+    "phase": 2,
+    "m_enemy_parameter_id": 2204606012
+  },
+  {
+    "id": 2204606013,
+    "m_enemy_id": 220460601,
+    "phase": 3,
+    "m_enemy_parameter_id": 2204606013
+  },
+  {
     "id": 4200101011,
     "m_enemy_id": 420010101,
     "phase": 1,
@@ -6766,5 +7396,545 @@
     "m_enemy_id": 420020501,
     "phase": 30,
     "m_enemy_parameter_id": 4200205015
+  },
+  {
+    "id": 5101001011,
+    "m_enemy_id": 510100101,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101001011
+  },
+  {
+    "id": 5101001012,
+    "m_enemy_id": 510100101,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101001012
+  },
+  {
+    "id": 5101001013,
+    "m_enemy_id": 510100101,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101001013
+  },
+  {
+    "id": 5101002011,
+    "m_enemy_id": 510100201,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101002011
+  },
+  {
+    "id": 5101002012,
+    "m_enemy_id": 510100201,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101002012
+  },
+  {
+    "id": 5101002013,
+    "m_enemy_id": 510100201,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101002013
+  },
+  {
+    "id": 5101003011,
+    "m_enemy_id": 510100301,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101003011
+  },
+  {
+    "id": 5101003012,
+    "m_enemy_id": 510100301,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101003012
+  },
+  {
+    "id": 5101003013,
+    "m_enemy_id": 510100301,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101003013
+  },
+  {
+    "id": 5101004011,
+    "m_enemy_id": 510100401,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101004011
+  },
+  {
+    "id": 5101004012,
+    "m_enemy_id": 510100401,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101004012
+  },
+  {
+    "id": 5101004013,
+    "m_enemy_id": 510100401,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101004013
+  },
+  {
+    "id": 5101005011,
+    "m_enemy_id": 510100501,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101005011
+  },
+  {
+    "id": 5101005012,
+    "m_enemy_id": 510100501,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101005012
+  },
+  {
+    "id": 5101005013,
+    "m_enemy_id": 510100501,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101005013
+  },
+  {
+    "id": 5101006011,
+    "m_enemy_id": 510100601,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101006011
+  },
+  {
+    "id": 5101006012,
+    "m_enemy_id": 510100601,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101006012
+  },
+  {
+    "id": 5101006013,
+    "m_enemy_id": 510100601,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101006013
+  },
+  {
+    "id": 5101007011,
+    "m_enemy_id": 510100701,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101007011
+  },
+  {
+    "id": 5101007012,
+    "m_enemy_id": 510100701,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101007012
+  },
+  {
+    "id": 5101007013,
+    "m_enemy_id": 510100701,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101007013
+  },
+  {
+    "id": 5101008011,
+    "m_enemy_id": 510100801,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101008011
+  },
+  {
+    "id": 5101008012,
+    "m_enemy_id": 510100801,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101008012
+  },
+  {
+    "id": 5101008013,
+    "m_enemy_id": 510100801,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101008013
+  },
+  {
+    "id": 5101009011,
+    "m_enemy_id": 510100901,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101009011
+  },
+  {
+    "id": 5101009012,
+    "m_enemy_id": 510100901,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101009012
+  },
+  {
+    "id": 5101009013,
+    "m_enemy_id": 510100901,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101009013
+  },
+  {
+    "id": 5101010011,
+    "m_enemy_id": 510101001,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101010011
+  },
+  {
+    "id": 5101010012,
+    "m_enemy_id": 510101001,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101010012
+  },
+  {
+    "id": 5101010013,
+    "m_enemy_id": 510101001,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101010013
+  },
+  {
+    "id": 5101011011,
+    "m_enemy_id": 510101101,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101011011
+  },
+  {
+    "id": 5101011012,
+    "m_enemy_id": 510101101,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101011012
+  },
+  {
+    "id": 5101011013,
+    "m_enemy_id": 510101101,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101011013
+  },
+  {
+    "id": 5101012011,
+    "m_enemy_id": 510101201,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101012011
+  },
+  {
+    "id": 5101012012,
+    "m_enemy_id": 510101201,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101012012
+  },
+  {
+    "id": 5101012013,
+    "m_enemy_id": 510101201,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101012013
+  },
+  {
+    "id": 5101013011,
+    "m_enemy_id": 510101301,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101013011
+  },
+  {
+    "id": 5101013012,
+    "m_enemy_id": 510101301,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101013012
+  },
+  {
+    "id": 5101013013,
+    "m_enemy_id": 510101301,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101013013
+  },
+  {
+    "id": 5101014011,
+    "m_enemy_id": 510101401,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101014011
+  },
+  {
+    "id": 5101014012,
+    "m_enemy_id": 510101401,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101014012
+  },
+  {
+    "id": 5101014013,
+    "m_enemy_id": 510101401,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101014013
+  },
+  {
+    "id": 5101015011,
+    "m_enemy_id": 510101501,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101015011
+  },
+  {
+    "id": 5101015012,
+    "m_enemy_id": 510101501,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101015012
+  },
+  {
+    "id": 5101015013,
+    "m_enemy_id": 510101501,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101015013
+  },
+  {
+    "id": 5101016011,
+    "m_enemy_id": 510101601,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101016011
+  },
+  {
+    "id": 5101016012,
+    "m_enemy_id": 510101601,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101016012
+  },
+  {
+    "id": 5101016013,
+    "m_enemy_id": 510101601,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101016013
+  },
+  {
+    "id": 5101017011,
+    "m_enemy_id": 510101701,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101017011
+  },
+  {
+    "id": 5101017012,
+    "m_enemy_id": 510101701,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101017012
+  },
+  {
+    "id": 5101017013,
+    "m_enemy_id": 510101701,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101017013
+  },
+  {
+    "id": 5101018011,
+    "m_enemy_id": 510101801,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101018011
+  },
+  {
+    "id": 5101018012,
+    "m_enemy_id": 510101801,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101018012
+  },
+  {
+    "id": 5101018013,
+    "m_enemy_id": 510101801,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101018013
+  },
+  {
+    "id": 5101019011,
+    "m_enemy_id": 510101901,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101019011
+  },
+  {
+    "id": 5101019012,
+    "m_enemy_id": 510101901,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101019012
+  },
+  {
+    "id": 5101019013,
+    "m_enemy_id": 510101901,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101019013
+  },
+  {
+    "id": 5101020011,
+    "m_enemy_id": 510102001,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101020011
+  },
+  {
+    "id": 5101020012,
+    "m_enemy_id": 510102001,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101020012
+  },
+  {
+    "id": 5101020013,
+    "m_enemy_id": 510102001,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101020013
+  },
+  {
+    "id": 5101021011,
+    "m_enemy_id": 510102101,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101021011
+  },
+  {
+    "id": 5101021012,
+    "m_enemy_id": 510102101,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101021012
+  },
+  {
+    "id": 5101021013,
+    "m_enemy_id": 510102101,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101021013
+  },
+  {
+    "id": 5101022011,
+    "m_enemy_id": 510102201,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101022011
+  },
+  {
+    "id": 5101022012,
+    "m_enemy_id": 510102201,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101022012
+  },
+  {
+    "id": 5101022013,
+    "m_enemy_id": 510102201,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101022013
+  },
+  {
+    "id": 5101023011,
+    "m_enemy_id": 510102301,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101023011
+  },
+  {
+    "id": 5101023012,
+    "m_enemy_id": 510102301,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101023012
+  },
+  {
+    "id": 5101023013,
+    "m_enemy_id": 510102301,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101023013
+  },
+  {
+    "id": 5101024011,
+    "m_enemy_id": 510102401,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101024011
+  },
+  {
+    "id": 5101024012,
+    "m_enemy_id": 510102401,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101024012
+  },
+  {
+    "id": 5101024013,
+    "m_enemy_id": 510102401,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101024013
+  },
+  {
+    "id": 5101025011,
+    "m_enemy_id": 510102501,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101025011
+  },
+  {
+    "id": 5101025012,
+    "m_enemy_id": 510102501,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101025012
+  },
+  {
+    "id": 5101025013,
+    "m_enemy_id": 510102501,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101025013
+  },
+  {
+    "id": 5101026011,
+    "m_enemy_id": 510102601,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101026011
+  },
+  {
+    "id": 5101026012,
+    "m_enemy_id": 510102601,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101026012
+  },
+  {
+    "id": 5101026013,
+    "m_enemy_id": 510102601,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101026013
+  },
+  {
+    "id": 5101027011,
+    "m_enemy_id": 510102701,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101027011
+  },
+  {
+    "id": 5101027012,
+    "m_enemy_id": 510102701,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101027012
+  },
+  {
+    "id": 5101027013,
+    "m_enemy_id": 510102701,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101027013
+  },
+  {
+    "id": 5101028011,
+    "m_enemy_id": 510102801,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101028011
+  },
+  {
+    "id": 5101028012,
+    "m_enemy_id": 510102801,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101028012
+  },
+  {
+    "id": 5101028013,
+    "m_enemy_id": 510102801,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101028013
+  },
+  {
+    "id": 5101029011,
+    "m_enemy_id": 510102901,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101029011
+  },
+  {
+    "id": 5101029012,
+    "m_enemy_id": 510102901,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101029012
+  },
+  {
+    "id": 5101029013,
+    "m_enemy_id": 510102901,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101029013
+  },
+  {
+    "id": 5101030011,
+    "m_enemy_id": 510103001,
+    "phase": 1,
+    "m_enemy_parameter_id": 5101030011
+  },
+  {
+    "id": 5101030012,
+    "m_enemy_id": 510103001,
+    "phase": 2,
+    "m_enemy_parameter_id": 5101030012
+  },
+  {
+    "id": 5101030013,
+    "m_enemy_id": 510103001,
+    "phase": 3,
+    "m_enemy_parameter_id": 5101030013
   }
 ]

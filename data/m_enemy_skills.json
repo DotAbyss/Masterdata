@@ -1905,7 +1905,7 @@
     "skill_type": 20,
     "timeline": "Skill001A",
     "name": "プリデーションα",
-    "description": "味方全体を対象に最大HP【{[FORCE_DAMAGE.MAX_HP_PERMILLE]}】分のダメージ / 自身にこの攻撃で戦闘不能にした味方の数に応じた数の飽食を付与\n\n飽食：スタック数に応じて攻撃力・防御力・攻撃間隔が上昇する状態。時間経過でスタック数が減少する"
+    "description": "味方全体を対象に最大HP【{[FORCE_DAMAGE.MAX_HP_PERMILLE]}】分のダメージ / 自身にこの攻撃で戦闘不能にした味方の数に応じた数の飽食を付与\n\n飽食：スタック数に応じて攻撃力・防御力が上昇し、攻撃間隔が減少した状態。時間経過でスタック数が減少する"
   },
   {
     "id": 20265010203,
@@ -1959,7 +1959,7 @@
     "skill_type": 20,
     "timeline": "Skill001A",
     "name": "プリデーションα",
-    "description": "自身に飽食【3スタック】を付与 / 味方全体を対象に最大HP【{[FORCE_DAMAGE.MAX_HP_PERMILLE]}】分のダメージ / 自身にこの攻撃で戦闘不能にした味方の数に応じた数の飽食を付与\n\n飽食：スタック数に応じて攻撃力・防御力・会心率が上昇し。攻撃間隔が減少した状態。時間経過でスタック数が減少する"
+    "description": "自身に飽食【3スタック】を付与 / 味方全体を対象に最大HP【{[FORCE_DAMAGE.MAX_HP_PERMILLE]}】分のダメージ / 自身にこの攻撃で戦闘不能にした味方の数に応じた数の飽食を付与\n\n飽食：スタック数に応じて攻撃力・防御力・会心率が上昇し、攻撃間隔が減少した状態。時間経過でスタック数が減少する"
   },
   {
     "id": 20265010303,
@@ -2013,7 +2013,7 @@
     "skill_type": 20,
     "timeline": "Skill001A",
     "name": "プリデーションα",
-    "description": "自身に飽食【3スタック】を付与 / 味方全体を対象に最大HP【{[FORCE_DAMAGE.MAX_HP_PERMILLE]}】分のダメージ / 自身にこの攻撃で戦闘不能にした味方の数に応じた数の飽食を付与\n\n飽食：スタック数に応じて攻撃力・防御力・会心率が上昇し。攻撃間隔が減少した状態。時間経過でスタック数が減少する"
+    "description": "自身に飽食【3スタック】を付与 / 味方全体を対象に最大HP【{[FORCE_DAMAGE.MAX_HP_PERMILLE]}】分のダメージ / 自身にこの攻撃で戦闘不能にした味方の数に応じた数の飽食を付与\n\n飽食：スタック数に応じて攻撃力・防御力・会心率が上昇し、攻撃間隔が減少した状態。時間経過でスタック数が減少する"
   },
   {
     "id": 20265010403,
@@ -4957,5 +4957,230 @@
     "timeline": "Skill01",
     "name": "シールドバッシュ",
     "description": "敵1体に【1HIT / 合計340%】ダメージ"
+  },
+  {
+    "id": 20530010101,
+    "asset_id": "2053001",
+    "ai_id": "1",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター3体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT:1]}】ダメージ / 対象の福音Lvが1上昇（最大5）\n\n福音：Lvに応じて与ダメージと与回復量が上昇、\u003cmark=#ffffffff\u003e厄災からの被ダメージが上昇\u003c/mark\u003eする状態 / フォースチェインに参加するとLvが1減少"
+  },
+  {
+    "id": 20530010103,
+    "asset_id": "2053001",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "RevelationPeaceMind",
+    "name": "安寧の天啓",
+    "description": "安寧の天啓を唱える。 \n\n安寧の天啓：敵全体の被ダメージが【50%】減少 / \u003cmark=#ffffffff\u003e与回復量が【50%】減少\u003c/mark\u003e"
+  },
+  {
+    "id": 20530010105,
+    "asset_id": "2053001",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "Martyrdom",
+    "name": "殉教令",
+    "description": "敵全体に【3HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象の福音Lvに応じてランダムな弱体効果を付与"
+  },
+  {
+    "id": 20530010106,
+    "asset_id": "2053001",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "SweetWhisper",
+    "name": "甘言の囁き",
+    "description": "敵キャラクター全体の福音Lvが1上昇（最大5） / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20530010107,
+    "asset_id": "2053001",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "Punishment",
+    "name": "パニッシュメント",
+    "description": "最も近い敵4体に【1HIT / 合計180%】ダメージ"
+  },
+  {
+    "id": 20530010108,
+    "asset_id": "2053001",
+    "ai_id": "1",
+    "skill_type": 20,
+    "timeline": "MindBreak",
+    "name": "マインドブレイク",
+    "description": "最も福音Lvが低い敵1体を中心とした範囲内の敵全体に【5HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象の福音Lvが2上昇（最大5）"
+  },
+  {
+    "id": 20530010109,
+    "asset_id": "2053001",
+    "ai_id": "1",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "救済の光",
+    "description": "敵全体の福音Lvを5上昇（最大5） / 敵全体に【15HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック（小）"
+  },
+  {
+    "id": 20530010201,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター3体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT:1]}】ダメージ / 対象の福音Lvが1上昇（最大5）\n\n福音：Lvに応じて与ダメージと与回復量が上昇、\u003cmark=#ffffffff\u003e厄災からの被ダメージが上昇\u003c/mark\u003eする状態 / フォースチェインに参加するとLvが1減少"
+  },
+  {
+    "id": 20530010202,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "RevelationAlms",
+    "name": "施しの天啓",
+    "description": "施しの天啓を唱える。 \n\n施しの天啓：敵がマナクリスタルの発動に必要なマナが【20%】減少 / \u003cmark=#ffffffff\u003eマナクリスタル発動時、対象のマナクリスタルを封印【20秒】\u003c/mark\u003e"
+  },
+  {
+    "id": 20530010203,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "RevelationPeaceMind",
+    "name": "安寧の天啓",
+    "description": "安寧の天啓を唱える。 \n\n安寧の天啓：敵全体の被ダメージが【50%】減少 / \u003cmark=#ffffffff\u003e与回復量が【70%】減少\u003c/mark\u003e"
+  },
+  {
+    "id": 20530010204,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "RevelationCritical",
+    "name": "会心の天啓",
+    "description": "会心の天啓を唱える。 \n\n会心の天啓：敵全体の会心率が【40%】上昇 / \u003cmark=#ffffffff\u003e味方全体が受ける非会心ダメージが無効\u003c/mark\u003e"
+  },
+  {
+    "id": 20530010205,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "Martyrdom",
+    "name": "殉教令",
+    "description": "敵全体に【3HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象の福音Lvに応じてランダムな弱体効果を付与"
+  },
+  {
+    "id": 20530010206,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "SweetWhisper",
+    "name": "甘言の囁き",
+    "description": "敵キャラクター全体の福音Lvが1上昇（最大5） / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20530010207,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "Punishment",
+    "name": "パニッシュメント",
+    "description": "最も近い敵4体に【1HIT / 合計200%】ダメージ"
+  },
+  {
+    "id": 20530010208,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 20,
+    "timeline": "MindBreak",
+    "name": "マインドブレイク",
+    "description": "最も福音Lvが低い敵1体を中心とした範囲内の敵全体に【5HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象の福音Lvが2上昇（最大5）"
+  },
+  {
+    "id": 20530010209,
+    "asset_id": "2053001",
+    "ai_id": "2",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "救済の光",
+    "description": "敵全体の福音Lvを5上昇（最大5） / 敵全体に【15HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック（小）"
+  },
+  {
+    "id": 20530010301,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 10,
+    "timeline": "Attack001",
+    "name": "",
+    "description": "ランダムな敵キャラクター3体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT:1]}】ダメージ / 対象の福音Lvが1上昇（最大5）\n\n福音：Lvに応じて与ダメージと与回復量が上昇、\u003cmark=#ffffffff\u003e厄災からの被ダメージが上昇\u003c/mark\u003eする状態 / フォースチェインに参加するとLvが1減少"
+  },
+  {
+    "id": 20530010302,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "RevelationAlms",
+    "name": "施しの天啓",
+    "description": "施しの天啓を唱える。 \n\n施しの天啓：敵がマナクリスタルの発動に必要なマナが【20%】減少 / \u003cmark=#ffffffff\u003eマナクリスタル発動時、対象のマナクリスタルを封印【30秒】\u003c/mark\u003e"
+  },
+  {
+    "id": 20530010303,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "RevelationPeaceMind",
+    "name": "安寧の天啓",
+    "description": "安寧の天啓を唱える。 \n\n安寧の天啓：敵全体の被ダメージが【50%】減少 / \u003cmark=#ffffffff\u003e与回復量が【100%】減少\u003c/mark\u003e"
+  },
+  {
+    "id": 20530010304,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "RevelationCritical",
+    "name": "会心の天啓",
+    "description": "会心の天啓を唱える。 \n\n会心の天啓：敵全体の会心率が【30%】上昇 / \u003cmark=#ffffffff\u003e味方全体が受ける非会心ダメージが無効\u003c/mark\u003e"
+  },
+  {
+    "id": 20530010305,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "Martyrdom",
+    "name": "殉教令",
+    "description": "敵全体に【3HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象の福音Lvに応じてランダムな弱体効果を付与"
+  },
+  {
+    "id": 20530010306,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "SweetWhisper",
+    "name": "甘言の囁き",
+    "description": "敵キャラクター全体の福音Lvが2上昇（最大5） / 【1HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 20530010307,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "Punishment",
+    "name": "パニッシュメント",
+    "description": "最も近い敵4体に【1HIT / 合計200%】ダメージ"
+  },
+  {
+    "id": 20530010308,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 20,
+    "timeline": "MindBreak",
+    "name": "マインドブレイク",
+    "description": "最も福音Lvが低い敵1体を中心とした範囲内の敵全体に【5HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象の福音Lvが3上昇（最大5）"
+  },
+  {
+    "id": 20530010309,
+    "asset_id": "2053001",
+    "ai_id": "3",
+    "skill_type": 40,
+    "timeline": "AssaultSkill",
+    "name": "救済の光",
+    "description": "敵全体の福音Lvを5上昇（最大5） / 敵全体に【15HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / ノックバック（小）"
   }
 ]

@@ -176,6 +176,22 @@
     "description": "スキルによる被ダメージが{0}減少する状態"
   },
   {
+    "id": 57,
+    "name": "厄災ボスから受ける被ダメージUP",
+    "nameEN": "Taken Damage Up",
+    "limit": 0,
+    "icon_asset_id": "TakenDamage_Increcae",
+    "description": "厄災から受ける被ダメージが{0}上昇する状態"
+  },
+  {
+    "id": 58,
+    "name": "厄災ボスから受ける被ダメージDOWN",
+    "nameEN": "Taken Damage Down",
+    "limit": 0,
+    "icon_asset_id": "TakenDamage_reduction",
+    "description": "厄災から受ける被ダメージが{0}減少する状態"
+  },
+  {
     "id": 61,
     "name": "ノックバック強度UP",
     "nameEN": "Knockback Strength Up",
@@ -294,6 +310,22 @@
     "limit": 0,
     "icon_asset_id": "",
     "description": "回復量が{0}減少する状態"
+  },
+  {
+    "id": 112,
+    "name": "ユニット与回復量UP",
+    "nameEN": "Unit Recover Rate Up",
+    "limit": 0,
+    "icon_asset_id": "",
+    "description": "与回復が{0}上昇する状態"
+  },
+  {
+    "id": 113,
+    "name": "ユニット与回復量DOWN",
+    "nameEN": "Unit Recover Rate Up",
+    "limit": 0,
+    "icon_asset_id": "",
+    "description": "与回復が{0}減少する状態"
   },
   {
     "id": 120,
@@ -1072,6 +1104,14 @@
     "description": "後衛のキャラがボスに与えるダメージを{0}減少"
   },
   {
+    "id": 60001,
+    "name": "福音",
+    "nameEN": "Gospel",
+    "limit": 0,
+    "icon_asset_id": "Gospel",
+    "description": "Lvに応じて与ダメージと与回復量が上昇、\u003cmark=#ffffffff\u003e厄災からの被ダメージが上昇\u003c/mark\u003eする状態 / フォースチェインに参加するとLvが1減少"
+  },
+  {
     "id": 1000001,
     "name": "氷精蝶",
     "nameEN": "IcyFairy",
@@ -1096,6 +1136,22 @@
     "description": "トランス状態に入り強力な魔法を発動できる状態"
   },
   {
+    "id": 1000004,
+    "name": "レッドスター",
+    "nameEN": "Red Star",
+    "limit": 0,
+    "icon_asset_id": "Flare",
+    "description": "いつもより輝き、準備万端な状態"
+  },
+  {
+    "id": 1000005,
+    "name": "高評価",
+    "nameEN": "Voltage",
+    "limit": 0,
+    "icon_asset_id": "Voltage",
+    "description": "メンバーからの高評を受け、力が漲っていく状態"
+  },
+  {
     "id": 10000001,
     "name": "情熱",
     "nameEN": "Zeal",
@@ -1110,5 +1166,29 @@
     "limit": 0,
     "icon_asset_id": "",
     "description": "攻撃力が{0}、スキルチャージ効率が{1}上昇した状態"
+  },
+  {
+    "id": 20000001,
+    "name": "発動マナ-3",
+    "nameEN": "ManaCostDecrease3",
+    "limit": 0,
+    "icon_asset_id": "ManaCostDecrease3",
+    "description": "マナクリスタルの消費コストが{0}減少する状態"
+  },
+  {
+    "id": 20000002,
+    "name": "マナクリスタル消費コスト率ダウン",
+    "nameEN": "ManaCrystalCostRateDown",
+    "limit": 0,
+    "icon_asset_id": "",
+    "description": "マナクリスタルの消費コストが{0}減少する状態"
+  },
+  {
+    "id": 20000003,
+    "name": "マナクリスタル封印",
+    "nameEN": "ManaCrystalRestriction",
+    "limit": 0,
+    "icon_asset_id": "",
+    "description": "マナクリスタルが封印されている状態"
   }
 ]

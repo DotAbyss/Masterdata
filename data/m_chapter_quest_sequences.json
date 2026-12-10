@@ -1648,6 +1648,158 @@
     "is_last": 1
   },
   {
+    "id": 109010101,
+    "m_chapter_quest_id": 1090101,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 119,
+    "is_last": 1
+  },
+  {
+    "id": 109010201,
+    "m_chapter_quest_id": 1090102,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 120,
+    "is_last": 1
+  },
+  {
+    "id": 109010301,
+    "m_chapter_quest_id": 1090103,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 121,
+    "is_last": 1
+  },
+  {
+    "id": 109010401,
+    "m_chapter_quest_id": 1090104,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 122,
+    "is_last": 0
+  },
+  {
+    "id": 109010402,
+    "m_chapter_quest_id": 1090104,
+    "sequence": 2,
+    "m_chapter_quest_battle_id": 9001,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109010501,
+    "m_chapter_quest_id": 1090105,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9002,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109020101,
+    "m_chapter_quest_id": 1090201,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 123,
+    "is_last": 0
+  },
+  {
+    "id": 109020102,
+    "m_chapter_quest_id": 1090201,
+    "sequence": 2,
+    "m_chapter_quest_battle_id": 9003,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109020201,
+    "m_chapter_quest_id": 1090202,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9004,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109030101,
+    "m_chapter_quest_id": 1090301,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 124,
+    "is_last": 0
+  },
+  {
+    "id": 109030102,
+    "m_chapter_quest_id": 1090301,
+    "sequence": 2,
+    "m_chapter_quest_battle_id": 9005,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109030201,
+    "m_chapter_quest_id": 1090302,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9006,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109040101,
+    "m_chapter_quest_id": 1090401,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 125,
+    "is_last": 0
+  },
+  {
+    "id": 109040102,
+    "m_chapter_quest_id": 1090401,
+    "sequence": 2,
+    "m_chapter_quest_battle_id": 9007,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109040201,
+    "m_chapter_quest_id": 1090402,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9008,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109050101,
+    "m_chapter_quest_id": 1090501,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9009,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109050201,
+    "m_chapter_quest_id": 1090502,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 126,
+    "is_last": 0
+  },
+  {
+    "id": 109050204,
+    "m_chapter_quest_id": 1090502,
+    "sequence": 2,
+    "m_chapter_quest_battle_id": 9010,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 109050302,
+    "m_chapter_quest_id": 1090503,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 0,
+    "m_novel_main_id": 127,
+    "is_last": 1
+  },
+  {
     "id": 201010101,
     "m_chapter_quest_id": 2010101,
     "sequence": 1,
@@ -2008,6 +2160,54 @@
     "is_last": 1
   },
   {
+    "id": 209010101,
+    "m_chapter_quest_id": 2090101,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9101,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 209020101,
+    "m_chapter_quest_id": 2090201,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9102,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 209030101,
+    "m_chapter_quest_id": 2090301,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9103,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 209040101,
+    "m_chapter_quest_id": 2090401,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9104,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 209050101,
+    "m_chapter_quest_id": 2090501,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9105,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 209050201,
+    "m_chapter_quest_id": 2090502,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9106,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
     "id": 301010101,
     "m_chapter_quest_id": 3010101,
     "sequence": 1,
@@ -2364,6 +2564,54 @@
     "m_chapter_quest_id": 3080502,
     "sequence": 1,
     "m_chapter_quest_battle_id": 8206,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 309010101,
+    "m_chapter_quest_id": 3090101,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9201,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 309020101,
+    "m_chapter_quest_id": 3090201,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9202,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 309030101,
+    "m_chapter_quest_id": 3090301,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9203,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 309040101,
+    "m_chapter_quest_id": 3090401,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9204,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 309050101,
+    "m_chapter_quest_id": 3090501,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9205,
+    "m_novel_main_id": 0,
+    "is_last": 1
+  },
+  {
+    "id": 309050201,
+    "m_chapter_quest_id": 3090502,
+    "sequence": 1,
+    "m_chapter_quest_battle_id": 9206,
     "m_novel_main_id": 0,
     "is_last": 1
   }

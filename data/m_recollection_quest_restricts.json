@@ -35,6 +35,13 @@
     "restrict_param_2": 0
   },
   {
+    "id": 2000100601,
+    "m_recollection_quest_id": 20001006,
+    "restrict_type": 2,
+    "restrict_param_1": 1090502,
+    "restrict_param_2": 0
+  },
+  {
     "id": 2000200101,
     "m_recollection_quest_id": 20002001,
     "restrict_type": 2,
@@ -70,6 +77,13 @@
     "restrict_param_2": 0
   },
   {
+    "id": 2000200601,
+    "m_recollection_quest_id": 20002006,
+    "restrict_type": 2,
+    "restrict_param_1": 2090502,
+    "restrict_param_2": 0
+  },
+  {
     "id": 2000300101,
     "m_recollection_quest_id": 20003001,
     "restrict_type": 2,
@@ -102,6 +116,13 @@
     "m_recollection_quest_id": 20003005,
     "restrict_type": 2,
     "restrict_param_1": 3080502,
+    "restrict_param_2": 0
+  },
+  {
+    "id": 2000300601,
+    "m_recollection_quest_id": 20003006,
+    "restrict_type": 2,
+    "restrict_param_1": 3090502,
     "restrict_param_2": 0
   }
 ]

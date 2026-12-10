@@ -70,6 +70,20 @@
     "quest_id": 1080502
   },
   {
+    "id": 6,
+    "asset_id": "2053001",
+    "group_no": 18,
+    "item_no": 6,
+    "priority_order": 1,
+    "title": "福音の大厄災",
+    "desciption": "人の精神を蝕み、狂気の囁きを響かせる災厄。\nその囁きは甘き蜜、そのお告げは死へと誘う罠。\n偽りの救済で世界を覆う、悪逆なる言葉の化身。",
+    "release_at": "2026-12-10 00:00:00",
+    "display_order": 1,
+    "size": 5,
+    "quest_type": 2,
+    "quest_id": 1090502
+  },
+  {
     "id": 10000,
     "asset_id": "2001101",
     "group_no": 1,

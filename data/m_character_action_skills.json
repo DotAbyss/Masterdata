@@ -1251,5 +1251,33 @@
     "trigger_type": 30,
     "name": "呑めば呑むほど強くなる",
     "description": "ダメージ倍率が【{[DAMAGE.DAMAGE_PERCENT]}】に変化 / 光・闇・無属性の味方全体に会心ダメージ倍率UP【{[CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300065000,
+    "m_character_id": 1300065,
+    "trigger_type": 20,
+    "name": "ハートビート・フェス",
+    "description": "光・闇・無属性の味方フロント・バック全体に攻撃力UP【{[ATTACKUP1.RATE_PERCENT]} / 20秒】と防御力UP【{[DEFENCEUP.RATE_PERCENT]} / 20秒】を付与 / HPが最も高い敵1体を中心とした範囲内の敵全体に【9HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300065001,
+    "m_character_id": 1300065,
+    "trigger_type": 30,
+    "name": "ハートビート・フェス",
+    "description": "参加したフォースチェインの種類に応じて効果を発動 / 紋章：衝撃を10消費し、攻撃力UPと防御力UPの効果倍率が【{[IMPACTSUCCESS.ATTACKUP1.RATE_PERCENT]}】に変化\nフロント：光・闇・無属性の味方全体に被ダメージDOWN【{[FCFRONT.TAKENDAMAGEDOWN.FIXED_PERCENT]} / 20秒】\nバック：光・闇・無属性の味方全体に会心率UP【{[FCBACK.CRITICALUP.FIXED_PERCENT]} / 20秒】\nアシスト：光・闇・無属性の味方全体に自身の最大HP【{[FCASSIST.RECOVER.HEAL_PERCENT]}】分の回復"
+  },
+  {
+    "id": 1300066000,
+    "m_character_id": 1300066,
+    "trigger_type": 20,
+    "name": "ソロ・ストリーミング",
+    "description": "最も近い敵1体に【10HIT / 合計{[SUM.DAMAGE.DAMAGE_PERCENT]}】ダメージ"
+  },
+  {
+    "id": 1300066001,
+    "m_character_id": 1300066,
+    "trigger_type": 30,
+    "name": "ソロ・ストリーミング",
+    "description": "ダメージ倍率が【{[SUM.DAMAGE.DAMAGE_PERCENT]}】に変化 /紋章：情熱が20以上で自身にブルースターが付与されているとき、ブルースターを解除し、フロントマナクリスタルに発動マナ-3【1回発動するまで継続】を付与"
   }
 ]

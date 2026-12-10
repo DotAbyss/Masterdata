@@ -720,6 +720,126 @@
     "serif_type": 2
   },
   {
+    "id": 300007001,
+    "m_event_id": 300007,
+    "m_character_id": 1300065,
+    "character_asset_id": "111801000G",
+    "position": 1,
+    "face": "Fun",
+    "serif": "並行世界のアタシとライブとか\nマジエモすぎ！\n最高のライブにしちゃおっと♪",
+    "serif_type": 1
+  },
+  {
+    "id": 300007002,
+    "m_event_id": 300007,
+    "m_character_id": 1300065,
+    "character_asset_id": "111801000G",
+    "position": 1,
+    "face": "Unique01",
+    "serif": "アクたんのゆるい配信スタイル、\n飾らない感じでいいなぁ",
+    "serif_type": 1
+  },
+  {
+    "id": 300007003,
+    "m_event_id": 300007,
+    "m_character_id": 1300066,
+    "character_asset_id": "111901000G",
+    "position": 1,
+    "face": "Sad",
+    "serif": "フレちゃん眩しすぎ……\n一緒にライブなんて、\n陰キャのボクには無理ゲーだよぉ",
+    "serif_type": 1
+  },
+  {
+    "id": 300007004,
+    "m_event_id": 300007,
+    "m_character_id": 1300066,
+    "character_asset_id": "111901000G",
+    "position": 1,
+    "face": "Unique01",
+    "serif": "キラキラのステージに、\nボクなんかが立っていいのかな\nでも、やっぱり憧れちゃうなぁ",
+    "serif_type": 1
+  },
+  {
+    "id": 300007005,
+    "m_event_id": 300007,
+    "m_character_id": 1300065,
+    "character_asset_id": "111801000G",
+    "position": 1,
+    "face": "Happy",
+    "serif": "アクたんとのステージ、\nマジで楽しみだなぁ～♪\nワクワクが止まんないっ♪",
+    "serif_type": 1
+  },
+  {
+    "id": 300007006,
+    "m_event_id": 300007,
+    "m_character_id": 1300065,
+    "character_asset_id": "111801000G",
+    "position": 1,
+    "face": "Fun",
+    "serif": "本番まであとちょっと……！\n弱音はナシ、最後まで笑顔で\nみんなをバッチリ照らさなきゃ♪",
+    "serif_type": 1
+  },
+  {
+    "id": 300007007,
+    "m_event_id": 300007,
+    "m_character_id": 1300066,
+    "character_asset_id": "111901000G",
+    "position": 1,
+    "face": "Sad",
+    "serif": "うぅ……本番が近づいてきた……\n今からガチガチに緊張してるけど\nだ、大丈夫かなぁ……",
+    "serif_type": 1
+  },
+  {
+    "id": 300007008,
+    "m_event_id": 300007,
+    "m_character_id": 1300066,
+    "character_asset_id": "111901000G",
+    "position": 1,
+    "face": "Unique01",
+    "serif": "今さら逃げたらクソ雑魚すぎる\nフレちゃんの隣に立てるように、\nボクなりの歌を精一杯届けよう！",
+    "serif_type": 1
+  },
+  {
+    "id": 300007009,
+    "m_event_id": 300007,
+    "m_character_id": 1300065,
+    "character_asset_id": "111801000G",
+    "position": 1,
+    "face": "Normal",
+    "serif": "アクたんとのコラボライブ、\nガチで最高すぎてヤバかった！\nまた一緒にステージ立ちたいな♪",
+    "serif_type": 2
+  },
+  {
+    "id": 300007010,
+    "m_event_id": 300007,
+    "m_character_id": 1300065,
+    "character_asset_id": "111801000G",
+    "position": 1,
+    "face": "Happy",
+    "serif": "今のままのアタシで、\nこれからもみんなの太陽に\nなれたらいいな♪",
+    "serif_type": 2
+  },
+  {
+    "id": 300007011,
+    "m_event_id": 300007,
+    "m_character_id": 1300066,
+    "character_asset_id": "111901000G",
+    "position": 1,
+    "face": "Happy",
+    "serif": "あんな大歓声、夢みたいだよ……\n本当にありがとう、\nフレちゃん♪",
+    "serif_type": 2
+  },
+  {
+    "id": 300007012,
+    "m_event_id": 300007,
+    "m_character_id": 1300066,
+    "character_asset_id": "111901000G",
+    "position": 1,
+    "face": "Fun",
+    "serif": "まだまだ陰キャは治らないけど、\n少し自分を好きになれたかも♪",
+    "serif_type": 2
+  },
+  {
     "id": 50000101,
     "m_event_id": 500001,
     "m_character_id": 1300027,
@@ -1344,6 +1464,26 @@
     "m_event_id": 1200001,
     "m_character_id": 1300002,
     "character_asset_id": "300201000",
+    "position": 1,
+    "face": "Normal",
+    "serif": "セリフ1\nセリフ1\nセリフ1",
+    "serif_type": 0
+  },
+  {
+    "id": 62,
+    "m_event_id": 1300001,
+    "m_character_id": 1300065,
+    "character_asset_id": "111801000G",
+    "position": 1,
+    "face": "Normal",
+    "serif": "セリフ1\nセリフ1\nセリフ1",
+    "serif_type": 0
+  },
+  {
+    "id": 63,
+    "m_event_id": 1300001,
+    "m_character_id": 1300066,
+    "character_asset_id": "111901000G",
     "position": 1,
     "face": "Normal",
     "serif": "セリフ1\nセリフ1\nセリフ1",
