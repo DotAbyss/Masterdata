@@ -460,5 +460,16 @@
     "pos_z": 35,
     "direction_type": 1,
     "motion": "C_WaitHome"
+  },
+  {
+    "id": 45,
+    "m_home_stage_group_id": 34,
+    "m_character_id": 1300068,
+    "m_character_skin_id": 130006801,
+    "serif": "やっほ♪　ヘアメイクアーティストの\nカテルだよ♪　とりあえずハグしとく？",
+    "pos_x": -13,
+    "pos_z": -28,
+    "direction_type": 0,
+    "motion": ""
   }
 ]
