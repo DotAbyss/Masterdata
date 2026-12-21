@@ -1307,5 +1307,19 @@
     "trigger_type": 30,
     "name": "ビビッド・タッチアップ",
     "description": "ダメージ倍率が【{[PRJCTL.LAND.DAMAGE.DAMAGE_FIRST_PERCENT]}】に変化 / 紋章：衝撃を5消費し、弱点属性特攻UPと会心率UPの対象が光・闇・無属性の味方全体に変化"
+  },
+  {
+    "id": 1300069000,
+    "m_character_id": 1300069,
+    "trigger_type": 20,
+    "name": "カースウォッチ",
+    "description": "敵全体に石化耐性DOWN【{[ABNORMALSTONEDRESISTPROBABILITYDOWN.ABNORMAL_PROBABILITY]} / 10秒】を付与 / 最も近い敵1体に【2HIT / 合計{[DAMAGE.DAMAGE_PERCENT]}】ダメージ / 石化【10秒 / 成功率:30%】を付与 /  自身に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300069001,
+    "m_character_id": 1300069,
+    "trigger_type": 30,
+    "name": "カースウォッチ",
+    "description": "石化の成功率が【50%】に変化 / 紋章：情熱が10以上のとき、石化耐性DOWNの効果時間が【{[SUM.ABNORMALSTONEDRESISTPROBABILITYDOWN.DURATION:2]秒}】に変化"
   }
 ]

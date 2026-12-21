@@ -48720,6 +48720,726 @@
     "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
   },
   {
+    "id": 1024701,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{80%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024702,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{83.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024703,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{86.6%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024704,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{90%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024705,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{96.6%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024706,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{100%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024707,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{103.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024708,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{110%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024709,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{113.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024710,
+    "ability_no": 10247,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{120%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1024711,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{80%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024712,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{83.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024713,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{86.6%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024714,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{90%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024715,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{96.6%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024716,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{100%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024717,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{103.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024718,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{110%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024719,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{113.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024720,
+    "ability_no": 10247,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{120%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1024721,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{80%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024722,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{83.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024723,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{86.6%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024724,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{90%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024725,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{96.6%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024726,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{100%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024727,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{103.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024728,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{110%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024729,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{113.3%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024730,
+    "ability_no": 10247,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が自身の前方範囲内にいる敵全体に【3HIT / 合計{120%}】ダメージ / 石化【5秒 / 成功率:30%】を付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1024801,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{20%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024802,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{20.8%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024803,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{21.6%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024804,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{22.5%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024805,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{24.1%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024806,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{25%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024807,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{25.8%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024808,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{27.5%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024809,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{28.3%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024810,
+    "ability_no": 10248,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{30%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1024811,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{20%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024812,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{20.8%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024813,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{21.6%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024814,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{22.5%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024815,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{24.1%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024816,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{25%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024817,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{25.8%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024818,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{27.5%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024819,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{28.3%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024820,
+    "ability_no": 10248,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{30%}】上昇",
+    "awake_description": "自身の受けるダメージが【{5%}】減少"
+  },
+  {
+    "id": 1024821,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{20%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024822,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{20.8%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024823,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{21.6%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024824,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{22.5%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024825,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{24.1%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024826,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{25%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024827,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{25.8%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024828,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{27.5%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024829,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{28.3%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024830,
+    "ability_no": 10248,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "自身が石化を付与したとき、自身に紋章：情熱を【1】付与 / 紋章：情熱が5以上のとき、自身が付与する状態異常の確率が【{30%}】上昇",
+    "awake_description": "自身の受けるダメージが【{9.5%}】減少"
+  },
+  {
+    "id": 1024901,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{1%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【1% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024902,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{1.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【1.7% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024903,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{2.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【2.5% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024904,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{3.2%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【3.2% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024905,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{4.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【4.7% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024906,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{5.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【5.5% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024907,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{6.2%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【6.2% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024908,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{7.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【7.7% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024909,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{8.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【8.5% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024910,
+    "ability_no": 10249,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{10%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【10% / 15秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1024911,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{1%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【1% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024912,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{1.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【1.7% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024913,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{2.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【2.5% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024914,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{3.2%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【3.2% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024915,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{4.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【4.7% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024916,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{5.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【5.5% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024917,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{6.2%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【6.2% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024918,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{7.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【7.7% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024919,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{8.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【8.5% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024920,
+    "ability_no": 10249,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{10%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【10% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1024921,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{1%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【1% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024922,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{1.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【1.7% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024923,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{2.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【2.5% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024924,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{3.2%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【3.2% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024925,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{4.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【4.7% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024926,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{5.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【5.5% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024927,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{6.2%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【6.2% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024928,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{7.7%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【7.7% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024929,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{8.5%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【8.5% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1024930,
+    "ability_no": 10249,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "火・水・土属性の味方全体が石化状態の敵に与えるダメージが【{10%}】上昇 / 自身が石化を付与したとき、自身を除く火・水・土属性の味方フロント・バック全体に攻撃力UP【10% / 15秒】付与",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
     "id": 1900101,
     "ability_no": 19001,
     "ability_awake_level": 0,
@@ -50557,6 +51277,166 @@
     "ability_awake_level": 0,
     "level": 10,
     "description": "戦闘開始時、自身に神聖を付与\n\n神聖：Lvに応じて自身の与ダメージが上昇 / 被ダメージが減少 / 弱体耐性が上昇する状態。自身を除く味方の数に応じてLvが変動する（最大10）",
+    "awake_description": ""
+  },
+  {
+    "id": 5001201,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{5%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001202,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{10%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001203,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{15%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001204,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{20%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001205,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{25%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001206,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{30%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001207,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{35%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001208,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{40%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001209,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{45%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001210,
+    "ability_no": 50012,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "味方全体の炎上状態の敵に対する与ダメージが【{50%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 5001301,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{1%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001302,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{2%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001303,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{3%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001304,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{4%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001305,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{5%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001306,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{6%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001307,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{7%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001308,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{8%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001309,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{9%}】減少",
+    "awake_description": ""
+  },
+  {
+    "id": 5001310,
+    "ability_no": 50013,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "自身の業火Lv1ごとに味方全体の被ダメージが【{10%}】減少",
     "awake_description": ""
   },
   {

@@ -8456,6 +8456,153 @@
     "display_order": 1
   },
   {
+    "id": 1024701,
+    "ability_no": 10247,
+    "m_ability_effects_id": 20483,
+    "ability_awake_level": 0,
+    "display_order": 1
+  },
+  {
+    "id": 1024702,
+    "ability_no": 10247,
+    "m_ability_effects_id": 20483,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024703,
+    "ability_no": 10247,
+    "m_ability_effects_id": 20307,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024704,
+    "ability_no": 10247,
+    "m_ability_effects_id": 20483,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
+    "id": 1024705,
+    "ability_no": 10247,
+    "m_ability_effects_id": 20307,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
+    "id": 1024801,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20484,
+    "ability_awake_level": 0,
+    "display_order": 1
+  },
+  {
+    "id": 1024802,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20485,
+    "ability_awake_level": 0,
+    "display_order": 1
+  },
+  {
+    "id": 1024803,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20484,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024804,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20485,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024805,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20308,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024806,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20484,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
+    "id": 1024807,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20485,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
+    "id": 1024808,
+    "ability_no": 10248,
+    "m_ability_effects_id": 20308,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
+    "id": 1024901,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20486,
+    "ability_awake_level": 0,
+    "display_order": 1
+  },
+  {
+    "id": 1024902,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20487,
+    "ability_awake_level": 0,
+    "display_order": 1
+  },
+  {
+    "id": 1024903,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20486,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024904,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20487,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024905,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20320,
+    "ability_awake_level": 1,
+    "display_order": 1
+  },
+  {
+    "id": 1024906,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20486,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
+    "id": 1024907,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20487,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
+    "id": 1024908,
+    "ability_no": 10249,
+    "m_ability_effects_id": 20320,
+    "ability_awake_level": 2,
+    "display_order": 1
+  },
+  {
     "id": 1900101,
     "ability_no": 19001,
     "m_ability_effects_id": 19001,
@@ -8613,6 +8760,20 @@
     "id": 5001101,
     "ability_no": 50011,
     "m_ability_effects_id": 50011,
+    "ability_awake_level": 0,
+    "display_order": 1
+  },
+  {
+    "id": 5001201,
+    "ability_no": 50012,
+    "m_ability_effects_id": 50012,
+    "ability_awake_level": 0,
+    "display_order": 1
+  },
+  {
+    "id": 5001301,
+    "ability_no": 50013,
+    "m_ability_effects_id": 50013,
     "ability_awake_level": 0,
     "display_order": 1
   },

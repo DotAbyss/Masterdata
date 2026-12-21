@@ -1966,5 +1966,29 @@
     "name": "化粧師の極彩",
     "ability_no": 10246,
     "order": 3
+  },
+  {
+    "id": 130006901,
+    "m_character_id": 1300069,
+    "asset_id": "Ability_SpecialAttack_01",
+    "name": "バーちゃんスラスト",
+    "ability_no": 10247,
+    "order": 1
+  },
+  {
+    "id": 130006902,
+    "m_character_id": 1300069,
+    "asset_id": "Ability_Attack_01",
+    "name": "ウィッチカース",
+    "ability_no": 10248,
+    "order": 2
+  },
+  {
+    "id": 130006903,
+    "m_character_id": 1300069,
+    "asset_id": "Ability_Attack_01",
+    "name": "バーちゃんの知恵袋",
+    "ability_no": 10249,
+    "order": 3
   }
 ]
