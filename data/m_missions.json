@@ -30095,7 +30095,7 @@
     "sub_target_id": 0,
     "require_value": 300,
     "m_mission_reward_group_id": 9001,
-    "notify_type": 2,
+    "notify_type": 0,
     "is_pickup": 0,
     "description": "深淵-禁踏領域-の難易度1でフロアボスを300秒以内に撃破する"
   },
@@ -30115,7 +30115,7 @@
     "sub_target_id": 0,
     "require_value": 100,
     "m_mission_reward_group_id": 9001,
-    "notify_type": 2,
+    "notify_type": 0,
     "is_pickup": 0,
     "description": "深淵-禁踏領域-の難易度1でフロアボスを100秒以内に撃破する"
   },
@@ -30135,7 +30135,7 @@
     "sub_target_id": 0,
     "require_value": 300,
     "m_mission_reward_group_id": 9001,
-    "notify_type": 2,
+    "notify_type": 0,
     "is_pickup": 0,
     "description": "深淵-禁踏領域-の難易度2でフロアボスを300秒以内に撃破する"
   },
@@ -30155,7 +30155,7 @@
     "sub_target_id": 0,
     "require_value": 100,
     "m_mission_reward_group_id": 9001,
-    "notify_type": 2,
+    "notify_type": 0,
     "is_pickup": 0,
     "description": "深淵-禁踏領域-の難易度2でフロアボスを100秒以内に撃破する"
   },
