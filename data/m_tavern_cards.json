@@ -916,5 +916,734 @@
     "m_tavern_card_effect_id_1": 30039,
     "m_tavern_card_effect_id_2": 31039,
     "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11000,
+    "name": "Lv1-100-ド",
+    "description": "フロア1に「ドリンク」を付与し満足度+50%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 10001,
+    "m_tavern_card_effect_id_2": 11101,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11001,
+    "name": "Lv1-101-ド",
+    "description": "フロア2に「ドリンク」を付与し満足度+50%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 10002,
+    "m_tavern_card_effect_id_2": 11102,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11002,
+    "name": "Lv1-102-ド",
+    "description": "フロア3に「ドリンク」を付与し満足度+50%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 10003,
+    "m_tavern_card_effect_id_2": 11103,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11003,
+    "name": "Lv1-100-接",
+    "description": "フロア1に「接客」を付与し満足度+50%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 10004,
+    "m_tavern_card_effect_id_2": 11104,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11004,
+    "name": "Lv1-101-接",
+    "description": "フロア2に「接客」を付与し満足度+50%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 10005,
+    "m_tavern_card_effect_id_2": 11105,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11005,
+    "name": "Lv1-102-接",
+    "description": "フロア3に「接客」を付与し満足度+50%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 10006,
+    "m_tavern_card_effect_id_2": 11106,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11006,
+    "name": "Lv1-100-料",
+    "description": "フロア1に「料理」を付与し満足度+50%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 10007,
+    "m_tavern_card_effect_id_2": 11107,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11007,
+    "name": "Lv1-101-料",
+    "description": "フロア2に「料理」を付与し満足度+50%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 10008,
+    "m_tavern_card_effect_id_2": 11108,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 11008,
+    "name": "Lv1-102-料",
+    "description": "フロア3に「料理」を付与し満足度+50%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 10009,
+    "m_tavern_card_effect_id_2": 11109,
+    "m_tavern_card_effect_id_3": 0
+  },
+  {
+    "id": 21000,
+    "name": "Lv2-100-ド",
+    "description": "フロア1に「ドリンク」を付与し満足度+60%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20001,
+    "m_tavern_card_effect_id_2": 21101,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21001,
+    "name": "Lv2-101-ド",
+    "description": "フロア2に「ドリンク」を付与し満足度+60%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20002,
+    "m_tavern_card_effect_id_2": 21102,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21002,
+    "name": "Lv2-102-ド",
+    "description": "フロア3に「ドリンク」を付与し満足度+60%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20003,
+    "m_tavern_card_effect_id_2": 21103,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21003,
+    "name": "Lv2-100-接",
+    "description": "フロア1に「接客」を付与し満足度+60%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20004,
+    "m_tavern_card_effect_id_2": 21104,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21004,
+    "name": "Lv2-101-接",
+    "description": "フロア2に「接客」を付与し満足度+60%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20005,
+    "m_tavern_card_effect_id_2": 21105,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21005,
+    "name": "Lv2-102-接",
+    "description": "フロア3に「接客」を付与し満足度+60%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20006,
+    "m_tavern_card_effect_id_2": 21106,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21006,
+    "name": "Lv2-100-料",
+    "description": "フロア1に「料理」を付与し満足度+60%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20007,
+    "m_tavern_card_effect_id_2": 21107,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21007,
+    "name": "Lv2-101-料",
+    "description": "フロア2に「料理」を付与し満足度+60%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20008,
+    "m_tavern_card_effect_id_2": 21108,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21008,
+    "name": "Lv2-102-料",
+    "description": "フロア3に「料理」を付与し満足度+60%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20009,
+    "m_tavern_card_effect_id_2": 21109,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21009,
+    "name": "Lv2-200-ド",
+    "description": "ラウンジ1に「ドリンク」を付与し満足度+60%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20010,
+    "m_tavern_card_effect_id_2": 21110,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21010,
+    "name": "Lv2-201-ド",
+    "description": "ラウンジ2に「ドリンク」を付与し満足度+60%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20011,
+    "m_tavern_card_effect_id_2": 21111,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21011,
+    "name": "Lv2-202-ド",
+    "description": "VIPに「ドリンク」を付与し満足度+60%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20012,
+    "m_tavern_card_effect_id_2": 21112,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21012,
+    "name": "Lv2-200-接",
+    "description": "ラウンジ1に「接客」を付与し満足度+60%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20013,
+    "m_tavern_card_effect_id_2": 21113,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21013,
+    "name": "Lv2-201-接",
+    "description": "ラウンジ2に「接客」を付与し満足度+60%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20014,
+    "m_tavern_card_effect_id_2": 21114,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21014,
+    "name": "Lv2-202-接",
+    "description": "VIPに「接客」を付与し満足度+60%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20015,
+    "m_tavern_card_effect_id_2": 21115,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21015,
+    "name": "Lv2-200-料",
+    "description": "ラウンジ1に「料理」を付与し満足度+60%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20016,
+    "m_tavern_card_effect_id_2": 21116,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21016,
+    "name": "Lv2-201-料",
+    "description": "ラウンジ2に「料理」を付与し満足度+60%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20017,
+    "m_tavern_card_effect_id_2": 21117,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 21017,
+    "name": "Lv2-202-料",
+    "description": "VIPに「料理」を付与し満足度+60%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20018,
+    "m_tavern_card_effect_id_2": 21118,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31000,
+    "name": "Lv3-100-ド",
+    "description": "フロア1に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20001,
+    "m_tavern_card_effect_id_2": 31101,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31001,
+    "name": "Lv3-101-ド",
+    "description": "フロア2に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20002,
+    "m_tavern_card_effect_id_2": 31102,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31002,
+    "name": "Lv3-102-ド",
+    "description": "フロア3に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20003,
+    "m_tavern_card_effect_id_2": 31103,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31003,
+    "name": "Lv3-100-接",
+    "description": "フロア1に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20004,
+    "m_tavern_card_effect_id_2": 31104,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31004,
+    "name": "Lv3-101-接",
+    "description": "フロア2に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20005,
+    "m_tavern_card_effect_id_2": 31105,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31005,
+    "name": "Lv3-102-接",
+    "description": "フロア3に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20006,
+    "m_tavern_card_effect_id_2": 31106,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31006,
+    "name": "Lv3-100-料",
+    "description": "フロア1に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20007,
+    "m_tavern_card_effect_id_2": 31107,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31007,
+    "name": "Lv3-101-料",
+    "description": "フロア2に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20008,
+    "m_tavern_card_effect_id_2": 31108,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31008,
+    "name": "Lv3-102-料",
+    "description": "フロア3に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20009,
+    "m_tavern_card_effect_id_2": 31109,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31009,
+    "name": "Lv3-200-ド",
+    "description": "ラウンジ1に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20010,
+    "m_tavern_card_effect_id_2": 31110,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31010,
+    "name": "Lv3-201-ド",
+    "description": "ラウンジ2に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20011,
+    "m_tavern_card_effect_id_2": 31111,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31011,
+    "name": "Lv3-202-ド",
+    "description": "VIPに「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 20012,
+    "m_tavern_card_effect_id_2": 31112,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31012,
+    "name": "Lv3-200-接",
+    "description": "ラウンジ1に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20013,
+    "m_tavern_card_effect_id_2": 31113,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31013,
+    "name": "Lv3-201-接",
+    "description": "ラウンジ2に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20014,
+    "m_tavern_card_effect_id_2": 31114,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31014,
+    "name": "Lv3-202-接",
+    "description": "VIPに「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 20015,
+    "m_tavern_card_effect_id_2": 31115,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31015,
+    "name": "Lv3-200-料",
+    "description": "ラウンジ1に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20016,
+    "m_tavern_card_effect_id_2": 31116,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31016,
+    "name": "Lv3-201-料",
+    "description": "ラウンジ2に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20017,
+    "m_tavern_card_effect_id_2": 31117,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31017,
+    "name": "Lv3-202-料",
+    "description": "VIPに「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 20018,
+    "m_tavern_card_effect_id_2": 31118,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31018,
+    "name": "Lv3-300-ド",
+    "description": "個室1に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30019,
+    "m_tavern_card_effect_id_2": 31119,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31019,
+    "name": "Lv3-301-ド",
+    "description": "個室2に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30020,
+    "m_tavern_card_effect_id_2": 31120,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31020,
+    "name": "Lv3-302-ド",
+    "description": "個室3に「ドリンク」を付与し満足度+80%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30021,
+    "m_tavern_card_effect_id_2": 31121,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31021,
+    "name": "Lv3-300-接",
+    "description": "個室1に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30022,
+    "m_tavern_card_effect_id_2": 31122,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31022,
+    "name": "Lv3-301-接",
+    "description": "個室2に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30023,
+    "m_tavern_card_effect_id_2": 31123,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31023,
+    "name": "Lv3-302-接",
+    "description": "個室3に「接客」を付与し満足度+80%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30024,
+    "m_tavern_card_effect_id_2": 31124,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31024,
+    "name": "Lv3-300-料",
+    "description": "個室1に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30025,
+    "m_tavern_card_effect_id_2": 31125,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31025,
+    "name": "Lv3-301-料",
+    "description": "個室2に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30026,
+    "m_tavern_card_effect_id_2": 31126,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31026,
+    "name": "Lv3-302-料",
+    "description": "個室3に「料理」を付与し満足度+80%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30027,
+    "m_tavern_card_effect_id_2": 31127,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31027,
+    "name": "Lv3-1F-ド1",
+    "description": "1Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30028,
+    "m_tavern_card_effect_id_2": 31128,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31028,
+    "name": "Lv3-1F-接1",
+    "description": "1Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30029,
+    "m_tavern_card_effect_id_2": 31129,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31029,
+    "name": "Lv3-1F-料1",
+    "description": "1Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30030,
+    "m_tavern_card_effect_id_2": 31130,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31030,
+    "name": "Lv3-2F-ド1",
+    "description": "2Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30031,
+    "m_tavern_card_effect_id_2": 31131,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31031,
+    "name": "Lv3-2F-接1",
+    "description": "2Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30032,
+    "m_tavern_card_effect_id_2": 31132,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31032,
+    "name": "Lv3-2F-料1",
+    "description": "2Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30033,
+    "m_tavern_card_effect_id_2": 31133,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31033,
+    "name": "Lv3-3F-ド1",
+    "description": "3Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30034,
+    "m_tavern_card_effect_id_2": 31134,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31034,
+    "name": "Lv3-3F-接1",
+    "description": "3Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30035,
+    "m_tavern_card_effect_id_2": 31135,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31035,
+    "name": "Lv3-3F-料1",
+    "description": "3Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30036,
+    "m_tavern_card_effect_id_2": 31136,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31036,
+    "name": "Lv3-1F-ド1",
+    "description": "1Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30028,
+    "m_tavern_card_effect_id_2": 31128,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31037,
+    "name": "Lv3-1F-接1",
+    "description": "1Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30029,
+    "m_tavern_card_effect_id_2": 31129,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31038,
+    "name": "Lv3-1F-料1",
+    "description": "1Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30030,
+    "m_tavern_card_effect_id_2": 31130,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31039,
+    "name": "Lv3-2F-ド1",
+    "description": "2Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30031,
+    "m_tavern_card_effect_id_2": 31131,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31040,
+    "name": "Lv3-2F-接1",
+    "description": "2Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30032,
+    "m_tavern_card_effect_id_2": 31132,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31041,
+    "name": "Lv3-2F-料1",
+    "description": "2Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30033,
+    "m_tavern_card_effect_id_2": 31133,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31042,
+    "name": "Lv3-3F-ド1",
+    "description": "3Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30034,
+    "m_tavern_card_effect_id_2": 31134,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31043,
+    "name": "Lv3-3F-接1",
+    "description": "3Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30035,
+    "m_tavern_card_effect_id_2": 31135,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31044,
+    "name": "Lv3-3F-料1",
+    "description": "3Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30036,
+    "m_tavern_card_effect_id_2": 31136,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31045,
+    "name": "Lv3-1F-ド1",
+    "description": "1Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30028,
+    "m_tavern_card_effect_id_2": 31128,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31046,
+    "name": "Lv3-1F-接1",
+    "description": "1Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30029,
+    "m_tavern_card_effect_id_2": 31129,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31047,
+    "name": "Lv3-1F-料1",
+    "description": "1Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30030,
+    "m_tavern_card_effect_id_2": 31130,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31048,
+    "name": "Lv3-2F-ド1",
+    "description": "2Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30031,
+    "m_tavern_card_effect_id_2": 31131,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31049,
+    "name": "Lv3-2F-接1",
+    "description": "2Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30032,
+    "m_tavern_card_effect_id_2": 31132,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31050,
+    "name": "Lv3-2F-料1",
+    "description": "2Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30033,
+    "m_tavern_card_effect_id_2": 31133,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31051,
+    "name": "Lv3-3F-ド1",
+    "description": "3Fのおしごとに「ドリンク」を付与し満足度+20%",
+    "category": 3,
+    "m_tavern_card_effect_id_1": 30034,
+    "m_tavern_card_effect_id_2": 31134,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31052,
+    "name": "Lv3-3F-接1",
+    "description": "3Fのおしごとに「接客」を付与し満足度+20%",
+    "category": 2,
+    "m_tavern_card_effect_id_1": 30035,
+    "m_tavern_card_effect_id_2": 31135,
+    "m_tavern_card_effect_id_3": 100
+  },
+  {
+    "id": 31053,
+    "name": "Lv3-3F-料1",
+    "description": "3Fのおしごとに「料理」を付与し満足度+20%",
+    "category": 1,
+    "m_tavern_card_effect_id_1": 30036,
+    "m_tavern_card_effect_id_2": 31136,
+    "m_tavern_card_effect_id_3": 100
   }
 ]

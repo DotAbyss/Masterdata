@@ -160,5 +160,17 @@
     "group_id": 63,
     "condition_type": 6,
     "condition_param": 3
+  },
+  {
+    "id": 64,
+    "group_id": 100,
+    "condition_type": 3,
+    "condition_param": 5
+  },
+  {
+    "id": 65,
+    "group_id": 101,
+    "condition_type": 3,
+    "condition_param": 6
   }
 ]

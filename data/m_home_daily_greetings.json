@@ -2286,6 +2286,114 @@
     "direction_type": 0
   },
   {
+    "id": 130007001,
+    "m_character_id": 1300070,
+    "intimacy_level": 1,
+    "m_novel_home_id": 11390100001,
+    "m_home_greeting_position_id": 1,
+    "m_home_greeting_reward_group_id": 12,
+    "direction_type": 0
+  },
+  {
+    "id": 130007002,
+    "m_character_id": 1300070,
+    "intimacy_level": 5,
+    "m_novel_home_id": 11390100002,
+    "m_home_greeting_position_id": 11,
+    "m_home_greeting_reward_group_id": 20,
+    "direction_type": 0
+  },
+  {
+    "id": 130007003,
+    "m_character_id": 1300070,
+    "intimacy_level": 15,
+    "m_novel_home_id": 11390100003,
+    "m_home_greeting_position_id": 2,
+    "m_home_greeting_reward_group_id": 2,
+    "direction_type": 0
+  },
+  {
+    "id": 130007101,
+    "m_character_id": 1300071,
+    "intimacy_level": 1,
+    "m_novel_home_id": 11330100001,
+    "m_home_greeting_position_id": 1,
+    "m_home_greeting_reward_group_id": 15,
+    "direction_type": 0
+  },
+  {
+    "id": 130007102,
+    "m_character_id": 1300071,
+    "intimacy_level": 5,
+    "m_novel_home_id": 11330100002,
+    "m_home_greeting_position_id": 8,
+    "m_home_greeting_reward_group_id": 19,
+    "direction_type": 0
+  },
+  {
+    "id": 130007103,
+    "m_character_id": 1300071,
+    "intimacy_level": 15,
+    "m_novel_home_id": 11330100003,
+    "m_home_greeting_position_id": 7,
+    "m_home_greeting_reward_group_id": 2,
+    "direction_type": 0
+  },
+  {
+    "id": 130007201,
+    "m_character_id": 1300072,
+    "intimacy_level": 1,
+    "m_novel_home_id": 11380100001,
+    "m_home_greeting_position_id": 5,
+    "m_home_greeting_reward_group_id": 15,
+    "direction_type": 0
+  },
+  {
+    "id": 130007202,
+    "m_character_id": 1300072,
+    "intimacy_level": 5,
+    "m_novel_home_id": 11380100002,
+    "m_home_greeting_position_id": 11,
+    "m_home_greeting_reward_group_id": 19,
+    "direction_type": 0
+  },
+  {
+    "id": 130007203,
+    "m_character_id": 1300072,
+    "intimacy_level": 15,
+    "m_novel_home_id": 11380100003,
+    "m_home_greeting_position_id": 1,
+    "m_home_greeting_reward_group_id": 2,
+    "direction_type": 0
+  },
+  {
+    "id": 130007301,
+    "m_character_id": 1300073,
+    "intimacy_level": 1,
+    "m_novel_home_id": 11530100001,
+    "m_home_greeting_position_id": 3,
+    "m_home_greeting_reward_group_id": 16,
+    "direction_type": 0
+  },
+  {
+    "id": 130007302,
+    "m_character_id": 1300073,
+    "intimacy_level": 5,
+    "m_novel_home_id": 11530100002,
+    "m_home_greeting_position_id": 8,
+    "m_home_greeting_reward_group_id": 19,
+    "direction_type": 0
+  },
+  {
+    "id": 130007303,
+    "m_character_id": 1300073,
+    "intimacy_level": 15,
+    "m_novel_home_id": 11530100003,
+    "m_home_greeting_position_id": 2,
+    "m_home_greeting_reward_group_id": 2,
+    "direction_type": 0
+  },
+  {
     "id": 147,
     "m_character_id": 1200001,
     "intimacy_level": 0,
@@ -3224,6 +3332,42 @@
   {
     "id": 130006900,
     "m_character_id": 1300069,
+    "intimacy_level": 0,
+    "m_novel_home_id": 0,
+    "m_home_greeting_position_id": 0,
+    "m_home_greeting_reward_group_id": 1,
+    "direction_type": 0
+  },
+  {
+    "id": 130007000,
+    "m_character_id": 1300070,
+    "intimacy_level": 0,
+    "m_novel_home_id": 0,
+    "m_home_greeting_position_id": 0,
+    "m_home_greeting_reward_group_id": 1,
+    "direction_type": 0
+  },
+  {
+    "id": 130007100,
+    "m_character_id": 1300071,
+    "intimacy_level": 0,
+    "m_novel_home_id": 0,
+    "m_home_greeting_position_id": 0,
+    "m_home_greeting_reward_group_id": 1,
+    "direction_type": 0
+  },
+  {
+    "id": 130007200,
+    "m_character_id": 1300072,
+    "intimacy_level": 0,
+    "m_novel_home_id": 0,
+    "m_home_greeting_position_id": 0,
+    "m_home_greeting_reward_group_id": 1,
+    "direction_type": 0
+  },
+  {
+    "id": 130007300,
+    "m_character_id": 1300073,
     "intimacy_level": 0,
     "m_novel_home_id": 0,
     "m_home_greeting_position_id": 0,

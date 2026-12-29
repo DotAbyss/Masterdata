@@ -36027,5 +36027,3645 @@
     "m_enemy_id": 470131007,
     "is_boss": 1,
     "asset_id": "2045001"
+  },
+  {
+    "id": 60100,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110101,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60101,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110102,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60102,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110103,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60103,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110104,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60104,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110105,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60105,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110106,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60106,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110107,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60107,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110109,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60108,
+    "m_encounter_quest_id": 10000211,
+    "m_enemy_id": 470110111,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60200,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110201,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60201,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110202,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60202,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110203,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60203,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110204,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60204,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110205,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60205,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110206,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60206,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110207,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60207,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110209,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60208,
+    "m_encounter_quest_id": 10000212,
+    "m_enemy_id": 470110211,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60300,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110301,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60301,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110302,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60302,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110303,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60303,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110304,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60304,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110305,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60305,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110306,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60306,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110307,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60307,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110309,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60308,
+    "m_encounter_quest_id": 10000213,
+    "m_enemy_id": 470110311,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60400,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110401,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60401,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110402,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60402,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110403,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60403,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110404,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60404,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110405,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60405,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110406,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60406,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110407,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60407,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110409,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60408,
+    "m_encounter_quest_id": 10000214,
+    "m_enemy_id": 470110411,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60500,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110501,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60501,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110502,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60502,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110503,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60503,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110504,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60504,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110505,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60505,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110506,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60506,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110507,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60507,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110509,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60508,
+    "m_encounter_quest_id": 10000215,
+    "m_enemy_id": 470110511,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60600,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110601,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60601,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110602,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60602,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110603,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60603,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110604,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60604,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110605,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60605,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110606,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60606,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110607,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60607,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110609,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60608,
+    "m_encounter_quest_id": 10000216,
+    "m_enemy_id": 470110611,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60700,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110701,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60701,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110702,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60702,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110703,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60703,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110704,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60704,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110705,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60705,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110706,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60706,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110707,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60707,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110709,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60708,
+    "m_encounter_quest_id": 10000217,
+    "m_enemy_id": 470110711,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60800,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110801,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60801,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110802,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60802,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110803,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60803,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110804,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60804,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110805,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60805,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110806,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60806,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110807,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60807,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110809,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60808,
+    "m_encounter_quest_id": 10000218,
+    "m_enemy_id": 470110811,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 60900,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110901,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 60901,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110902,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 60902,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110903,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 60903,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110904,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 60904,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110905,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 60905,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110906,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 60906,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110907,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 60907,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110909,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 60908,
+    "m_encounter_quest_id": 10000219,
+    "m_enemy_id": 470110911,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 61000,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111001,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61001,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111002,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61002,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111003,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61003,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111004,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 61004,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111005,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61005,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111006,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61006,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111007,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61007,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111009,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61008,
+    "m_encounter_quest_id": 10000220,
+    "m_enemy_id": 470111011,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 61100,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120101,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61101,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120102,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61102,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120103,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61103,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120104,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61104,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120105,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61105,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120106,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61106,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120107,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61107,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120108,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61108,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120109,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61109,
+    "m_encounter_quest_id": 10000221,
+    "m_enemy_id": 470120110,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61200,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120201,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61201,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120202,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61202,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120203,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61203,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120204,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61204,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120205,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61205,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120206,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61206,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120207,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61207,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120208,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61208,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120209,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61209,
+    "m_encounter_quest_id": 10000222,
+    "m_enemy_id": 470120210,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61300,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120301,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61301,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120302,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61302,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120303,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61303,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120304,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61304,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120305,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61305,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120306,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61306,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120307,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61307,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120308,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61308,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120309,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61309,
+    "m_encounter_quest_id": 10000223,
+    "m_enemy_id": 470120310,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61400,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120401,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61401,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120402,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61402,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120403,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61403,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120404,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61404,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120405,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61405,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120406,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61406,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120407,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61407,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120408,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61408,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120409,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61409,
+    "m_encounter_quest_id": 10000224,
+    "m_enemy_id": 470120410,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61500,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120501,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61501,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120502,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61502,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120503,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61503,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120504,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61504,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120505,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61505,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120506,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61506,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120507,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61507,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120508,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61508,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120509,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61509,
+    "m_encounter_quest_id": 10000225,
+    "m_enemy_id": 470120510,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61600,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120601,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61601,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120602,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61602,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120603,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61603,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120604,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61604,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120605,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61605,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120606,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61606,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120607,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61607,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120608,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61608,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120609,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61609,
+    "m_encounter_quest_id": 10000226,
+    "m_enemy_id": 470120610,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61700,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120701,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61701,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120702,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61702,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120703,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61703,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120704,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61704,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120705,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61705,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120706,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61706,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120707,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61707,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120708,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61708,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120709,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61709,
+    "m_encounter_quest_id": 10000227,
+    "m_enemy_id": 470120710,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61800,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120801,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61801,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120802,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61802,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120803,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61803,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120804,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61804,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120805,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61805,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120806,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61806,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120807,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61807,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120808,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61808,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120809,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61809,
+    "m_encounter_quest_id": 10000228,
+    "m_enemy_id": 470120810,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 61900,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120901,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 61901,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120902,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 61902,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120903,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 61903,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120904,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 61904,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120905,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 61905,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120906,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 61906,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120907,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 61907,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120908,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 61908,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120909,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 61909,
+    "m_encounter_quest_id": 10000229,
+    "m_enemy_id": 470120910,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 62000,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121001,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 62001,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121002,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 62002,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121003,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 62003,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121004,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 62004,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121005,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 62005,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121006,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 62006,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121007,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 62007,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121008,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 62008,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121009,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 62009,
+    "m_encounter_quest_id": 10000230,
+    "m_enemy_id": 470121010,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 62100,
+    "m_encounter_quest_id": 10000231,
+    "m_enemy_id": 470130101,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62101,
+    "m_encounter_quest_id": 10000231,
+    "m_enemy_id": 470130102,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62102,
+    "m_encounter_quest_id": 10000231,
+    "m_enemy_id": 470130103,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62103,
+    "m_encounter_quest_id": 10000231,
+    "m_enemy_id": 470130104,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62104,
+    "m_encounter_quest_id": 10000231,
+    "m_enemy_id": 470130105,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62105,
+    "m_encounter_quest_id": 10000231,
+    "m_enemy_id": 470130106,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62106,
+    "m_encounter_quest_id": 10000231,
+    "m_enemy_id": 470130107,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62200,
+    "m_encounter_quest_id": 10000232,
+    "m_enemy_id": 470130201,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62201,
+    "m_encounter_quest_id": 10000232,
+    "m_enemy_id": 470130202,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62202,
+    "m_encounter_quest_id": 10000232,
+    "m_enemy_id": 470130203,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62203,
+    "m_encounter_quest_id": 10000232,
+    "m_enemy_id": 470130204,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62204,
+    "m_encounter_quest_id": 10000232,
+    "m_enemy_id": 470130205,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62205,
+    "m_encounter_quest_id": 10000232,
+    "m_enemy_id": 470130206,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62206,
+    "m_encounter_quest_id": 10000232,
+    "m_enemy_id": 470130207,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62300,
+    "m_encounter_quest_id": 10000233,
+    "m_enemy_id": 470130301,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62301,
+    "m_encounter_quest_id": 10000233,
+    "m_enemy_id": 470130302,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62302,
+    "m_encounter_quest_id": 10000233,
+    "m_enemy_id": 470130303,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62303,
+    "m_encounter_quest_id": 10000233,
+    "m_enemy_id": 470130304,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62304,
+    "m_encounter_quest_id": 10000233,
+    "m_enemy_id": 470130305,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62305,
+    "m_encounter_quest_id": 10000233,
+    "m_enemy_id": 470130306,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62306,
+    "m_encounter_quest_id": 10000233,
+    "m_enemy_id": 470130307,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62400,
+    "m_encounter_quest_id": 10000234,
+    "m_enemy_id": 470130401,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62401,
+    "m_encounter_quest_id": 10000234,
+    "m_enemy_id": 470130402,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62402,
+    "m_encounter_quest_id": 10000234,
+    "m_enemy_id": 470130403,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62403,
+    "m_encounter_quest_id": 10000234,
+    "m_enemy_id": 470130404,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62404,
+    "m_encounter_quest_id": 10000234,
+    "m_enemy_id": 470130405,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62405,
+    "m_encounter_quest_id": 10000234,
+    "m_enemy_id": 470130406,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62406,
+    "m_encounter_quest_id": 10000234,
+    "m_enemy_id": 470130407,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62500,
+    "m_encounter_quest_id": 10000235,
+    "m_enemy_id": 470130501,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62501,
+    "m_encounter_quest_id": 10000235,
+    "m_enemy_id": 470130502,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62502,
+    "m_encounter_quest_id": 10000235,
+    "m_enemy_id": 470130503,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62503,
+    "m_encounter_quest_id": 10000235,
+    "m_enemy_id": 470130504,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62504,
+    "m_encounter_quest_id": 10000235,
+    "m_enemy_id": 470130505,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62505,
+    "m_encounter_quest_id": 10000235,
+    "m_enemy_id": 470130506,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62506,
+    "m_encounter_quest_id": 10000235,
+    "m_enemy_id": 470130507,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62600,
+    "m_encounter_quest_id": 10000236,
+    "m_enemy_id": 470130601,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62601,
+    "m_encounter_quest_id": 10000236,
+    "m_enemy_id": 470130602,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62602,
+    "m_encounter_quest_id": 10000236,
+    "m_enemy_id": 470130603,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62603,
+    "m_encounter_quest_id": 10000236,
+    "m_enemy_id": 470130604,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62604,
+    "m_encounter_quest_id": 10000236,
+    "m_enemy_id": 470130605,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62605,
+    "m_encounter_quest_id": 10000236,
+    "m_enemy_id": 470130606,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62606,
+    "m_encounter_quest_id": 10000236,
+    "m_enemy_id": 470130607,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62700,
+    "m_encounter_quest_id": 10000237,
+    "m_enemy_id": 470130701,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62701,
+    "m_encounter_quest_id": 10000237,
+    "m_enemy_id": 470130702,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62702,
+    "m_encounter_quest_id": 10000237,
+    "m_enemy_id": 470130703,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62703,
+    "m_encounter_quest_id": 10000237,
+    "m_enemy_id": 470130704,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62704,
+    "m_encounter_quest_id": 10000237,
+    "m_enemy_id": 470130705,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62705,
+    "m_encounter_quest_id": 10000237,
+    "m_enemy_id": 470130706,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62706,
+    "m_encounter_quest_id": 10000237,
+    "m_enemy_id": 470130707,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62800,
+    "m_encounter_quest_id": 10000238,
+    "m_enemy_id": 470130801,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62801,
+    "m_encounter_quest_id": 10000238,
+    "m_enemy_id": 470130802,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62802,
+    "m_encounter_quest_id": 10000238,
+    "m_enemy_id": 470130803,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62803,
+    "m_encounter_quest_id": 10000238,
+    "m_enemy_id": 470130804,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62804,
+    "m_encounter_quest_id": 10000238,
+    "m_enemy_id": 470130805,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62805,
+    "m_encounter_quest_id": 10000238,
+    "m_enemy_id": 470130806,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62806,
+    "m_encounter_quest_id": 10000238,
+    "m_enemy_id": 470130807,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 62900,
+    "m_encounter_quest_id": 10000239,
+    "m_enemy_id": 470130901,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 62901,
+    "m_encounter_quest_id": 10000239,
+    "m_enemy_id": 470130902,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 62902,
+    "m_encounter_quest_id": 10000239,
+    "m_enemy_id": 470130903,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 62903,
+    "m_encounter_quest_id": 10000239,
+    "m_enemy_id": 470130904,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 62904,
+    "m_encounter_quest_id": 10000239,
+    "m_enemy_id": 470130905,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 62905,
+    "m_encounter_quest_id": 10000239,
+    "m_enemy_id": 470130906,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 62906,
+    "m_encounter_quest_id": 10000239,
+    "m_enemy_id": 470130907,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 63000,
+    "m_encounter_quest_id": 10000240,
+    "m_enemy_id": 470131001,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 63001,
+    "m_encounter_quest_id": 10000240,
+    "m_enemy_id": 470131002,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 63002,
+    "m_encounter_quest_id": 10000240,
+    "m_enemy_id": 470131003,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 63003,
+    "m_encounter_quest_id": 10000240,
+    "m_enemy_id": 470131004,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 63004,
+    "m_encounter_quest_id": 10000240,
+    "m_enemy_id": 470131005,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 63005,
+    "m_encounter_quest_id": 10000240,
+    "m_enemy_id": 470131006,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 63006,
+    "m_encounter_quest_id": 10000240,
+    "m_enemy_id": 470131007,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 63100,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110101,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63101,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110102,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63102,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110103,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63103,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110104,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63104,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110105,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63105,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110106,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63106,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110107,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63107,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110109,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63108,
+    "m_encounter_quest_id": 20000211,
+    "m_enemy_id": 470110111,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63200,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110201,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63201,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110202,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63202,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110203,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63203,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110204,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63204,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110205,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63205,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110206,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63206,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110207,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63207,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110209,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63208,
+    "m_encounter_quest_id": 20000212,
+    "m_enemy_id": 470110211,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63300,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110301,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63301,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110302,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63302,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110303,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63303,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110304,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63304,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110305,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63305,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110306,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63306,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110307,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63307,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110309,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63308,
+    "m_encounter_quest_id": 20000213,
+    "m_enemy_id": 470110311,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63400,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110401,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63401,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110402,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63402,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110403,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63403,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110404,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63404,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110405,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63405,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110406,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63406,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110407,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63407,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110409,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63408,
+    "m_encounter_quest_id": 20000214,
+    "m_enemy_id": 470110411,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63500,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110501,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63501,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110502,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63502,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110503,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63503,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110504,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63504,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110505,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63505,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110506,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63506,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110507,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63507,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110509,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63508,
+    "m_encounter_quest_id": 20000215,
+    "m_enemy_id": 470110511,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63600,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110601,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63601,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110602,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63602,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110603,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63603,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110604,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63604,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110605,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63605,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110606,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63606,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110607,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63607,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110609,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63608,
+    "m_encounter_quest_id": 20000216,
+    "m_enemy_id": 470110611,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63700,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110701,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63701,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110702,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63702,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110703,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63703,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110704,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63704,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110705,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63705,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110706,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63706,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110707,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63707,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110709,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63708,
+    "m_encounter_quest_id": 20000217,
+    "m_enemy_id": 470110711,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63800,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110801,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63801,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110802,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63802,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110803,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63803,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110804,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63804,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110805,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63805,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110806,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63806,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110807,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63807,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110809,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63808,
+    "m_encounter_quest_id": 20000218,
+    "m_enemy_id": 470110811,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 63900,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110901,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 63901,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110902,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 63902,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110903,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 63903,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110904,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 63904,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110905,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 63905,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110906,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 63906,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110907,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 63907,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110909,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 63908,
+    "m_encounter_quest_id": 20000219,
+    "m_enemy_id": 470110911,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 64000,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111001,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64001,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111002,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64002,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111003,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64003,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111004,
+    "is_boss": 0,
+    "asset_id": "2003301"
+  },
+  {
+    "id": 64004,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111005,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64005,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111006,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64006,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111007,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64007,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111009,
+    "is_boss": 0,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64008,
+    "m_encounter_quest_id": 20000220,
+    "m_enemy_id": 470111011,
+    "is_boss": 1,
+    "asset_id": "2019301"
+  },
+  {
+    "id": 64100,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120101,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64101,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120102,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64102,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120103,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64103,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120104,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64104,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120105,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64105,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120106,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64106,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120107,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64107,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120108,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64108,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120109,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64109,
+    "m_encounter_quest_id": 20000221,
+    "m_enemy_id": 470120110,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64200,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120201,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64201,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120202,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64202,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120203,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64203,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120204,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64204,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120205,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64205,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120206,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64206,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120207,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64207,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120208,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64208,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120209,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64209,
+    "m_encounter_quest_id": 20000222,
+    "m_enemy_id": 470120210,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64300,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120301,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64301,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120302,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64302,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120303,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64303,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120304,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64304,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120305,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64305,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120306,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64306,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120307,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64307,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120308,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64308,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120309,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64309,
+    "m_encounter_quest_id": 20000223,
+    "m_enemy_id": 470120310,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64400,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120401,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64401,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120402,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64402,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120403,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64403,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120404,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64404,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120405,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64405,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120406,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64406,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120407,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64407,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120408,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64408,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120409,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64409,
+    "m_encounter_quest_id": 20000224,
+    "m_enemy_id": 470120410,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64500,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120501,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64501,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120502,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64502,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120503,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64503,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120504,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64504,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120505,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64505,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120506,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64506,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120507,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64507,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120508,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64508,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120509,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64509,
+    "m_encounter_quest_id": 20000225,
+    "m_enemy_id": 470120510,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64600,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120601,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64601,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120602,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64602,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120603,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64603,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120604,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64604,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120605,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64605,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120606,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64606,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120607,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64607,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120608,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64608,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120609,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64609,
+    "m_encounter_quest_id": 20000226,
+    "m_enemy_id": 470120610,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64700,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120701,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64701,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120702,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64702,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120703,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64703,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120704,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64704,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120705,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64705,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120706,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64706,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120707,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64707,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120708,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64708,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120709,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64709,
+    "m_encounter_quest_id": 20000227,
+    "m_enemy_id": 470120710,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64800,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120801,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64801,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120802,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64802,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120803,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64803,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120804,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64804,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120805,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64805,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120806,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64806,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120807,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64807,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120808,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64808,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120809,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64809,
+    "m_encounter_quest_id": 20000228,
+    "m_enemy_id": 470120810,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 64900,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120901,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 64901,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120902,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 64902,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120903,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 64903,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120904,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 64904,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120905,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 64905,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120906,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 64906,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120907,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 64907,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120908,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 64908,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120909,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 64909,
+    "m_encounter_quest_id": 20000229,
+    "m_enemy_id": 470120910,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 65000,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121001,
+    "is_boss": 0,
+    "asset_id": "2005301"
+  },
+  {
+    "id": 65001,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121002,
+    "is_boss": 1,
+    "asset_id": "2015301"
+  },
+  {
+    "id": 65002,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121003,
+    "is_boss": 0,
+    "asset_id": "2008301"
+  },
+  {
+    "id": 65003,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121004,
+    "is_boss": 0,
+    "asset_id": "2002301"
+  },
+  {
+    "id": 65004,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121005,
+    "is_boss": 0,
+    "asset_id": "2014301"
+  },
+  {
+    "id": 65005,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121006,
+    "is_boss": 0,
+    "asset_id": "2001301"
+  },
+  {
+    "id": 65006,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121007,
+    "is_boss": 0,
+    "asset_id": "2004301"
+  },
+  {
+    "id": 65007,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121008,
+    "is_boss": 0,
+    "asset_id": "2006301"
+  },
+  {
+    "id": 65008,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121009,
+    "is_boss": 0,
+    "asset_id": "2016301"
+  },
+  {
+    "id": 65009,
+    "m_encounter_quest_id": 20000230,
+    "m_enemy_id": 470121010,
+    "is_boss": 0,
+    "asset_id": "2007301"
+  },
+  {
+    "id": 65100,
+    "m_encounter_quest_id": 20000231,
+    "m_enemy_id": 470130101,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65101,
+    "m_encounter_quest_id": 20000231,
+    "m_enemy_id": 470130102,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65102,
+    "m_encounter_quest_id": 20000231,
+    "m_enemy_id": 470130103,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65103,
+    "m_encounter_quest_id": 20000231,
+    "m_enemy_id": 470130104,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65104,
+    "m_encounter_quest_id": 20000231,
+    "m_enemy_id": 470130105,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65105,
+    "m_encounter_quest_id": 20000231,
+    "m_enemy_id": 470130106,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65106,
+    "m_encounter_quest_id": 20000231,
+    "m_enemy_id": 470130107,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65200,
+    "m_encounter_quest_id": 20000232,
+    "m_enemy_id": 470130201,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65201,
+    "m_encounter_quest_id": 20000232,
+    "m_enemy_id": 470130202,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65202,
+    "m_encounter_quest_id": 20000232,
+    "m_enemy_id": 470130203,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65203,
+    "m_encounter_quest_id": 20000232,
+    "m_enemy_id": 470130204,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65204,
+    "m_encounter_quest_id": 20000232,
+    "m_enemy_id": 470130205,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65205,
+    "m_encounter_quest_id": 20000232,
+    "m_enemy_id": 470130206,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65206,
+    "m_encounter_quest_id": 20000232,
+    "m_enemy_id": 470130207,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65300,
+    "m_encounter_quest_id": 20000233,
+    "m_enemy_id": 470130301,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65301,
+    "m_encounter_quest_id": 20000233,
+    "m_enemy_id": 470130302,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65302,
+    "m_encounter_quest_id": 20000233,
+    "m_enemy_id": 470130303,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65303,
+    "m_encounter_quest_id": 20000233,
+    "m_enemy_id": 470130304,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65304,
+    "m_encounter_quest_id": 20000233,
+    "m_enemy_id": 470130305,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65305,
+    "m_encounter_quest_id": 20000233,
+    "m_enemy_id": 470130306,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65306,
+    "m_encounter_quest_id": 20000233,
+    "m_enemy_id": 470130307,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65400,
+    "m_encounter_quest_id": 20000234,
+    "m_enemy_id": 470130401,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65401,
+    "m_encounter_quest_id": 20000234,
+    "m_enemy_id": 470130402,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65402,
+    "m_encounter_quest_id": 20000234,
+    "m_enemy_id": 470130403,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65403,
+    "m_encounter_quest_id": 20000234,
+    "m_enemy_id": 470130404,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65404,
+    "m_encounter_quest_id": 20000234,
+    "m_enemy_id": 470130405,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65405,
+    "m_encounter_quest_id": 20000234,
+    "m_enemy_id": 470130406,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65406,
+    "m_encounter_quest_id": 20000234,
+    "m_enemy_id": 470130407,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65500,
+    "m_encounter_quest_id": 20000235,
+    "m_enemy_id": 470130501,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65501,
+    "m_encounter_quest_id": 20000235,
+    "m_enemy_id": 470130502,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65502,
+    "m_encounter_quest_id": 20000235,
+    "m_enemy_id": 470130503,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65503,
+    "m_encounter_quest_id": 20000235,
+    "m_enemy_id": 470130504,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65504,
+    "m_encounter_quest_id": 20000235,
+    "m_enemy_id": 470130505,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65505,
+    "m_encounter_quest_id": 20000235,
+    "m_enemy_id": 470130506,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65506,
+    "m_encounter_quest_id": 20000235,
+    "m_enemy_id": 470130507,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65600,
+    "m_encounter_quest_id": 20000236,
+    "m_enemy_id": 470130601,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65601,
+    "m_encounter_quest_id": 20000236,
+    "m_enemy_id": 470130602,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65602,
+    "m_encounter_quest_id": 20000236,
+    "m_enemy_id": 470130603,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65603,
+    "m_encounter_quest_id": 20000236,
+    "m_enemy_id": 470130604,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65604,
+    "m_encounter_quest_id": 20000236,
+    "m_enemy_id": 470130605,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65605,
+    "m_encounter_quest_id": 20000236,
+    "m_enemy_id": 470130606,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65606,
+    "m_encounter_quest_id": 20000236,
+    "m_enemy_id": 470130607,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65700,
+    "m_encounter_quest_id": 20000237,
+    "m_enemy_id": 470130701,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65701,
+    "m_encounter_quest_id": 20000237,
+    "m_enemy_id": 470130702,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65702,
+    "m_encounter_quest_id": 20000237,
+    "m_enemy_id": 470130703,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65703,
+    "m_encounter_quest_id": 20000237,
+    "m_enemy_id": 470130704,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65704,
+    "m_encounter_quest_id": 20000237,
+    "m_enemy_id": 470130705,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65705,
+    "m_encounter_quest_id": 20000237,
+    "m_enemy_id": 470130706,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65706,
+    "m_encounter_quest_id": 20000237,
+    "m_enemy_id": 470130707,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65800,
+    "m_encounter_quest_id": 20000238,
+    "m_enemy_id": 470130801,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65801,
+    "m_encounter_quest_id": 20000238,
+    "m_enemy_id": 470130802,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65802,
+    "m_encounter_quest_id": 20000238,
+    "m_enemy_id": 470130803,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65803,
+    "m_encounter_quest_id": 20000238,
+    "m_enemy_id": 470130804,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65804,
+    "m_encounter_quest_id": 20000238,
+    "m_enemy_id": 470130805,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65805,
+    "m_encounter_quest_id": 20000238,
+    "m_enemy_id": 470130806,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65806,
+    "m_encounter_quest_id": 20000238,
+    "m_enemy_id": 470130807,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 65900,
+    "m_encounter_quest_id": 20000239,
+    "m_enemy_id": 470130901,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 65901,
+    "m_encounter_quest_id": 20000239,
+    "m_enemy_id": 470130902,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 65902,
+    "m_encounter_quest_id": 20000239,
+    "m_enemy_id": 470130903,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 65903,
+    "m_encounter_quest_id": 20000239,
+    "m_enemy_id": 470130904,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 65904,
+    "m_encounter_quest_id": 20000239,
+    "m_enemy_id": 470130905,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 65905,
+    "m_encounter_quest_id": 20000239,
+    "m_enemy_id": 470130906,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 65906,
+    "m_encounter_quest_id": 20000239,
+    "m_enemy_id": 470130907,
+    "is_boss": 1,
+    "asset_id": "2045001"
+  },
+  {
+    "id": 66000,
+    "m_encounter_quest_id": 20000240,
+    "m_enemy_id": 470131001,
+    "is_boss": 0,
+    "asset_id": "2009301"
+  },
+  {
+    "id": 66001,
+    "m_encounter_quest_id": 20000240,
+    "m_enemy_id": 470131002,
+    "is_boss": 0,
+    "asset_id": "2010301"
+  },
+  {
+    "id": 66002,
+    "m_encounter_quest_id": 20000240,
+    "m_enemy_id": 470131003,
+    "is_boss": 0,
+    "asset_id": "2013301"
+  },
+  {
+    "id": 66003,
+    "m_encounter_quest_id": 20000240,
+    "m_enemy_id": 470131004,
+    "is_boss": 0,
+    "asset_id": "2011301"
+  },
+  {
+    "id": 66004,
+    "m_encounter_quest_id": 20000240,
+    "m_enemy_id": 470131005,
+    "is_boss": 0,
+    "asset_id": "2012301"
+  },
+  {
+    "id": 66005,
+    "m_encounter_quest_id": 20000240,
+    "m_enemy_id": 470131006,
+    "is_boss": 0,
+    "asset_id": "2028301"
+  },
+  {
+    "id": 66006,
+    "m_encounter_quest_id": 20000240,
+    "m_enemy_id": 470131007,
+    "is_boss": 1,
+    "asset_id": "2045001"
   }
 ]

@@ -817,5 +817,68 @@
     "display_order": 9400,
     "start_at": "2026-12-24 10:00:00",
     "end_at": "2026-12-29 4:59:59"
+  },
+  {
+    "id": 94,
+    "asset_id": "1020009_1",
+    "target_scene": 52,
+    "param": 300008,
+    "display_order": 9389,
+    "start_at": "2026-12-29 13:00:00",
+    "end_at": "2026-12-31 23:59:59"
+  },
+  {
+    "id": 95,
+    "asset_id": "1020009_2",
+    "target_scene": 52,
+    "param": 300008,
+    "display_order": 9389,
+    "start_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59"
+  },
+  {
+    "id": 96,
+    "asset_id": "1090008_1",
+    "target_scene": 56,
+    "param": 800007,
+    "display_order": 9393,
+    "start_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59"
+  },
+  {
+    "id": 97,
+    "asset_id": "7010042_0",
+    "target_scene": 4,
+    "param": 197,
+    "display_order": 9394,
+    "start_at": "2026-12-29 13:00:00",
+    "end_at": "2027-01-08 11:59:59"
+  },
+  {
+    "id": 98,
+    "asset_id": "7020011",
+    "target_scene": 4,
+    "param": 199,
+    "display_order": 9392,
+    "start_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59"
+  },
+  {
+    "id": 99,
+    "asset_id": "7010043_0",
+    "target_scene": 4,
+    "param": 201,
+    "display_order": 9391,
+    "start_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59"
+  },
+  {
+    "id": 105,
+    "asset_id": "7010047_0",
+    "target_scene": 4,
+    "param": 208,
+    "display_order": 9390,
+    "start_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59"
   }
 ]

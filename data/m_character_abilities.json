@@ -1990,5 +1990,101 @@
     "name": "バーちゃんの知恵袋",
     "ability_no": 10249,
     "order": 3
+  },
+  {
+    "id": 130007001,
+    "m_character_id": 1300070,
+    "asset_id": "Ability_SpecialAssist_01",
+    "name": "未の祝詞",
+    "ability_no": 10250,
+    "order": 1
+  },
+  {
+    "id": 130007002,
+    "m_character_id": 1300070,
+    "asset_id": "Ability_Attack_01",
+    "name": "祓い清め",
+    "ability_no": 10251,
+    "order": 2
+  },
+  {
+    "id": 130007003,
+    "m_character_id": 1300070,
+    "asset_id": "Ability_Mana_01",
+    "name": "見習い巫女の祈り",
+    "ability_no": 10252,
+    "order": 3
+  },
+  {
+    "id": 130007101,
+    "m_character_id": 1300071,
+    "asset_id": "Ability_SpecialAttack_01",
+    "name": "妖狐の征矢",
+    "ability_no": 10253,
+    "order": 1
+  },
+  {
+    "id": 130007102,
+    "m_character_id": 1300071,
+    "asset_id": "Ability_Attack_01",
+    "name": "狐尾の射",
+    "ability_no": 10254,
+    "order": 2
+  },
+  {
+    "id": 130007103,
+    "m_character_id": 1300071,
+    "asset_id": "Ability_Attack_01",
+    "name": "千歳の霊気",
+    "ability_no": 10255,
+    "order": 3
+  },
+  {
+    "id": 130007201,
+    "m_character_id": 1300072,
+    "asset_id": "Ability_SpecialAssist_01",
+    "name": "新春大売出し・商姫の福袋",
+    "ability_no": 10256,
+    "order": 1
+  },
+  {
+    "id": 130007202,
+    "m_character_id": 1300072,
+    "asset_id": "Ability_Heal_01",
+    "name": "祝砲の余韻",
+    "ability_no": 10257,
+    "order": 2
+  },
+  {
+    "id": 130007203,
+    "m_character_id": 1300072,
+    "asset_id": "Ability_Attack_01",
+    "name": "商姫の大盤振る舞い",
+    "ability_no": 10258,
+    "order": 3
+  },
+  {
+    "id": 130007301,
+    "m_character_id": 1300073,
+    "asset_id": "Ability_SpecialAttack_01",
+    "name": "プリデーションγ",
+    "ability_no": 10259,
+    "order": 1
+  },
+  {
+    "id": 130007302,
+    "m_character_id": 1300073,
+    "asset_id": "Ability_Attack_01",
+    "name": "捕食者の矜持",
+    "ability_no": 10260,
+    "order": 2
+  },
+  {
+    "id": 130007303,
+    "m_character_id": 1300073,
+    "asset_id": "Ability_Attack_01",
+    "name": "貪食の黒炎",
+    "ability_no": 10261,
+    "order": 3
   }
 ]

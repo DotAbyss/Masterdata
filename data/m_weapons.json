@@ -12006,6 +12006,24 @@
     "mana_type": 2
   },
   {
+    "id": 12100640,
+    "asset_id": "41021007",
+    "name": "水晶の大剣",
+    "weapon_type": 1020,
+    "group_no": 210,
+    "rank": 6,
+    "rarity": 4,
+    "up_parameter_type": 2,
+    "basic_parameter": 840,
+    "min_parameter": 0,
+    "max_parameter": 360,
+    "lottery_interval": 1,
+    "base_power": 1000,
+    "mileage": 500,
+    "flavor_text": "透き通る水晶を用いた神秘的な大剣\n紋章：衝撃に反応して自身のスキルを高める",
+    "mana_type": 3
+  },
+  {
     "id": 13040640,
     "asset_id": "41033002",
     "name": "龍牙のナックル",
@@ -12021,6 +12039,24 @@
     "base_power": 1000,
     "mileage": 500,
     "flavor_text": "千国連合に生息する「竜」の牙を用いた手甲\n紋章：衝撃を味方に付与することができる。",
+    "mana_type": 3
+  },
+  {
+    "id": 14060640,
+    "asset_id": "41051004",
+    "name": "漆黒の弓",
+    "weapon_type": 1040,
+    "group_no": 406,
+    "rank": 6,
+    "rarity": 4,
+    "up_parameter_type": 2,
+    "basic_parameter": 952,
+    "min_parameter": 0,
+    "max_parameter": 408,
+    "lottery_interval": 1,
+    "base_power": 1000,
+    "mileage": 500,
+    "flavor_text": "謂れが謎に包まれた漆黒の弓。周囲の味方の\n紋章：衝撃の力を高める。",
     "mana_type": 3
   },
   {

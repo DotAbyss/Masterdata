@@ -542,5 +542,37 @@
     "open_at": "2026-12-25 10:00:00",
     "close_at": "2026-12-29 11:59:59",
     "display_order": 8902
+  },
+  {
+    "id": 71,
+    "m_payment_lineups_id_1": 10384,
+    "m_payment_lineups_id_2": 10386,
+    "open_at": "2026-12-29 13:00:00",
+    "close_at": "2027-01-08 11:59:59",
+    "display_order": 8893
+  },
+  {
+    "id": 72,
+    "m_payment_lineups_id_1": 10394,
+    "m_payment_lineups_id_2": 0,
+    "open_at": "2027-01-01 00:00:00",
+    "close_at": "2027-01-08 11:59:59",
+    "display_order": 8890
+  },
+  {
+    "id": 73,
+    "m_payment_lineups_id_1": 10395,
+    "m_payment_lineups_id_2": 10396,
+    "open_at": "2027-01-01 00:00:00",
+    "close_at": "2027-01-08 11:59:59",
+    "display_order": 8891
+  },
+  {
+    "id": 74,
+    "m_payment_lineups_id_1": 10397,
+    "m_payment_lineups_id_2": 41001,
+    "open_at": "2027-01-01 00:00:00",
+    "close_at": "2027-01-08 11:59:59",
+    "display_order": 8892
   }
 ]

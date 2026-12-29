@@ -313,5 +313,33 @@
     "sub_category_id": 42,
     "category_text": "クリスマス記念",
     "display_order_desc": 38
+  },
+  {
+    "id": 46,
+    "category": 4,
+    "sub_category_id": 1,
+    "category_text": "コスチューム",
+    "display_order_desc": 1
+  },
+  {
+    "id": 47,
+    "category": 4,
+    "sub_category_id": 2,
+    "category_text": "追加シーン",
+    "display_order_desc": 2
+  },
+  {
+    "id": 48,
+    "category": 2,
+    "sub_category_id": 43,
+    "category_text": "ストーリーイベント",
+    "display_order_desc": 39
+  },
+  {
+    "id": 49,
+    "category": 2,
+    "sub_category_id": 44,
+    "category_text": "新年",
+    "display_order_desc": 40
   }
 ]

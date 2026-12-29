@@ -840,6 +840,126 @@
     "serif_type": 2
   },
   {
+    "id": 300008001,
+    "m_event_id": 300008,
+    "m_character_id": 1300072,
+    "character_asset_id": "113801000G",
+    "position": 1,
+    "face": "Normal",
+    "serif": "大変なことになってますけど、\nわたしはあきらめませんよぉ。\nこの晴れ着で儲けを出すまでは！",
+    "serif_type": 1
+  },
+  {
+    "id": 300008002,
+    "m_event_id": 300008,
+    "m_character_id": 1300072,
+    "character_asset_id": "113801000G",
+    "position": 1,
+    "face": "Sad",
+    "serif": "どうしてこんなことに……\nわたしはただ、お正月で\n儲けたいだけなのにぃ……",
+    "serif_type": 1
+  },
+  {
+    "id": 300008003,
+    "m_event_id": 300008,
+    "m_character_id": 1300071,
+    "character_asset_id": "113301000G",
+    "position": 1,
+    "face": "Normal",
+    "serif": "ふむ、これはちょっと\n厄介な事になっておるのう\nま、わらわに任せよ",
+    "serif_type": 1
+  },
+  {
+    "id": 300008004,
+    "m_event_id": 300008,
+    "m_character_id": 1300070,
+    "character_asset_id": "113901000G",
+    "position": 1,
+    "face": "Shy",
+    "serif": "初めての年越しの儀式、\n緊張しちゃうなあ……\nボク、うまくできるかな？",
+    "serif_type": 1
+  },
+  {
+    "id": 300008005,
+    "m_event_id": 300008,
+    "m_character_id": 1300071,
+    "character_asset_id": "113301000G",
+    "position": 1,
+    "face": "Normal",
+    "serif": "ふっ、いつの間にやら\nみな一人前の顔になっておるわ\nこれならわらわの役目はもう……",
+    "serif_type": 1
+  },
+  {
+    "id": 300008006,
+    "m_event_id": 300008,
+    "m_character_id": 1300071,
+    "character_asset_id": "113301000G",
+    "position": 1,
+    "face": "Shy",
+    "serif": "すまぬな、迷惑をかける。\n……わ、わらわが頼ったこと\nハツネたちには言うでないぞ？",
+    "serif_type": 1
+  },
+  {
+    "id": 300008007,
+    "m_event_id": 300008,
+    "m_character_id": 1300070,
+    "character_asset_id": "113901000G",
+    "position": 1,
+    "face": "Fun",
+    "serif": "年が明けないと夢も叶わないよ\nみんなの夢のために\nボクもがんばるからね！",
+    "serif_type": 1
+  },
+  {
+    "id": 300008008,
+    "m_event_id": 300008,
+    "m_character_id": 1300070,
+    "character_asset_id": "113901000G",
+    "position": 1,
+    "face": "Normal",
+    "serif": "安心して初夢が見れるように\nボクも大槌様の巫女として\n精一杯お手伝いするからね！",
+    "serif_type": 1
+  },
+  {
+    "id": 300008009,
+    "m_event_id": 300008,
+    "m_character_id": 1300072,
+    "character_asset_id": "113801000G",
+    "position": 1,
+    "face": "Fun",
+    "serif": "いやあ、大変でしたけど無事に\n年が越せましたね、旦那さま\n今年もよろしくお願いします♪",
+    "serif_type": 2
+  },
+  {
+    "id": 300008010,
+    "m_event_id": 300008,
+    "m_character_id": 1300072,
+    "character_asset_id": "113801000G",
+    "position": 1,
+    "face": "Happy",
+    "serif": "えへへへぇ……あ、すみません\n今ちょっと晴れ着で出た\n利益を計算してまして、えへへ♪",
+    "serif_type": 2
+  },
+  {
+    "id": 300008011,
+    "m_event_id": 300008,
+    "m_character_id": 1300071,
+    "character_asset_id": "113301000G",
+    "position": 1,
+    "face": "Shy",
+    "serif": "今回は迷惑をかけたのう……\nじゃがわらわを引き留めたのじゃ\n寂しくさせるでないぞ？",
+    "serif_type": 2
+  },
+  {
+    "id": 300008012,
+    "m_event_id": 300008,
+    "m_character_id": 1300070,
+    "character_asset_id": "113901000G",
+    "position": 1,
+    "face": "Fun",
+    "serif": "大槌様の本当の力すごかったね！\nよし！　今年はボクも\n巫女としてもっと頑張るぞ！！",
+    "serif_type": 2
+  },
+  {
     "id": 50000101,
     "m_event_id": 500001,
     "m_character_id": 1300027,
@@ -1217,6 +1337,36 @@
     "position": 1,
     "face": "Normal",
     "serif": "前線基地のみんなのために、\nわたしもできる限り\nお手伝いしますねっ！",
+    "serif_type": 0
+  },
+  {
+    "id": 80000701,
+    "m_event_id": 800007,
+    "m_character_id": 1300002,
+    "character_asset_id": "300601000",
+    "position": 1,
+    "face": "Normal",
+    "serif": "いつも無理な依頼ばかりで\n申し訳ない……\n今回も見事な成果を期待している",
+    "serif_type": 0
+  },
+  {
+    "id": 80000702,
+    "m_event_id": 800007,
+    "m_character_id": 1300002,
+    "character_asset_id": "300601000",
+    "position": 1,
+    "face": "Normal",
+    "serif": "正直、ここまで前線を\n維持してくれるとは……\nまったく大した男だよ、君は",
+    "serif_type": 0
+  },
+  {
+    "id": 80000703,
+    "m_event_id": 800007,
+    "m_character_id": 1300002,
+    "character_asset_id": "300601000",
+    "position": 1,
+    "face": "Normal",
+    "serif": "頼りにしているぞ、司令官\n次の一手も楽しみにしている\nこの先も、私と共に戦ってくれ",
     "serif_type": 0
   },
   {

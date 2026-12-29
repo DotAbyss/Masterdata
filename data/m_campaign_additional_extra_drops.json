@@ -202,5 +202,41 @@
     "m_campaign_id": 35,
     "effective_target": 4,
     "additional_probability": 100
+  },
+  {
+    "id": 36,
+    "m_campaign_id": 36,
+    "effective_target": 2,
+    "additional_probability": 1000
+  },
+  {
+    "id": 37,
+    "m_campaign_id": 39,
+    "effective_target": 1,
+    "additional_probability": 100
+  },
+  {
+    "id": 38,
+    "m_campaign_id": 39,
+    "effective_target": 7,
+    "additional_probability": 100
+  },
+  {
+    "id": 39,
+    "m_campaign_id": 40,
+    "effective_target": 6,
+    "additional_probability": 100
+  },
+  {
+    "id": 40,
+    "m_campaign_id": 41,
+    "effective_target": 4,
+    "additional_probability": 100
+  },
+  {
+    "id": 41,
+    "m_campaign_id": 41,
+    "effective_target": 9,
+    "additional_probability": 100
   }
 ]

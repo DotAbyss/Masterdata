@@ -904,6 +904,78 @@
     "effect_param": 50
   },
   {
+    "id": 11101,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11102,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11103,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11104,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11105,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11106,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11107,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11108,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
+    "id": 11109,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 500
+  },
+  {
     "id": 20001,
     "target_type": 3,
     "target_param": 1,
@@ -1286,6 +1358,150 @@
     "random_num": 0,
     "effect_type": 10,
     "effect_param": 100
+  },
+  {
+    "id": 21101,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21102,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21103,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21104,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21105,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21106,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21107,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21108,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21109,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21110,
+    "target_type": 3,
+    "target_param": 4,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21111,
+    "target_type": 3,
+    "target_param": 5,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21112,
+    "target_type": 3,
+    "target_param": 6,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21113,
+    "target_type": 3,
+    "target_param": 4,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21114,
+    "target_type": 3,
+    "target_param": 5,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21115,
+    "target_type": 3,
+    "target_param": 6,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21116,
+    "target_type": 3,
+    "target_param": 4,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21117,
+    "target_type": 3,
+    "target_param": 5,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
+  },
+  {
+    "id": 21118,
+    "target_type": 3,
+    "target_param": 6,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 600
   },
   {
     "id": 30001,
@@ -1910,6 +2126,294 @@
     "random_num": 0,
     "effect_type": 10,
     "effect_param": 50
+  },
+  {
+    "id": 31101,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31102,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31103,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31104,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31105,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31106,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31107,
+    "target_type": 3,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31108,
+    "target_type": 3,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31109,
+    "target_type": 3,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31110,
+    "target_type": 3,
+    "target_param": 4,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31111,
+    "target_type": 3,
+    "target_param": 5,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31112,
+    "target_type": 3,
+    "target_param": 6,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31113,
+    "target_type": 3,
+    "target_param": 4,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31114,
+    "target_type": 3,
+    "target_param": 5,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31115,
+    "target_type": 3,
+    "target_param": 6,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31116,
+    "target_type": 3,
+    "target_param": 4,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31117,
+    "target_type": 3,
+    "target_param": 5,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31118,
+    "target_type": 3,
+    "target_param": 6,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31119,
+    "target_type": 3,
+    "target_param": 7,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31120,
+    "target_type": 3,
+    "target_param": 8,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31121,
+    "target_type": 3,
+    "target_param": 9,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31122,
+    "target_type": 3,
+    "target_param": 7,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31123,
+    "target_type": 3,
+    "target_param": 8,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31124,
+    "target_type": 3,
+    "target_param": 9,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31125,
+    "target_type": 3,
+    "target_param": 7,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31126,
+    "target_type": 3,
+    "target_param": 8,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31127,
+    "target_type": 3,
+    "target_param": 9,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 800
+  },
+  {
+    "id": 31128,
+    "target_type": 102,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31129,
+    "target_type": 102,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31130,
+    "target_type": 102,
+    "target_param": 1,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31131,
+    "target_type": 102,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31132,
+    "target_type": 102,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31133,
+    "target_type": 102,
+    "target_param": 2,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31134,
+    "target_type": 102,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31135,
+    "target_type": 102,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
+  },
+  {
+    "id": 31136,
+    "target_type": 102,
+    "target_param": 3,
+    "random_num": 0,
+    "effect_type": 10,
+    "effect_param": 200
   },
   {
     "id": 100001,
@@ -2661,6 +3165,22 @@
     "target_param": 1,
     "random_num": 0,
     "effect_type": 10,
+    "effect_param": 300
+  },
+  {
+    "id": 600000,
+    "target_type": 1,
+    "target_param": 0,
+    "random_num": 0,
+    "effect_type": 12,
+    "effect_param": 200
+  },
+  {
+    "id": 601000,
+    "target_type": 100,
+    "target_param": 2,
+    "random_num": 9,
+    "effect_type": 12,
     "effect_param": 300
   }
 ]

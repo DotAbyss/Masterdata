@@ -7684,7 +7684,7 @@
     "m_nether_map_floor_id": 9,
     "group_id": 110001,
     "weight": 1,
-    "type": 1,
+    "type": 4,
     "description": "瘴気の霧の中に、古びたルーレット台がぽつんと置かれている。\n盤面はゆっくりと回り続けており、当たりの目にはアビスコインがはめ込まれている。\n挑むたびに当たりの目は減っていくようだ。",
     "m_nether_floor_event_part_id_1": 80021,
     "m_nether_floor_event_part_id_2": 80022,
@@ -8589,6 +8589,18 @@
     "m_nether_floor_event_part_id_1": 2000,
     "m_nether_floor_event_part_id_2": 2001,
     "m_nether_floor_event_part_id_3": 2002,
+    "m_nether_floor_event_part_id_4": 0
+  },
+  {
+    "id": 717,
+    "m_nether_map_floor_id": 9,
+    "group_id": 110001,
+    "weight": 1,
+    "type": 1,
+    "description": "瘴気の霧の向こうで、被虐嗜好の戦士が身を構えて待ち受けている。\n反撃はせず、受けたダメージに応じて報酬を譲ってくれるようだ。\nただし、満足いくダメージを与えられなければ、カオスコードを押し付けられてしまう。",
+    "m_nether_floor_event_part_id_1": 80031,
+    "m_nether_floor_event_part_id_2": 80032,
+    "m_nether_floor_event_part_id_3": 0,
     "m_nether_floor_event_part_id_4": 0
   }
 ]

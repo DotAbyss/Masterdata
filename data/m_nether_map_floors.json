@@ -12794,5 +12794,19 @@
     "size": 3,
     "type": 2,
     "used_count": 1
+  },
+  {
+    "id": 918,
+    "m_nether_map_id": 2,
+    "min_order": 200,
+    "max_order": 200,
+    "min_erosion_point": 0,
+    "max_erosion_point": 10000000,
+    "m_nether_map_floor_id_prev": 0,
+    "m_nether_map_floor_id_next": 0,
+    "element_type": 0,
+    "size": 3,
+    "type": 2,
+    "used_count": 1
   }
 ]

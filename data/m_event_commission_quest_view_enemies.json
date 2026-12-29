@@ -4716,5 +4716,593 @@
     "m_enemy_id": 450041012,
     "is_boss": 1,
     "asset_id": "2019001"
+  },
+  {
+    "id": 6100,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070101,
+    "is_boss": 0,
+    "asset_id": "2002401"
+  },
+  {
+    "id": 6101,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070102,
+    "is_boss": 0,
+    "asset_id": "2006501"
+  },
+  {
+    "id": 6102,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070103,
+    "is_boss": 0,
+    "asset_id": "2005501"
+  },
+  {
+    "id": 6103,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070104,
+    "is_boss": 0,
+    "asset_id": "2004401"
+  },
+  {
+    "id": 6104,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070105,
+    "is_boss": 0,
+    "asset_id": "2007501"
+  },
+  {
+    "id": 6105,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070106,
+    "is_boss": 0,
+    "asset_id": "2008401"
+  },
+  {
+    "id": 6106,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070107,
+    "is_boss": 0,
+    "asset_id": "2015401"
+  },
+  {
+    "id": 6107,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070108,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 6108,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070109,
+    "is_boss": 0,
+    "asset_id": "2001401"
+  },
+  {
+    "id": 6109,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070110,
+    "is_boss": 0,
+    "asset_id": "2016401"
+  },
+  {
+    "id": 6110,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070111,
+    "is_boss": 0,
+    "asset_id": "2014501"
+  },
+  {
+    "id": 6111,
+    "m_event_commission_quest_id": 80000701,
+    "m_enemy_id": 450070112,
+    "is_boss": 1,
+    "asset_id": "2031501"
+  },
+  {
+    "id": 6200,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070201,
+    "is_boss": 0,
+    "asset_id": "2009501"
+  },
+  {
+    "id": 6201,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070202,
+    "is_boss": 0,
+    "asset_id": "2010401"
+  },
+  {
+    "id": 6202,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070203,
+    "is_boss": 0,
+    "asset_id": "2013501"
+  },
+  {
+    "id": 6203,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070204,
+    "is_boss": 0,
+    "asset_id": "2011501"
+  },
+  {
+    "id": 6204,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070205,
+    "is_boss": 0,
+    "asset_id": "2012401"
+  },
+  {
+    "id": 6205,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070206,
+    "is_boss": 0,
+    "asset_id": "2028401"
+  },
+  {
+    "id": 6206,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070207,
+    "is_boss": 0,
+    "asset_id": "2028501"
+  },
+  {
+    "id": 6207,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070209,
+    "is_boss": 0,
+    "asset_id": "2009401"
+  },
+  {
+    "id": 6208,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070212,
+    "is_boss": 0,
+    "asset_id": "2029501"
+  },
+  {
+    "id": 6209,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070213,
+    "is_boss": 1,
+    "asset_id": "2029401"
+  },
+  {
+    "id": 6210,
+    "m_event_commission_quest_id": 80000702,
+    "m_enemy_id": 450070214,
+    "is_boss": 0,
+    "asset_id": "2013401"
+  },
+  {
+    "id": 6300,
+    "m_event_commission_quest_id": 80000703,
+    "m_enemy_id": 450070301,
+    "is_boss": 0,
+    "asset_id": "2034501"
+  },
+  {
+    "id": 6301,
+    "m_event_commission_quest_id": 80000703,
+    "m_enemy_id": 450070302,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 6302,
+    "m_event_commission_quest_id": 80000703,
+    "m_enemy_id": 450070303,
+    "is_boss": 0,
+    "asset_id": "2031501"
+  },
+  {
+    "id": 6303,
+    "m_event_commission_quest_id": 80000703,
+    "m_enemy_id": 450070304,
+    "is_boss": 0,
+    "asset_id": "2007501"
+  },
+  {
+    "id": 6304,
+    "m_event_commission_quest_id": 80000703,
+    "m_enemy_id": 450070305,
+    "is_boss": 0,
+    "asset_id": "2008501"
+  },
+  {
+    "id": 6305,
+    "m_event_commission_quest_id": 80000703,
+    "m_enemy_id": 450070306,
+    "is_boss": 1,
+    "asset_id": "2030501"
+  },
+  {
+    "id": 6400,
+    "m_event_commission_quest_id": 80000704,
+    "m_enemy_id": 450070401,
+    "is_boss": 0,
+    "asset_id": "2002401"
+  },
+  {
+    "id": 6401,
+    "m_event_commission_quest_id": 80000704,
+    "m_enemy_id": 450070402,
+    "is_boss": 0,
+    "asset_id": "2006401"
+  },
+  {
+    "id": 6402,
+    "m_event_commission_quest_id": 80000704,
+    "m_enemy_id": 450070403,
+    "is_boss": 0,
+    "asset_id": "2005401"
+  },
+  {
+    "id": 6403,
+    "m_event_commission_quest_id": 80000704,
+    "m_enemy_id": 450070404,
+    "is_boss": 0,
+    "asset_id": "2001402"
+  },
+  {
+    "id": 6404,
+    "m_event_commission_quest_id": 80000704,
+    "m_enemy_id": 450070405,
+    "is_boss": 0,
+    "asset_id": "2003401"
+  },
+  {
+    "id": 6405,
+    "m_event_commission_quest_id": 80000704,
+    "m_enemy_id": 450070406,
+    "is_boss": 0,
+    "asset_id": "2046401"
+  },
+  {
+    "id": 6406,
+    "m_event_commission_quest_id": 80000704,
+    "m_enemy_id": 450070408,
+    "is_boss": 1,
+    "asset_id": "2030401"
+  },
+  {
+    "id": 6500,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070501,
+    "is_boss": 0,
+    "asset_id": "2002401"
+  },
+  {
+    "id": 6501,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070502,
+    "is_boss": 0,
+    "asset_id": "2006501"
+  },
+  {
+    "id": 6502,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070503,
+    "is_boss": 0,
+    "asset_id": "2005501"
+  },
+  {
+    "id": 6503,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070504,
+    "is_boss": 0,
+    "asset_id": "2004401"
+  },
+  {
+    "id": 6504,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070505,
+    "is_boss": 0,
+    "asset_id": "2007501"
+  },
+  {
+    "id": 6505,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070506,
+    "is_boss": 0,
+    "asset_id": "2008401"
+  },
+  {
+    "id": 6506,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070507,
+    "is_boss": 0,
+    "asset_id": "2015401"
+  },
+  {
+    "id": 6507,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070508,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 6508,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070509,
+    "is_boss": 0,
+    "asset_id": "2001401"
+  },
+  {
+    "id": 6509,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070510,
+    "is_boss": 0,
+    "asset_id": "2016401"
+  },
+  {
+    "id": 6510,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070511,
+    "is_boss": 0,
+    "asset_id": "2014501"
+  },
+  {
+    "id": 6511,
+    "m_event_commission_quest_id": 80000705,
+    "m_enemy_id": 450070512,
+    "is_boss": 1,
+    "asset_id": "2031501"
+  },
+  {
+    "id": 6600,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070601,
+    "is_boss": 0,
+    "asset_id": "2009501"
+  },
+  {
+    "id": 6601,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070602,
+    "is_boss": 0,
+    "asset_id": "2010401"
+  },
+  {
+    "id": 6602,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070603,
+    "is_boss": 0,
+    "asset_id": "2013501"
+  },
+  {
+    "id": 6603,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070604,
+    "is_boss": 0,
+    "asset_id": "2011501"
+  },
+  {
+    "id": 6604,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070605,
+    "is_boss": 0,
+    "asset_id": "2012401"
+  },
+  {
+    "id": 6605,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070606,
+    "is_boss": 0,
+    "asset_id": "2028401"
+  },
+  {
+    "id": 6606,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070607,
+    "is_boss": 0,
+    "asset_id": "2028501"
+  },
+  {
+    "id": 6607,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070609,
+    "is_boss": 0,
+    "asset_id": "2009401"
+  },
+  {
+    "id": 6608,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070612,
+    "is_boss": 0,
+    "asset_id": "2029501"
+  },
+  {
+    "id": 6609,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070613,
+    "is_boss": 1,
+    "asset_id": "2029401"
+  },
+  {
+    "id": 6610,
+    "m_event_commission_quest_id": 80000706,
+    "m_enemy_id": 450070614,
+    "is_boss": 0,
+    "asset_id": "2013401"
+  },
+  {
+    "id": 6700,
+    "m_event_commission_quest_id": 80000707,
+    "m_enemy_id": 450070701,
+    "is_boss": 0,
+    "asset_id": "2034501"
+  },
+  {
+    "id": 6701,
+    "m_event_commission_quest_id": 80000707,
+    "m_enemy_id": 450070702,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 6702,
+    "m_event_commission_quest_id": 80000707,
+    "m_enemy_id": 450070703,
+    "is_boss": 0,
+    "asset_id": "2031501"
+  },
+  {
+    "id": 6703,
+    "m_event_commission_quest_id": 80000707,
+    "m_enemy_id": 450070704,
+    "is_boss": 0,
+    "asset_id": "2007501"
+  },
+  {
+    "id": 6704,
+    "m_event_commission_quest_id": 80000707,
+    "m_enemy_id": 450070705,
+    "is_boss": 0,
+    "asset_id": "2008501"
+  },
+  {
+    "id": 6705,
+    "m_event_commission_quest_id": 80000707,
+    "m_enemy_id": 450070706,
+    "is_boss": 1,
+    "asset_id": "2030501"
+  },
+  {
+    "id": 6800,
+    "m_event_commission_quest_id": 80000708,
+    "m_enemy_id": 450070801,
+    "is_boss": 0,
+    "asset_id": "2002401"
+  },
+  {
+    "id": 6801,
+    "m_event_commission_quest_id": 80000708,
+    "m_enemy_id": 450070802,
+    "is_boss": 0,
+    "asset_id": "2006401"
+  },
+  {
+    "id": 6802,
+    "m_event_commission_quest_id": 80000708,
+    "m_enemy_id": 450070803,
+    "is_boss": 0,
+    "asset_id": "2005401"
+  },
+  {
+    "id": 6803,
+    "m_event_commission_quest_id": 80000708,
+    "m_enemy_id": 450070804,
+    "is_boss": 0,
+    "asset_id": "2001402"
+  },
+  {
+    "id": 6804,
+    "m_event_commission_quest_id": 80000708,
+    "m_enemy_id": 450070805,
+    "is_boss": 0,
+    "asset_id": "2003401"
+  },
+  {
+    "id": 6805,
+    "m_event_commission_quest_id": 80000708,
+    "m_enemy_id": 450070806,
+    "is_boss": 0,
+    "asset_id": "2046401"
+  },
+  {
+    "id": 6806,
+    "m_event_commission_quest_id": 80000708,
+    "m_enemy_id": 450070808,
+    "is_boss": 1,
+    "asset_id": "2030401"
+  },
+  {
+    "id": 6900,
+    "m_event_commission_quest_id": 80000709,
+    "m_enemy_id": 450070901,
+    "is_boss": 0,
+    "asset_id": "2006401"
+  },
+  {
+    "id": 6901,
+    "m_event_commission_quest_id": 80000709,
+    "m_enemy_id": 450070902,
+    "is_boss": 0,
+    "asset_id": "2003401"
+  },
+  {
+    "id": 6902,
+    "m_event_commission_quest_id": 80000709,
+    "m_enemy_id": 450070903,
+    "is_boss": 0,
+    "asset_id": "2046401"
+  },
+  {
+    "id": 6903,
+    "m_event_commission_quest_id": 80000709,
+    "m_enemy_id": 450070904,
+    "is_boss": 0,
+    "asset_id": "2031401"
+  },
+  {
+    "id": 6904,
+    "m_event_commission_quest_id": 80000709,
+    "m_enemy_id": 450070905,
+    "is_boss": 0,
+    "asset_id": "2007401"
+  },
+  {
+    "id": 6905,
+    "m_event_commission_quest_id": 80000709,
+    "m_enemy_id": 450070906,
+    "is_boss": 1,
+    "asset_id": "2017401"
+  },
+  {
+    "id": 7000,
+    "m_event_commission_quest_id": 80000710,
+    "m_enemy_id": 450071001,
+    "is_boss": 0,
+    "asset_id": "2006501"
+  },
+  {
+    "id": 7001,
+    "m_event_commission_quest_id": 80000710,
+    "m_enemy_id": 450071002,
+    "is_boss": 0,
+    "asset_id": "2003501"
+  },
+  {
+    "id": 7002,
+    "m_event_commission_quest_id": 80000710,
+    "m_enemy_id": 450071003,
+    "is_boss": 0,
+    "asset_id": "2046501"
+  },
+  {
+    "id": 7003,
+    "m_event_commission_quest_id": 80000710,
+    "m_enemy_id": 450071004,
+    "is_boss": 0,
+    "asset_id": "2031501"
+  },
+  {
+    "id": 7004,
+    "m_event_commission_quest_id": 80000710,
+    "m_enemy_id": 450071005,
+    "is_boss": 0,
+    "asset_id": "2007501"
+  },
+  {
+    "id": 7005,
+    "m_event_commission_quest_id": 80000710,
+    "m_enemy_id": 450071006,
+    "is_boss": 1,
+    "asset_id": "2017501"
   }
 ]

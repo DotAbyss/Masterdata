@@ -296,6 +296,22 @@
     "flavor_text": "一定の実績を達成した者に贈られる称号。"
   },
   {
+    "id": 101101,
+    "asset_id": "6001002",
+    "rarity": 2,
+    "type": 1,
+    "display_text": "ミレスガルドの功労者",
+    "flavor_text": "一定の実績を達成した者に贈られる称号。"
+  },
+  {
+    "id": 101102,
+    "asset_id": "6001003",
+    "rarity": 3,
+    "type": 1,
+    "display_text": "レイゼリアの理解者",
+    "flavor_text": "一定の実績を達成した者に贈られる称号。"
+  },
+  {
     "id": 200001,
     "asset_id": "6001003",
     "rarity": 1,
@@ -477,6 +493,14 @@
     "rarity": 3,
     "type": 1,
     "display_text": "第3回凶化厄災戦 1位",
+    "flavor_text": "一定の実績を達成した者に贈られる称号。"
+  },
+  {
+    "id": 200400,
+    "asset_id": "6001002",
+    "rarity": 3,
+    "type": 1,
+    "display_text": "新春・千客万来オーナー",
     "flavor_text": "一定の実績を達成した者に贈られる称号。"
   }
 ]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": 998,
+    "group_id": 500,
+    "description": "500ダメージ以上与える",
+    "objective_type": 3,
+    "objective_param1": 500,
+    "objective_param2": 0,
+    "objective_param3": 0
+  },
+  {
+    "id": 999,
+    "group_id": 500,
+    "description": "10000ダメージ以上与える",
+    "objective_type": 3,
+    "objective_param1": 10000,
+    "objective_param2": 0,
+    "objective_param3": 0
+  },
+  {
+    "id": 1,
+    "group_id": 100,
+    "description": "1000000ダメージ以上与える",
+    "objective_type": 3,
+    "objective_param1": 1000000,
+    "objective_param2": 0,
+    "objective_param3": 0
+  },
+  {
+    "id": 2,
+    "group_id": 100,
+    "description": "5000000ダメージ以上与える",
+    "objective_type": 3,
+    "objective_param1": 5000000,
+    "objective_param2": 0,
+    "objective_param3": 0
+  }
+]

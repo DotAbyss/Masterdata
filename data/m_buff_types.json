@@ -384,6 +384,14 @@
     "description": "マナが多いほど攻撃力が上昇する状態【{0}】"
   },
   {
+    "id": 152,
+    "name": "情熱攻撃力UP",
+    "nameEN": "Passion attack power UP",
+    "limit": 0,
+    "icon_asset_id": "PassionAttackPowerBoost",
+    "description": "付与された対象の【紋章】情熱スタック数に応じて攻撃力が【2%】上昇する状態"
+  },
+  {
     "id": 160,
     "name": "パラメータ変換",
     "nameEN": "Status Conversion",
@@ -1166,6 +1174,38 @@
     "limit": 0,
     "icon_asset_id": "Voltage",
     "description": "メンバーからの高評を受け、力が漲っていく状態"
+  },
+  {
+    "id": 1000006,
+    "name": "福袋",
+    "nameEN": "LuckyBag",
+    "limit": 0,
+    "icon_asset_id": "LuckyBag",
+    "description": "新年の幸運が詰まった袋を保持している状態"
+  },
+  {
+    "id": 1000007,
+    "name": "九尾の霊威",
+    "nameEN": "NineTails",
+    "limit": 0,
+    "icon_asset_id": "NineTailedFoxPower",
+    "description": "九尾の霊力に威圧されている状態"
+  },
+  {
+    "id": 1000008,
+    "name": "飽食",
+    "nameEN": "Satiety",
+    "limit": 0,
+    "icon_asset_id": "Satisfaction",
+    "description": "スタック数に応じて攻撃力・防御力が上昇し行動間隔が減少する状態 / 時間経過でスタック数が減少する"
+  },
+  {
+    "id": 1000009,
+    "name": "トランス",
+    "nameEN": "Transcend",
+    "limit": 0,
+    "icon_asset_id": "TranscedAbyssBelisa",
+    "description": "トランス状態に入り強力な魔法を発動できる状態"
   },
   {
     "id": 10000001,

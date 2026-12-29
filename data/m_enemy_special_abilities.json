@@ -5841,6 +5841,24 @@
     "is_show_description": 0
   },
   {
+    "id": 231100001,
+    "m_enemy_id": 231100001,
+    "order": 0,
+    "ability_no": 50007,
+    "ability_lv": 1,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 231100002,
+    "m_enemy_id": 231100001,
+    "order": 1,
+    "ability_no": 50008,
+    "ability_lv": 10,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
     "id": 2400103011,
     "m_enemy_id": 240010301,
     "order": 0,
@@ -8500,6 +8518,141 @@
     "m_enemy_id": 430073412,
     "order": 0,
     "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300821141,
+    "m_enemy_id": 430082114,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300822131,
+    "m_enemy_id": 430082213,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300823171,
+    "m_enemy_id": 430082317,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300823181,
+    "m_enemy_id": 430082318,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300831031,
+    "m_enemy_id": 430083103,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300831121,
+    "m_enemy_id": 430083112,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300832031,
+    "m_enemy_id": 430083203,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300832121,
+    "m_enemy_id": 430083212,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300824111,
+    "m_enemy_id": 430082411,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300825121,
+    "m_enemy_id": 430082512,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300826171,
+    "m_enemy_id": 430082617,
+    "order": 0,
+    "ability_no": 50005,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300833031,
+    "m_enemy_id": 430083303,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300833131,
+    "m_enemy_id": 430083313,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300834031,
+    "m_enemy_id": 430083403,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4300834121,
+    "m_enemy_id": 430083412,
+    "order": 0,
+    "ability_no": 50006,
     "ability_lv": 5,
     "quality": 0,
     "is_show_description": 1
@@ -16769,6 +16922,60 @@
   {
     "id": 4500510061,
     "m_enemy_id": 450051006,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4500702121,
+    "m_enemy_id": 450070212,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4500702131,
+    "m_enemy_id": 450070213,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4500703011,
+    "m_enemy_id": 450070301,
+    "order": 0,
+    "ability_no": 50006,
+    "ability_lv": 5,
+    "quality": 0,
+    "is_show_description": 1
+  },
+  {
+    "id": 4500706121,
+    "m_enemy_id": 450070612,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4500706131,
+    "m_enemy_id": 450070613,
+    "order": 0,
+    "ability_no": 50001,
+    "ability_lv": 2,
+    "quality": 0,
+    "is_show_description": 0
+  },
+  {
+    "id": 4500707011,
+    "m_enemy_id": 450070701,
     "order": 0,
     "ability_no": 50006,
     "ability_lv": 5,

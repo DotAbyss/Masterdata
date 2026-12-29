@@ -4,2449 +4,2807 @@
     "m_nether_map_floor_id": 1,
     "type": 1,
     "m_nether_battle_stage_id": 1,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 2,
     "m_nether_map_floor_id": 2,
     "type": 1,
     "m_nether_battle_stage_id": 2,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 3,
     "m_nether_map_floor_id": 3,
     "type": 1,
     "m_nether_battle_stage_id": 3,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 4,
     "m_nether_map_floor_id": 4,
     "type": 1,
     "m_nether_battle_stage_id": 4,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 5,
     "m_nether_map_floor_id": 5,
     "type": 1,
     "m_nether_battle_stage_id": 5,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 6,
     "m_nether_map_floor_id": 6,
     "type": 3,
     "m_nether_battle_stage_id": 6,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 7,
     "m_nether_map_floor_id": 7,
     "type": 3,
     "m_nether_battle_stage_id": 7,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 8,
     "m_nether_map_floor_id": 8,
     "type": 3,
     "m_nether_battle_stage_id": 8,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 9,
     "m_nether_map_floor_id": 22,
     "type": 1,
     "m_nether_battle_stage_id": 1,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 10,
     "m_nether_map_floor_id": 23,
     "type": 1,
     "m_nether_battle_stage_id": 2,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 11,
     "m_nether_map_floor_id": 24,
     "type": 1,
     "m_nether_battle_stage_id": 3,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 12,
     "m_nether_map_floor_id": 25,
     "type": 1,
     "m_nether_battle_stage_id": 4,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 13,
     "m_nether_map_floor_id": 26,
     "type": 1,
     "m_nether_battle_stage_id": 5,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 14,
     "m_nether_map_floor_id": 27,
     "type": 3,
     "m_nether_battle_stage_id": 6,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 15,
     "m_nether_map_floor_id": 28,
     "type": 3,
     "m_nether_battle_stage_id": 7,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 16,
     "m_nether_map_floor_id": 29,
     "type": 3,
     "m_nether_battle_stage_id": 8,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 17,
     "m_nether_map_floor_id": 47,
     "type": 2,
     "m_nether_battle_stage_id": 9,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 18,
     "m_nether_map_floor_id": 48,
     "type": 2,
     "m_nether_battle_stage_id": 10,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 19,
     "m_nether_map_floor_id": 49,
     "type": 2,
     "m_nether_battle_stage_id": 11,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 20,
     "m_nether_map_floor_id": 50,
     "type": 1,
     "m_nether_battle_stage_id": 12,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 21,
     "m_nether_map_floor_id": 51,
     "type": 1,
     "m_nether_battle_stage_id": 13,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 22,
     "m_nether_map_floor_id": 52,
     "type": 1,
     "m_nether_battle_stage_id": 14,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 23,
     "m_nether_map_floor_id": 53,
     "type": 1,
     "m_nether_battle_stage_id": 15,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 24,
     "m_nether_map_floor_id": 54,
     "type": 1,
     "m_nether_battle_stage_id": 16,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 25,
     "m_nether_map_floor_id": 55,
     "type": 3,
     "m_nether_battle_stage_id": 17,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 26,
     "m_nether_map_floor_id": 56,
     "type": 3,
     "m_nether_battle_stage_id": 18,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 27,
     "m_nether_map_floor_id": 57,
     "type": 3,
     "m_nether_battle_stage_id": 19,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 28,
     "m_nether_map_floor_id": 71,
     "type": 1,
     "m_nether_battle_stage_id": 12,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 29,
     "m_nether_map_floor_id": 72,
     "type": 1,
     "m_nether_battle_stage_id": 13,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 30,
     "m_nether_map_floor_id": 73,
     "type": 1,
     "m_nether_battle_stage_id": 14,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 31,
     "m_nether_map_floor_id": 74,
     "type": 1,
     "m_nether_battle_stage_id": 15,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 32,
     "m_nether_map_floor_id": 75,
     "type": 1,
     "m_nether_battle_stage_id": 16,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 33,
     "m_nether_map_floor_id": 76,
     "type": 3,
     "m_nether_battle_stage_id": 17,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 34,
     "m_nether_map_floor_id": 77,
     "type": 3,
     "m_nether_battle_stage_id": 18,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 35,
     "m_nether_map_floor_id": 78,
     "type": 3,
     "m_nether_battle_stage_id": 19,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 36,
     "m_nether_map_floor_id": 95,
     "type": 2,
     "m_nether_battle_stage_id": 20,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 37,
     "m_nether_map_floor_id": 96,
     "type": 2,
     "m_nether_battle_stage_id": 21,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 38,
     "m_nether_map_floor_id": 97,
     "type": 2,
     "m_nether_battle_stage_id": 22,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 39,
     "m_nether_map_floor_id": 98,
     "type": 1,
     "m_nether_battle_stage_id": 23,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 40,
     "m_nether_map_floor_id": 99,
     "type": 1,
     "m_nether_battle_stage_id": 24,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 41,
     "m_nether_map_floor_id": 100,
     "type": 1,
     "m_nether_battle_stage_id": 25,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 42,
     "m_nether_map_floor_id": 101,
     "type": 1,
     "m_nether_battle_stage_id": 26,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 43,
     "m_nether_map_floor_id": 102,
     "type": 1,
     "m_nether_battle_stage_id": 27,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 44,
     "m_nether_map_floor_id": 103,
     "type": 3,
     "m_nether_battle_stage_id": 28,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 45,
     "m_nether_map_floor_id": 104,
     "type": 3,
     "m_nether_battle_stage_id": 29,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 46,
     "m_nether_map_floor_id": 105,
     "type": 3,
     "m_nether_battle_stage_id": 30,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 47,
     "m_nether_map_floor_id": 119,
     "type": 1,
     "m_nether_battle_stage_id": 23,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 48,
     "m_nether_map_floor_id": 120,
     "type": 1,
     "m_nether_battle_stage_id": 24,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 49,
     "m_nether_map_floor_id": 121,
     "type": 1,
     "m_nether_battle_stage_id": 25,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 50,
     "m_nether_map_floor_id": 122,
     "type": 1,
     "m_nether_battle_stage_id": 26,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 51,
     "m_nether_map_floor_id": 123,
     "type": 1,
     "m_nether_battle_stage_id": 27,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 52,
     "m_nether_map_floor_id": 124,
     "type": 3,
     "m_nether_battle_stage_id": 28,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 53,
     "m_nether_map_floor_id": 125,
     "type": 3,
     "m_nether_battle_stage_id": 29,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 54,
     "m_nether_map_floor_id": 126,
     "type": 3,
     "m_nether_battle_stage_id": 30,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 55,
     "m_nether_map_floor_id": 143,
     "type": 2,
     "m_nether_battle_stage_id": 31,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 56,
     "m_nether_map_floor_id": 144,
     "type": 2,
     "m_nether_battle_stage_id": 32,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 57,
     "m_nether_map_floor_id": 145,
     "type": 1,
     "m_nether_battle_stage_id": 33,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 58,
     "m_nether_map_floor_id": 146,
     "type": 1,
     "m_nether_battle_stage_id": 34,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 59,
     "m_nether_map_floor_id": 147,
     "type": 1,
     "m_nether_battle_stage_id": 35,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 60,
     "m_nether_map_floor_id": 148,
     "type": 1,
     "m_nether_battle_stage_id": 36,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 61,
     "m_nether_map_floor_id": 149,
     "type": 1,
     "m_nether_battle_stage_id": 37,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 62,
     "m_nether_map_floor_id": 150,
     "type": 3,
     "m_nether_battle_stage_id": 38,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 63,
     "m_nether_map_floor_id": 151,
     "type": 3,
     "m_nether_battle_stage_id": 39,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 64,
     "m_nether_map_floor_id": 152,
     "type": 3,
     "m_nether_battle_stage_id": 40,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 65,
     "m_nether_map_floor_id": 166,
     "type": 1,
     "m_nether_battle_stage_id": 33,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 66,
     "m_nether_map_floor_id": 167,
     "type": 1,
     "m_nether_battle_stage_id": 34,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 67,
     "m_nether_map_floor_id": 168,
     "type": 1,
     "m_nether_battle_stage_id": 35,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 68,
     "m_nether_map_floor_id": 169,
     "type": 1,
     "m_nether_battle_stage_id": 36,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 69,
     "m_nether_map_floor_id": 170,
     "type": 1,
     "m_nether_battle_stage_id": 37,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 70,
     "m_nether_map_floor_id": 171,
     "type": 3,
     "m_nether_battle_stage_id": 38,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 71,
     "m_nether_map_floor_id": 172,
     "type": 3,
     "m_nether_battle_stage_id": 39,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 72,
     "m_nether_map_floor_id": 173,
     "type": 3,
     "m_nether_battle_stage_id": 40,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 73,
     "m_nether_map_floor_id": 190,
     "type": 2,
     "m_nether_battle_stage_id": 41,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 74,
     "m_nether_map_floor_id": 191,
     "type": 2,
     "m_nether_battle_stage_id": 42,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 75,
     "m_nether_map_floor_id": 192,
     "type": 1,
     "m_nether_battle_stage_id": 43,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 76,
     "m_nether_map_floor_id": 193,
     "type": 1,
     "m_nether_battle_stage_id": 44,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 77,
     "m_nether_map_floor_id": 194,
     "type": 1,
     "m_nether_battle_stage_id": 45,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 78,
     "m_nether_map_floor_id": 195,
     "type": 1,
     "m_nether_battle_stage_id": 46,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 79,
     "m_nether_map_floor_id": 196,
     "type": 1,
     "m_nether_battle_stage_id": 47,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 80,
     "m_nether_map_floor_id": 197,
     "type": 3,
     "m_nether_battle_stage_id": 48,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 81,
     "m_nether_map_floor_id": 198,
     "type": 3,
     "m_nether_battle_stage_id": 49,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 82,
     "m_nether_map_floor_id": 199,
     "type": 3,
     "m_nether_battle_stage_id": 50,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 83,
     "m_nether_map_floor_id": 213,
     "type": 1,
     "m_nether_battle_stage_id": 43,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 84,
     "m_nether_map_floor_id": 214,
     "type": 1,
     "m_nether_battle_stage_id": 44,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 85,
     "m_nether_map_floor_id": 215,
     "type": 1,
     "m_nether_battle_stage_id": 45,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 86,
     "m_nether_map_floor_id": 216,
     "type": 1,
     "m_nether_battle_stage_id": 46,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 87,
     "m_nether_map_floor_id": 217,
     "type": 1,
     "m_nether_battle_stage_id": 47,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 88,
     "m_nether_map_floor_id": 218,
     "type": 3,
     "m_nether_battle_stage_id": 48,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 89,
     "m_nether_map_floor_id": 219,
     "type": 3,
     "m_nether_battle_stage_id": 49,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 90,
     "m_nether_map_floor_id": 220,
     "type": 3,
     "m_nether_battle_stage_id": 50,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 91,
     "m_nether_map_floor_id": 237,
     "type": 2,
     "m_nether_battle_stage_id": 51,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 92,
     "m_nether_map_floor_id": 238,
     "type": 2,
     "m_nether_battle_stage_id": 52,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 93,
     "m_nether_map_floor_id": 239,
     "type": 1,
     "m_nether_battle_stage_id": 53,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 94,
     "m_nether_map_floor_id": 240,
     "type": 1,
     "m_nether_battle_stage_id": 54,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 95,
     "m_nether_map_floor_id": 241,
     "type": 1,
     "m_nether_battle_stage_id": 55,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 96,
     "m_nether_map_floor_id": 242,
     "type": 1,
     "m_nether_battle_stage_id": 56,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 97,
     "m_nether_map_floor_id": 243,
     "type": 1,
     "m_nether_battle_stage_id": 57,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 98,
     "m_nether_map_floor_id": 244,
     "type": 3,
     "m_nether_battle_stage_id": 58,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 99,
     "m_nether_map_floor_id": 245,
     "type": 3,
     "m_nether_battle_stage_id": 59,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 100,
     "m_nether_map_floor_id": 246,
     "type": 3,
     "m_nether_battle_stage_id": 60,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 101,
     "m_nether_map_floor_id": 260,
     "type": 1,
     "m_nether_battle_stage_id": 53,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 102,
     "m_nether_map_floor_id": 261,
     "type": 1,
     "m_nether_battle_stage_id": 54,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 103,
     "m_nether_map_floor_id": 262,
     "type": 1,
     "m_nether_battle_stage_id": 55,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 104,
     "m_nether_map_floor_id": 263,
     "type": 1,
     "m_nether_battle_stage_id": 56,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 105,
     "m_nether_map_floor_id": 264,
     "type": 1,
     "m_nether_battle_stage_id": 57,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 106,
     "m_nether_map_floor_id": 265,
     "type": 3,
     "m_nether_battle_stage_id": 58,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 107,
     "m_nether_map_floor_id": 266,
     "type": 3,
     "m_nether_battle_stage_id": 59,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 108,
     "m_nether_map_floor_id": 267,
     "type": 3,
     "m_nether_battle_stage_id": 60,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 109,
     "m_nether_map_floor_id": 284,
     "type": 2,
     "m_nether_battle_stage_id": 61,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 110,
     "m_nether_map_floor_id": 285,
     "type": 2,
     "m_nether_battle_stage_id": 62,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 111,
     "m_nether_map_floor_id": 286,
     "type": 1,
     "m_nether_battle_stage_id": 63,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 112,
     "m_nether_map_floor_id": 287,
     "type": 1,
     "m_nether_battle_stage_id": 64,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 113,
     "m_nether_map_floor_id": 288,
     "type": 1,
     "m_nether_battle_stage_id": 65,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 114,
     "m_nether_map_floor_id": 289,
     "type": 1,
     "m_nether_battle_stage_id": 66,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 115,
     "m_nether_map_floor_id": 290,
     "type": 1,
     "m_nether_battle_stage_id": 67,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 116,
     "m_nether_map_floor_id": 291,
     "type": 3,
     "m_nether_battle_stage_id": 68,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 117,
     "m_nether_map_floor_id": 292,
     "type": 3,
     "m_nether_battle_stage_id": 69,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 118,
     "m_nether_map_floor_id": 293,
     "type": 3,
     "m_nether_battle_stage_id": 70,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 119,
     "m_nether_map_floor_id": 307,
     "type": 1,
     "m_nether_battle_stage_id": 63,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 120,
     "m_nether_map_floor_id": 308,
     "type": 1,
     "m_nether_battle_stage_id": 64,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 121,
     "m_nether_map_floor_id": 309,
     "type": 1,
     "m_nether_battle_stage_id": 65,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 122,
     "m_nether_map_floor_id": 310,
     "type": 1,
     "m_nether_battle_stage_id": 66,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 123,
     "m_nether_map_floor_id": 311,
     "type": 1,
     "m_nether_battle_stage_id": 67,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 124,
     "m_nether_map_floor_id": 312,
     "type": 3,
     "m_nether_battle_stage_id": 68,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 125,
     "m_nether_map_floor_id": 313,
     "type": 3,
     "m_nether_battle_stage_id": 69,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 126,
     "m_nether_map_floor_id": 314,
     "type": 3,
     "m_nether_battle_stage_id": 70,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 127,
     "m_nether_map_floor_id": 331,
     "type": 2,
     "m_nether_battle_stage_id": 71,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 128,
     "m_nether_map_floor_id": 332,
     "type": 2,
     "m_nether_battle_stage_id": 72,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 129,
     "m_nether_map_floor_id": 333,
     "type": 1,
     "m_nether_battle_stage_id": 73,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 130,
     "m_nether_map_floor_id": 334,
     "type": 1,
     "m_nether_battle_stage_id": 74,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 131,
     "m_nether_map_floor_id": 335,
     "type": 1,
     "m_nether_battle_stage_id": 75,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 132,
     "m_nether_map_floor_id": 336,
     "type": 1,
     "m_nether_battle_stage_id": 76,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 133,
     "m_nether_map_floor_id": 337,
     "type": 1,
     "m_nether_battle_stage_id": 77,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 134,
     "m_nether_map_floor_id": 338,
     "type": 3,
     "m_nether_battle_stage_id": 78,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 135,
     "m_nether_map_floor_id": 339,
     "type": 3,
     "m_nether_battle_stage_id": 79,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 136,
     "m_nether_map_floor_id": 340,
     "type": 3,
     "m_nether_battle_stage_id": 80,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 137,
     "m_nether_map_floor_id": 354,
     "type": 1,
     "m_nether_battle_stage_id": 73,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 138,
     "m_nether_map_floor_id": 355,
     "type": 1,
     "m_nether_battle_stage_id": 74,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 139,
     "m_nether_map_floor_id": 356,
     "type": 1,
     "m_nether_battle_stage_id": 75,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 140,
     "m_nether_map_floor_id": 357,
     "type": 1,
     "m_nether_battle_stage_id": 76,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 141,
     "m_nether_map_floor_id": 358,
     "type": 1,
     "m_nether_battle_stage_id": 77,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 142,
     "m_nether_map_floor_id": 359,
     "type": 3,
     "m_nether_battle_stage_id": 78,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 143,
     "m_nether_map_floor_id": 360,
     "type": 3,
     "m_nether_battle_stage_id": 79,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 144,
     "m_nether_map_floor_id": 361,
     "type": 3,
     "m_nether_battle_stage_id": 80,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 145,
     "m_nether_map_floor_id": 378,
     "type": 2,
     "m_nether_battle_stage_id": 81,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 146,
     "m_nether_map_floor_id": 379,
     "type": 2,
     "m_nether_battle_stage_id": 82,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 147,
     "m_nether_map_floor_id": 380,
     "type": 1,
     "m_nether_battle_stage_id": 83,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 148,
     "m_nether_map_floor_id": 381,
     "type": 1,
     "m_nether_battle_stage_id": 84,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 149,
     "m_nether_map_floor_id": 382,
     "type": 1,
     "m_nether_battle_stage_id": 85,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 150,
     "m_nether_map_floor_id": 383,
     "type": 1,
     "m_nether_battle_stage_id": 86,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 151,
     "m_nether_map_floor_id": 384,
     "type": 1,
     "m_nether_battle_stage_id": 87,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 152,
     "m_nether_map_floor_id": 385,
     "type": 3,
     "m_nether_battle_stage_id": 88,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 153,
     "m_nether_map_floor_id": 386,
     "type": 3,
     "m_nether_battle_stage_id": 89,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 154,
     "m_nether_map_floor_id": 387,
     "type": 3,
     "m_nether_battle_stage_id": 90,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 155,
     "m_nether_map_floor_id": 401,
     "type": 1,
     "m_nether_battle_stage_id": 83,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 156,
     "m_nether_map_floor_id": 402,
     "type": 1,
     "m_nether_battle_stage_id": 84,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 157,
     "m_nether_map_floor_id": 403,
     "type": 1,
     "m_nether_battle_stage_id": 85,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 158,
     "m_nether_map_floor_id": 404,
     "type": 1,
     "m_nether_battle_stage_id": 86,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 159,
     "m_nether_map_floor_id": 405,
     "type": 1,
     "m_nether_battle_stage_id": 87,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 160,
     "m_nether_map_floor_id": 406,
     "type": 3,
     "m_nether_battle_stage_id": 88,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 161,
     "m_nether_map_floor_id": 407,
     "type": 3,
     "m_nether_battle_stage_id": 89,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 162,
     "m_nether_map_floor_id": 408,
     "type": 3,
     "m_nether_battle_stage_id": 90,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 163,
     "m_nether_map_floor_id": 425,
     "type": 2,
     "m_nether_battle_stage_id": 91,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 164,
     "m_nether_map_floor_id": 426,
     "type": 2,
     "m_nether_battle_stage_id": 92,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 165,
     "m_nether_map_floor_id": 427,
     "type": 2,
     "m_nether_battle_stage_id": 93,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 166,
     "m_nether_map_floor_id": 428,
     "type": 1,
     "m_nether_battle_stage_id": 94,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 167,
     "m_nether_map_floor_id": 429,
     "type": 1,
     "m_nether_battle_stage_id": 95,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 168,
     "m_nether_map_floor_id": 430,
     "type": 1,
     "m_nether_battle_stage_id": 96,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 169,
     "m_nether_map_floor_id": 431,
     "type": 1,
     "m_nether_battle_stage_id": 97,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 170,
     "m_nether_map_floor_id": 432,
     "type": 1,
     "m_nether_battle_stage_id": 98,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 171,
     "m_nether_map_floor_id": 433,
     "type": 3,
     "m_nether_battle_stage_id": 99,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 172,
     "m_nether_map_floor_id": 434,
     "type": 3,
     "m_nether_battle_stage_id": 100,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 173,
     "m_nether_map_floor_id": 435,
     "type": 3,
     "m_nether_battle_stage_id": 101,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 174,
     "m_nether_map_floor_id": 449,
     "type": 1,
     "m_nether_battle_stage_id": 94,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 175,
     "m_nether_map_floor_id": 450,
     "type": 1,
     "m_nether_battle_stage_id": 95,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 176,
     "m_nether_map_floor_id": 451,
     "type": 1,
     "m_nether_battle_stage_id": 96,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 177,
     "m_nether_map_floor_id": 452,
     "type": 1,
     "m_nether_battle_stage_id": 97,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 178,
     "m_nether_map_floor_id": 453,
     "type": 1,
     "m_nether_battle_stage_id": 98,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 179,
     "m_nether_map_floor_id": 454,
     "type": 3,
     "m_nether_battle_stage_id": 99,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 180,
     "m_nether_map_floor_id": 455,
     "type": 3,
     "m_nether_battle_stage_id": 100,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 181,
     "m_nether_map_floor_id": 456,
     "type": 3,
     "m_nether_battle_stage_id": 101,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 182,
     "m_nether_map_floor_id": 473,
     "type": 2,
     "m_nether_battle_stage_id": 102,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 183,
     "m_nether_map_floor_id": 474,
     "type": 2,
     "m_nether_battle_stage_id": 103,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 184,
     "m_nether_map_floor_id": 475,
     "type": 2,
     "m_nether_battle_stage_id": 104,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 185,
     "m_nether_map_floor_id": 476,
     "type": 1,
     "m_nether_battle_stage_id": 105,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 186,
     "m_nether_map_floor_id": 477,
     "type": 1,
     "m_nether_battle_stage_id": 106,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 187,
     "m_nether_map_floor_id": 478,
     "type": 1,
     "m_nether_battle_stage_id": 107,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 188,
     "m_nether_map_floor_id": 479,
     "type": 1,
     "m_nether_battle_stage_id": 108,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 189,
     "m_nether_map_floor_id": 480,
     "type": 1,
     "m_nether_battle_stage_id": 109,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 190,
     "m_nether_map_floor_id": 481,
     "type": 3,
     "m_nether_battle_stage_id": 110,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 191,
     "m_nether_map_floor_id": 482,
     "type": 3,
     "m_nether_battle_stage_id": 111,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 192,
     "m_nether_map_floor_id": 483,
     "type": 3,
     "m_nether_battle_stage_id": 112,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 193,
     "m_nether_map_floor_id": 496,
     "type": 1,
     "m_nether_battle_stage_id": 105,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 194,
     "m_nether_map_floor_id": 497,
     "type": 1,
     "m_nether_battle_stage_id": 106,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 195,
     "m_nether_map_floor_id": 498,
     "type": 1,
     "m_nether_battle_stage_id": 107,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 196,
     "m_nether_map_floor_id": 499,
     "type": 1,
     "m_nether_battle_stage_id": 108,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 197,
     "m_nether_map_floor_id": 500,
     "type": 1,
     "m_nether_battle_stage_id": 109,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 198,
     "m_nether_map_floor_id": 501,
     "type": 3,
     "m_nether_battle_stage_id": 110,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 199,
     "m_nether_map_floor_id": 502,
     "type": 3,
     "m_nether_battle_stage_id": 111,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 200,
     "m_nether_map_floor_id": 503,
     "type": 3,
     "m_nether_battle_stage_id": 112,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 201,
     "m_nether_map_floor_id": 520,
     "type": 2,
     "m_nether_battle_stage_id": 113,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 202,
     "m_nether_map_floor_id": 521,
     "type": 2,
     "m_nether_battle_stage_id": 114,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 204,
     "m_nether_map_floor_id": 523,
     "type": 1,
     "m_nether_battle_stage_id": 116,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 205,
     "m_nether_map_floor_id": 524,
     "type": 1,
     "m_nether_battle_stage_id": 117,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 206,
     "m_nether_map_floor_id": 525,
     "type": 1,
     "m_nether_battle_stage_id": 118,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 207,
     "m_nether_map_floor_id": 526,
     "type": 1,
     "m_nether_battle_stage_id": 119,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 208,
     "m_nether_map_floor_id": 527,
     "type": 1,
     "m_nether_battle_stage_id": 120,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 209,
     "m_nether_map_floor_id": 528,
     "type": 3,
     "m_nether_battle_stage_id": 121,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 210,
     "m_nether_map_floor_id": 529,
     "type": 3,
     "m_nether_battle_stage_id": 122,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 211,
     "m_nether_map_floor_id": 530,
     "type": 3,
     "m_nether_battle_stage_id": 123,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 212,
     "m_nether_map_floor_id": 543,
     "type": 1,
     "m_nether_battle_stage_id": 116,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 213,
     "m_nether_map_floor_id": 544,
     "type": 1,
     "m_nether_battle_stage_id": 117,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 214,
     "m_nether_map_floor_id": 545,
     "type": 1,
     "m_nether_battle_stage_id": 118,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 215,
     "m_nether_map_floor_id": 546,
     "type": 1,
     "m_nether_battle_stage_id": 119,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 216,
     "m_nether_map_floor_id": 547,
     "type": 1,
     "m_nether_battle_stage_id": 120,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 217,
     "m_nether_map_floor_id": 548,
     "type": 3,
     "m_nether_battle_stage_id": 121,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 218,
     "m_nether_map_floor_id": 549,
     "type": 3,
     "m_nether_battle_stage_id": 122,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 219,
     "m_nether_map_floor_id": 550,
     "type": 3,
     "m_nether_battle_stage_id": 123,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 220,
     "m_nether_map_floor_id": 567,
     "type": 2,
     "m_nether_battle_stage_id": 124,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 221,
     "m_nether_map_floor_id": 568,
     "type": 2,
     "m_nether_battle_stage_id": 125,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 222,
     "m_nether_map_floor_id": 569,
     "type": 2,
     "m_nether_battle_stage_id": 126,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 223,
     "m_nether_map_floor_id": 570,
     "type": 1,
     "m_nether_battle_stage_id": 127,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 224,
     "m_nether_map_floor_id": 571,
     "type": 1,
     "m_nether_battle_stage_id": 128,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 225,
     "m_nether_map_floor_id": 572,
     "type": 1,
     "m_nether_battle_stage_id": 129,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 226,
     "m_nether_map_floor_id": 573,
     "type": 1,
     "m_nether_battle_stage_id": 130,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 227,
     "m_nether_map_floor_id": 574,
     "type": 1,
     "m_nether_battle_stage_id": 131,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 228,
     "m_nether_map_floor_id": 575,
     "type": 3,
     "m_nether_battle_stage_id": 132,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 229,
     "m_nether_map_floor_id": 576,
     "type": 3,
     "m_nether_battle_stage_id": 133,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 230,
     "m_nether_map_floor_id": 577,
     "type": 3,
     "m_nether_battle_stage_id": 134,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 231,
     "m_nether_map_floor_id": 590,
     "type": 1,
     "m_nether_battle_stage_id": 127,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 232,
     "m_nether_map_floor_id": 591,
     "type": 1,
     "m_nether_battle_stage_id": 128,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 233,
     "m_nether_map_floor_id": 592,
     "type": 1,
     "m_nether_battle_stage_id": 129,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 234,
     "m_nether_map_floor_id": 593,
     "type": 1,
     "m_nether_battle_stage_id": 130,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 235,
     "m_nether_map_floor_id": 594,
     "type": 1,
     "m_nether_battle_stage_id": 131,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 236,
     "m_nether_map_floor_id": 595,
     "type": 3,
     "m_nether_battle_stage_id": 132,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 237,
     "m_nether_map_floor_id": 596,
     "type": 3,
     "m_nether_battle_stage_id": 133,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 238,
     "m_nether_map_floor_id": 597,
     "type": 3,
     "m_nether_battle_stage_id": 134,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 239,
     "m_nether_map_floor_id": 614,
     "type": 2,
     "m_nether_battle_stage_id": 135,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 240,
     "m_nether_map_floor_id": 615,
     "type": 2,
     "m_nether_battle_stage_id": 136,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 242,
     "m_nether_map_floor_id": 617,
     "type": 1,
     "m_nether_battle_stage_id": 138,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 243,
     "m_nether_map_floor_id": 618,
     "type": 1,
     "m_nether_battle_stage_id": 139,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 244,
     "m_nether_map_floor_id": 619,
     "type": 1,
     "m_nether_battle_stage_id": 140,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 245,
     "m_nether_map_floor_id": 620,
     "type": 1,
     "m_nether_battle_stage_id": 141,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 246,
     "m_nether_map_floor_id": 621,
     "type": 1,
     "m_nether_battle_stage_id": 142,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 247,
     "m_nether_map_floor_id": 622,
     "type": 3,
     "m_nether_battle_stage_id": 143,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 248,
     "m_nether_map_floor_id": 623,
     "type": 3,
     "m_nether_battle_stage_id": 144,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 249,
     "m_nether_map_floor_id": 624,
     "type": 3,
     "m_nether_battle_stage_id": 145,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 250,
     "m_nether_map_floor_id": 637,
     "type": 1,
     "m_nether_battle_stage_id": 138,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 251,
     "m_nether_map_floor_id": 638,
     "type": 1,
     "m_nether_battle_stage_id": 139,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 252,
     "m_nether_map_floor_id": 639,
     "type": 1,
     "m_nether_battle_stage_id": 140,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 253,
     "m_nether_map_floor_id": 640,
     "type": 1,
     "m_nether_battle_stage_id": 141,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 254,
     "m_nether_map_floor_id": 641,
     "type": 1,
     "m_nether_battle_stage_id": 142,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 255,
     "m_nether_map_floor_id": 642,
     "type": 3,
     "m_nether_battle_stage_id": 143,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 256,
     "m_nether_map_floor_id": 643,
     "type": 3,
     "m_nether_battle_stage_id": 144,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 257,
     "m_nether_map_floor_id": 644,
     "type": 3,
     "m_nether_battle_stage_id": 145,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 258,
     "m_nether_map_floor_id": 661,
     "type": 2,
     "m_nether_battle_stage_id": 146,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 259,
     "m_nether_map_floor_id": 662,
     "type": 2,
     "m_nether_battle_stage_id": 147,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 260,
     "m_nether_map_floor_id": 663,
     "type": 1,
     "m_nether_battle_stage_id": 148,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 261,
     "m_nether_map_floor_id": 664,
     "type": 1,
     "m_nether_battle_stage_id": 149,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 262,
     "m_nether_map_floor_id": 665,
     "type": 1,
     "m_nether_battle_stage_id": 150,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 263,
     "m_nether_map_floor_id": 666,
     "type": 1,
     "m_nether_battle_stage_id": 151,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 264,
     "m_nether_map_floor_id": 667,
     "type": 1,
     "m_nether_battle_stage_id": 152,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 265,
     "m_nether_map_floor_id": 668,
     "type": 3,
     "m_nether_battle_stage_id": 153,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 266,
     "m_nether_map_floor_id": 669,
     "type": 3,
     "m_nether_battle_stage_id": 154,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 267,
     "m_nether_map_floor_id": 670,
     "type": 3,
     "m_nether_battle_stage_id": 155,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 268,
     "m_nether_map_floor_id": 683,
     "type": 1,
     "m_nether_battle_stage_id": 148,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 269,
     "m_nether_map_floor_id": 684,
     "type": 1,
     "m_nether_battle_stage_id": 149,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 270,
     "m_nether_map_floor_id": 685,
     "type": 1,
     "m_nether_battle_stage_id": 150,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 271,
     "m_nether_map_floor_id": 686,
     "type": 1,
     "m_nether_battle_stage_id": 151,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 272,
     "m_nether_map_floor_id": 687,
     "type": 1,
     "m_nether_battle_stage_id": 152,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 273,
     "m_nether_map_floor_id": 688,
     "type": 3,
     "m_nether_battle_stage_id": 153,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 274,
     "m_nether_map_floor_id": 689,
     "type": 3,
     "m_nether_battle_stage_id": 154,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 275,
     "m_nether_map_floor_id": 690,
     "type": 3,
     "m_nether_battle_stage_id": 155,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 276,
     "m_nether_map_floor_id": 707,
     "type": 2,
     "m_nether_battle_stage_id": 156,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 277,
     "m_nether_map_floor_id": 708,
     "type": 2,
     "m_nether_battle_stage_id": 157,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 278,
     "m_nether_map_floor_id": 711,
     "type": 1,
     "m_nether_battle_stage_id": 158,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 279,
     "m_nether_map_floor_id": 712,
     "type": 1,
     "m_nether_battle_stage_id": 159,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 280,
     "m_nether_map_floor_id": 713,
     "type": 1,
     "m_nether_battle_stage_id": 160,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 281,
     "m_nether_map_floor_id": 718,
     "type": 1,
     "m_nether_battle_stage_id": 161,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 282,
     "m_nether_map_floor_id": 719,
     "type": 1,
     "m_nether_battle_stage_id": 162,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 283,
     "m_nether_map_floor_id": 720,
     "type": 1,
     "m_nether_battle_stage_id": 163,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 284,
     "m_nether_map_floor_id": 721,
     "type": 1,
     "m_nether_battle_stage_id": 164,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 285,
     "m_nether_map_floor_id": 722,
     "type": 1,
     "m_nether_battle_stage_id": 165,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 286,
     "m_nether_map_floor_id": 723,
     "type": 1,
     "m_nether_battle_stage_id": 166,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 287,
     "m_nether_map_floor_id": 724,
     "type": 3,
     "m_nether_battle_stage_id": 167,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 288,
     "m_nether_map_floor_id": 725,
     "type": 3,
     "m_nether_battle_stage_id": 168,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 289,
     "m_nether_map_floor_id": 726,
     "type": 3,
     "m_nether_battle_stage_id": 169,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 290,
     "m_nether_map_floor_id": 744,
     "type": 1,
     "m_nether_battle_stage_id": 161,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 291,
     "m_nether_map_floor_id": 745,
     "type": 1,
     "m_nether_battle_stage_id": 162,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 292,
     "m_nether_map_floor_id": 746,
     "type": 1,
     "m_nether_battle_stage_id": 163,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 293,
     "m_nether_map_floor_id": 747,
     "type": 1,
     "m_nether_battle_stage_id": 164,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 294,
     "m_nether_map_floor_id": 748,
     "type": 1,
     "m_nether_battle_stage_id": 165,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 295,
     "m_nether_map_floor_id": 749,
     "type": 1,
     "m_nether_battle_stage_id": 166,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 296,
     "m_nether_map_floor_id": 750,
     "type": 3,
     "m_nether_battle_stage_id": 167,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 297,
     "m_nether_map_floor_id": 751,
     "type": 3,
     "m_nether_battle_stage_id": 168,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 298,
     "m_nether_map_floor_id": 752,
     "type": 3,
     "m_nether_battle_stage_id": 169,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 299,
     "m_nether_map_floor_id": 776,
     "type": 2,
     "m_nether_battle_stage_id": 170,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 300,
     "m_nether_map_floor_id": 777,
     "type": 2,
     "m_nether_battle_stage_id": 171,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 301,
     "m_nether_map_floor_id": 778,
     "type": 2,
     "m_nether_battle_stage_id": 172,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 302,
     "m_nether_map_floor_id": 779,
     "type": 2,
     "m_nether_battle_stage_id": 173,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 303,
     "m_nether_map_floor_id": 780,
     "type": 1,
     "m_nether_battle_stage_id": 174,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 304,
     "m_nether_map_floor_id": 781,
     "type": 1,
     "m_nether_battle_stage_id": 175,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 305,
     "m_nether_map_floor_id": 782,
     "type": 1,
     "m_nether_battle_stage_id": 176,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 306,
     "m_nether_map_floor_id": 787,
     "type": 1,
     "m_nether_battle_stage_id": 177,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 307,
     "m_nether_map_floor_id": 788,
     "type": 1,
     "m_nether_battle_stage_id": 178,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 308,
     "m_nether_map_floor_id": 789,
     "type": 1,
     "m_nether_battle_stage_id": 179,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 309,
     "m_nether_map_floor_id": 790,
     "type": 1,
     "m_nether_battle_stage_id": 180,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 310,
     "m_nether_map_floor_id": 791,
     "type": 1,
     "m_nether_battle_stage_id": 181,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 311,
     "m_nether_map_floor_id": 792,
     "type": 1,
     "m_nether_battle_stage_id": 182,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 312,
     "m_nether_map_floor_id": 793,
     "type": 3,
     "m_nether_battle_stage_id": 183,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 313,
     "m_nether_map_floor_id": 794,
     "type": 3,
     "m_nether_battle_stage_id": 184,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 314,
     "m_nether_map_floor_id": 795,
     "type": 3,
     "m_nether_battle_stage_id": 185,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 315,
     "m_nether_map_floor_id": 813,
     "type": 1,
     "m_nether_battle_stage_id": 177,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 316,
     "m_nether_map_floor_id": 814,
     "type": 1,
     "m_nether_battle_stage_id": 178,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 317,
     "m_nether_map_floor_id": 815,
     "type": 1,
     "m_nether_battle_stage_id": 179,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 318,
     "m_nether_map_floor_id": 816,
     "type": 1,
     "m_nether_battle_stage_id": 180,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 319,
     "m_nether_map_floor_id": 817,
     "type": 1,
     "m_nether_battle_stage_id": 181,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 320,
     "m_nether_map_floor_id": 818,
     "type": 1,
     "m_nether_battle_stage_id": 182,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 321,
     "m_nether_map_floor_id": 819,
     "type": 3,
     "m_nether_battle_stage_id": 183,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 322,
     "m_nether_map_floor_id": 820,
     "type": 3,
     "m_nether_battle_stage_id": 184,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 323,
     "m_nether_map_floor_id": 821,
     "type": 3,
     "m_nether_battle_stage_id": 185,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 324,
     "m_nether_map_floor_id": 845,
     "type": 2,
     "m_nether_battle_stage_id": 186,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 325,
     "m_nether_map_floor_id": 846,
     "type": 2,
     "m_nether_battle_stage_id": 187,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 326,
     "m_nether_map_floor_id": 847,
     "type": 2,
     "m_nether_battle_stage_id": 188,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 327,
     "m_nether_map_floor_id": 848,
     "type": 2,
     "m_nether_battle_stage_id": 189,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 328,
     "m_nether_map_floor_id": 849,
     "type": 1,
     "m_nether_battle_stage_id": 190,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 329,
     "m_nether_map_floor_id": 850,
     "type": 1,
     "m_nether_battle_stage_id": 191,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 330,
     "m_nether_map_floor_id": 851,
     "type": 1,
     "m_nether_battle_stage_id": 192,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 331,
     "m_nether_map_floor_id": 856,
     "type": 1,
     "m_nether_battle_stage_id": 193,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 332,
     "m_nether_map_floor_id": 857,
     "type": 1,
     "m_nether_battle_stage_id": 194,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 333,
     "m_nether_map_floor_id": 858,
     "type": 1,
     "m_nether_battle_stage_id": 195,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 334,
     "m_nether_map_floor_id": 859,
     "type": 1,
     "m_nether_battle_stage_id": 196,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 335,
     "m_nether_map_floor_id": 860,
     "type": 1,
     "m_nether_battle_stage_id": 197,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 336,
     "m_nether_map_floor_id": 861,
     "type": 1,
     "m_nether_battle_stage_id": 198,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 337,
     "m_nether_map_floor_id": 862,
     "type": 3,
     "m_nether_battle_stage_id": 199,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 338,
     "m_nether_map_floor_id": 863,
     "type": 3,
     "m_nether_battle_stage_id": 200,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 339,
     "m_nether_map_floor_id": 864,
     "type": 3,
     "m_nether_battle_stage_id": 201,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 340,
     "m_nether_map_floor_id": 882,
     "type": 1,
     "m_nether_battle_stage_id": 193,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 341,
     "m_nether_map_floor_id": 883,
     "type": 1,
     "m_nether_battle_stage_id": 194,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 342,
     "m_nether_map_floor_id": 884,
     "type": 1,
     "m_nether_battle_stage_id": 195,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 343,
     "m_nether_map_floor_id": 885,
     "type": 1,
     "m_nether_battle_stage_id": 196,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 344,
     "m_nether_map_floor_id": 886,
     "type": 1,
     "m_nether_battle_stage_id": 197,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 345,
     "m_nether_map_floor_id": 887,
     "type": 1,
     "m_nether_battle_stage_id": 198,
-    "code_drop_ratio": 300
+    "code_drop_ratio": 300,
+    "battle_objective_group_id": 0
   },
   {
     "id": 346,
     "m_nether_map_floor_id": 888,
     "type": 3,
     "m_nether_battle_stage_id": 199,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 347,
     "m_nether_map_floor_id": 889,
     "type": 3,
     "m_nether_battle_stage_id": 200,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 348,
     "m_nether_map_floor_id": 890,
     "type": 3,
     "m_nether_battle_stage_id": 201,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 349,
     "m_nether_map_floor_id": 914,
     "type": 2,
     "m_nether_battle_stage_id": 202,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 350,
     "m_nether_map_floor_id": 915,
     "type": 2,
     "m_nether_battle_stage_id": 203,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 351,
     "m_nether_map_floor_id": 916,
     "type": 2,
     "m_nether_battle_stage_id": 204,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
   },
   {
     "id": 352,
     "m_nether_map_floor_id": 917,
     "type": 2,
     "m_nether_battle_stage_id": 205,
-    "code_drop_ratio": 1000
+    "code_drop_ratio": 1000,
+    "battle_objective_group_id": 0
+  },
+  {
+    "id": 353,
+    "m_nether_map_floor_id": 918,
+    "type": 2,
+    "m_nether_battle_stage_id": 206,
+    "code_drop_ratio": 0,
+    "battle_objective_group_id": 100
   }
 ]

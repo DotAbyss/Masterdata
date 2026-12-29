@@ -482,5 +482,49 @@
     "pos_z": -28,
     "direction_type": 0,
     "motion": ""
+  },
+  {
+    "id": 47,
+    "m_home_stage_group_id": 36,
+    "m_character_id": 1300070,
+    "m_character_skin_id": 130007001,
+    "serif": "打ち出の大槌様の巫女、メリノだよ！\nキミの願い、聞かせてほしいな♪",
+    "pos_x": -13,
+    "pos_z": -28,
+    "direction_type": 0,
+    "motion": ""
+  },
+  {
+    "id": 48,
+    "m_home_stage_group_id": 37,
+    "m_character_id": 1300071,
+    "m_character_skin_id": 130007101,
+    "serif": "わらわは千年を生きる大妖狐ツヅラ。\nよしなに頼むぞ、わっぱよ♪",
+    "pos_x": -76,
+    "pos_z": 40,
+    "direction_type": 1,
+    "motion": ""
+  },
+  {
+    "id": 49,
+    "m_home_stage_group_id": 37,
+    "m_character_id": 1300072,
+    "m_character_skin_id": 130007201,
+    "serif": "あけましておめでとうございますぅ♪\n今年もご贔屓にお願いしますねぇ～♡",
+    "pos_x": 43,
+    "pos_z": -82,
+    "direction_type": 0,
+    "motion": ""
+  },
+  {
+    "id": 50,
+    "m_home_stage_group_id": 37,
+    "m_character_id": 1300073,
+    "m_character_skin_id": 130007301,
+    "serif": "ねぇ、おにーさんお願い……\n早く、あたしの疼きを満たして……？",
+    "pos_x": -73,
+    "pos_z": -70,
+    "direction_type": 1,
+    "motion": ""
   }
 ]

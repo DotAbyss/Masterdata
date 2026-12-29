@@ -1321,5 +1321,61 @@
     "trigger_type": 30,
     "name": "カースウォッチ",
     "description": "石化の成功率が【50%】に変化 / 紋章：情熱が10以上のとき、石化耐性DOWNの効果時間が【{[SUM.ABNORMALSTONEDRESISTPROBABILITYDOWN.DURATION:2]秒}】に変化"
+  },
+  {
+    "id": 1300070000,
+    "m_character_id": 1300070,
+    "trigger_type": 20,
+    "name": "打ち出の大槌",
+    "description": "火・水・土属性の味方全体に情熱攻撃力UP【2% / {[PASSIONLINKEDATTACKUP.DURATION]}秒】を付与 / 紋章：情熱が10以上のとき、火・水・土属性の味方バック全体に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300070001,
+    "m_character_id": 1300070,
+    "trigger_type": 30,
+    "name": "打ち出の大槌",
+    "description": "味方バック全体にスキル与ダメージUP【{[SKILLDAMAGEUP.RATE_PERCENT]} / 30秒】を付与 / 紋章：情熱が5以上のとき、火・水・土属性の味方バック全体に紋章：情熱を【1】付与"
+  },
+  {
+    "id": 1300071000,
+    "m_character_id": 1300071,
+    "trigger_type": 20,
+    "name": "九尾の寝覚め",
+    "description": "HPが最も高い敵1体に【5HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 自身に紋章：衝撃を【1】付与                                                                        "
+  },
+  {
+    "id": 1300071001,
+    "m_character_id": 1300071,
+    "trigger_type": 30,
+    "name": "九尾の寝覚め",
+    "description": "さらに敵に付与された九尾の霊威1ごとに追加で【1HIT / 合計{[PRJCTL.LAND.DAMAGE.VARIABLE_DAMAGE_PERCENT]}】ダメージ / 紋章：衝撃を5消費し、自身に連撃率UP【{[IMPACT.ATTACKCONTINUOUSPROBABILITYUP.FIXED_PERCENT]} / 15秒】と攻撃力UP【{[IMPACT.ATTACKUP1.RATE_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300072000,
+    "m_character_id": 1300072,
+    "trigger_type": 20,
+    "name": "新春大輪・招福砲",
+    "description": "HPが最も高い敵1体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】ダメージ / 対象に防御力DOWN【{[PRJCTL.LAND.DEFENCEDOWN.RATE_PERCENT]} / 15秒】を付与 / 光・闇属性の味方全体に会心ダメージ倍率UP【{[PRJCTL.LAND.CRITICALDAMAGERATEUP.FIXED_PERCENT]} / 15秒】を付与"
+  },
+  {
+    "id": 1300072001,
+    "m_character_id": 1300072,
+    "trigger_type": 30,
+    "name": "新春大輪・招福砲",
+    "description": "ダメージ倍率が【{[PRJCTL.LAND.IMPACTSUCCES.DAMAGE.DAMAGE_PERCENT]}】に変化 / 紋章：衝撃を5消費し、防御力DOWNの効果量が【{[PRJCTL.LAND.IMPACTSUCCES.DEFENCEDOWN.RATE_PERCENT]}】に変化"
+  },
+  {
+    "id": 1300073000,
+    "m_character_id": 1300073,
+    "trigger_type": 20,
+    "name": "ヴォイドフレイム",
+    "description": "敵1体を中心とした範囲内にいる敵全体に【1HIT / 合計{[PRJCTL.LAND.DAMAGE.DAMAGE_PERCENT]}】分散ダメージ / 自身にトランスを【2】付与（トランスは最大3まで）"
+  },
+  {
+    "id": 1300073001,
+    "m_character_id": 1300073,
+    "trigger_type": 30,
+    "name": "ヴォイドフレイム",
+    "description": "紋章：衝撃を10消費し、光・闇・無属性の味方全体に与えたダメージの【1%】分の回復 / ダメージ倍率が【{[IMPACTSUCCESS.PRJCTL.LAND.DAMAGE_DRAIN.DAMAGE_PERCENT]}】に変化"
   }
 ]

@@ -334,5 +334,53 @@
     "open_at": "2026-12-18 5:00:00",
     "end_at": "2026-12-22 4:59:59",
     "close_at": "2026-12-22 4:59:59"
+  },
+  {
+    "id": 10021,
+    "name": "ボーナスクエスト発生！",
+    "override_encount_interval": 100,
+    "additional_encounter_supply": 3,
+    "m_encounter_campaign_map_area_group_id": 10021,
+    "m_encounter_campaign_quest_group_id": 10021,
+    "m_encounter_campaign_bonus_quest_group_id": 10021,
+    "require_clear_count_for_bonus": 2,
+    "campaign_encount_probability": 0,
+    "m_idle_exploration_encount_group_id": 721,
+    "m_mission_term_id": 60002201,
+    "open_at": "2027-01-04 5:00:00",
+    "end_at": "2027-1-8 4:59:59",
+    "close_at": "2027-1-8 4:59:59"
+  },
+  {
+    "id": 10022,
+    "name": "ボーナスクエスト発生！",
+    "override_encount_interval": 100,
+    "additional_encounter_supply": 3,
+    "m_encounter_campaign_map_area_group_id": 10022,
+    "m_encounter_campaign_quest_group_id": 10022,
+    "m_encounter_campaign_bonus_quest_group_id": 10022,
+    "require_clear_count_for_bonus": 2,
+    "campaign_encount_probability": 0,
+    "m_idle_exploration_encount_group_id": 722,
+    "m_mission_term_id": 60002301,
+    "open_at": "2027-01-09 5:00:00",
+    "end_at": "2027-1-13 4:59:59",
+    "close_at": "2027-1-13 4:59:59"
+  },
+  {
+    "id": 10023,
+    "name": "ボーナスクエスト発生！",
+    "override_encount_interval": 100,
+    "additional_encounter_supply": 3,
+    "m_encounter_campaign_map_area_group_id": 10023,
+    "m_encounter_campaign_quest_group_id": 10023,
+    "m_encounter_campaign_bonus_quest_group_id": 10023,
+    "require_clear_count_for_bonus": 2,
+    "campaign_encount_probability": 0,
+    "m_idle_exploration_encount_group_id": 723,
+    "m_mission_term_id": 60002401,
+    "open_at": "2027-01-14 5:00:00",
+    "end_at": "2027-1-18 4:59:59",
+    "close_at": "2027-1-18 4:59:59"
   }
 ]

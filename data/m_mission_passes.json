@@ -75,5 +75,16 @@
     "m_character_skin_id": 130002603,
     "logo_asset_id": "",
     "pickup_reward_level": 50
+  },
+  {
+    "id": 202701,
+    "name": "コスチュームミッションパス",
+    "start_at": "2027-01-01 10:00:00",
+    "end_at": "2027-02-01 04:59:59",
+    "premium_m_payment_lineup_id": 90008,
+    "m_mission_pass_level_max": 50,
+    "m_character_skin_id": 130003703,
+    "logo_asset_id": "",
+    "pickup_reward_level": 50
   }
 ]

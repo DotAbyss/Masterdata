@@ -1,5 +1,18 @@
 [
   {
+    "id": 80009,
+    "asset_id": "511200075",
+    "type": 240,
+    "rarity": 3,
+    "name": "ログインパス引換券【27’新年】",
+    "value": 0,
+    "possession_limit": 999999,
+    "expire_at": "2027-01-21 4:59:59",
+    "expire_days": 0,
+    "m_limited_item_convert_content_group_id": 2,
+    "flavor_text": "ショップの「交換所」で\nアイテムと交換できる引換券。\n使用期限：2027/1/21 4:59まで"
+  },
+  {
     "id": 150000,
     "asset_id": "511500001",
     "type": 150,
@@ -50,6 +63,19 @@
     "expire_days": 0,
     "m_limited_item_convert_content_group_id": 1,
     "flavor_text": "「フレア＆アクア Wピックアップガチャ」を実行できる。\n使用期限：2026/12/29 11:59まで"
+  },
+  {
+    "id": 170016,
+    "asset_id": "511200074",
+    "type": 170,
+    "rarity": 3,
+    "name": "新年限定【アビス】ベリサチケット",
+    "value": 0,
+    "possession_limit": 999999,
+    "expire_at": "2027-01-08 11:59:59",
+    "expire_days": 0,
+    "m_limited_item_convert_content_group_id": 1,
+    "flavor_text": "「新年限定【アビス】ベリサチケットガチャ」を実行できる。\n使用期限：2027/1/8 11:59まで"
   },
   {
     "id": 171001,

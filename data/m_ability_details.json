@@ -49440,6 +49440,2886 @@
     "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
   },
   {
+    "id": 1025001,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{2.5%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025002,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{4.3%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025003,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{6.2%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025004,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{8.1%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025005,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{11.8%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025006,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{13.7%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025007,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{15.6%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025008,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{19.3%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025009,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{21.2%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025010,
+    "ability_no": 10250,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{25%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025011,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{2.5%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025012,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{4.3%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025013,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{6.2%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025014,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{8.1%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025015,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{11.8%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025016,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{13.7%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025017,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{15.6%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025018,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{19.3%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025019,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{21.2%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025020,
+    "ability_no": 10250,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{25%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025021,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{2.5%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025022,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{4.3%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025023,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{6.2%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025024,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{8.1%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025025,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{11.8%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025026,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{13.7%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025027,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{15.6%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025028,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{19.3%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025029,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{21.2%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025030,
+    "ability_no": 10250,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "【発動条件】20秒に1回\n【効果】火・水・土属性の味方フロント・バック全体に会心ダメージ倍率UP【{25%}/15秒】を付与 / 自身に紋章：情熱を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025101,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025102,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15.4%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025103,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15.8%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025104,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{16.2%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025105,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025106,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17.5%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025107,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17.9%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025108,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{18.7%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025109,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{19.1%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025110,
+    "ability_no": 10251,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{20%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025111,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025112,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15.4%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025113,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15.8%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025114,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{16.2%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025115,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025116,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17.5%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025117,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17.9%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025118,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{18.7%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025119,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{19.1%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025120,
+    "ability_no": 10251,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{20%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{5%}】上昇"
+  },
+  {
+    "id": 1025121,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025122,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15.4%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025123,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{15.8%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025124,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{16.2%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025125,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025126,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17.5%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025127,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{17.9%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025128,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{18.7%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025129,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{19.1%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025130,
+    "ability_no": 10251,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "紋章：情熱が5以上になったとき、火・水・土属性の味方全体の連撃率が【{20%} / 永続】上昇（クエスト中1回まで）",
+    "awake_description": "自身のスキルチャージ効率が【{9.5%}】上昇"
+  },
+  {
+    "id": 1025201,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "バトル開始時、マナを【{3}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025202,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "バトル開始時、マナを【{3.1}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025203,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "バトル開始時、マナを【{3.3}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025204,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "バトル開始時、マナを【{3.5}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025205,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "バトル開始時、マナを【{3.8}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025206,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "バトル開始時、マナを【{4}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025207,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "バトル開始時、マナを【{4.1}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025208,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "バトル開始時、マナを【{4.5}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025209,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "バトル開始時、マナを【{4.6}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025210,
+    "ability_no": 10252,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "バトル開始時、マナを【{5}】チャージ（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025211,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "バトル開始時、マナを【{3}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025212,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "バトル開始時、マナを【{3.1}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025213,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "バトル開始時、マナを【{3.3}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025214,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "バトル開始時、マナを【{3.5}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025215,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "バトル開始時、マナを【{3.8}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025216,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "バトル開始時、マナを【{4}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025217,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "バトル開始時、マナを【{4.1}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025218,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "バトル開始時、マナを【{4.5}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025219,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "バトル開始時、マナを【{4.6}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025220,
+    "ability_no": 10252,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "バトル開始時、マナを【{5}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{1}】付与"
+  },
+  {
+    "id": 1025221,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "バトル開始時、マナを【{3}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025222,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "バトル開始時、マナを【{3.1}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025223,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "バトル開始時、マナを【{3.3}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025224,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "バトル開始時、マナを【{3.5}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025225,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "バトル開始時、マナを【{3.8}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025226,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "バトル開始時、マナを【{4}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025227,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "バトル開始時、マナを【{4.1}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025228,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "バトル開始時、マナを【{4.5}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025229,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "バトル開始時、マナを【{4.6}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025230,
+    "ability_no": 10252,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "バトル開始時、マナを【{5}】チャージ（クエスト中1回まで）",
+    "awake_description": "30秒に1回、自身に紋章：情熱を【{2}】付与"
+  },
+  {
+    "id": 1025601,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{1%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025602,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{1.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025603,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{2.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025604,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{3.2%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025605,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{4.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025606,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{5.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025607,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{6.2%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025608,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{7.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025609,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{8.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025610,
+    "ability_no": 10256,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{10%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025611,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{1%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025612,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{1.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025613,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{2.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025614,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{3.2%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025615,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{4.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025616,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{5.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025617,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{6.2%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025618,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{7.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025619,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{8.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025620,
+    "ability_no": 10256,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{10%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025621,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{1%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025622,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{1.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025623,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{2.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025624,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{3.2%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025625,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{4.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025626,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{5.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025627,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{6.2%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025628,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{7.7%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025629,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{8.5%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025630,
+    "ability_no": 10256,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "マナクリスタル発動時、自身に福袋を【1】付与（福袋は最大3まで）\n【発動条件】福袋が付与されているとき\n【効果】福袋を1消費し、光・闇属性の味方バック全体にスキルチャージ効率UP【{10%} / 15秒】を付与 / 光・闇属性の味方からそれぞれランダム1体に紋章：衝撃を【1】付与",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025701,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{1.5%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025702,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{2.6%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025703,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{3.7%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025704,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{4.8%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025705,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{7.1%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025706,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{8.2%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025707,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{9.3%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025708,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{11.6%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025709,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{12.7%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025710,
+    "ability_no": 10257,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{15%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1025711,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{1.5%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025712,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{2.6%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025713,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{3.7%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025714,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{4.8%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025715,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{7.1%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025716,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{8.2%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025717,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{9.3%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025718,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{11.6%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025719,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{12.7%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025720,
+    "ability_no": 10257,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{15%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{16.6％}】上昇"
+  },
+  {
+    "id": 1025721,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{1.5%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025722,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{2.6%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025723,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{3.7%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025724,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{4.8%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025725,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{7.1%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025726,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{8.2%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025727,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{9.3%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025728,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{11.6%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025729,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{12.7%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025730,
+    "ability_no": 10257,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "スキル発動時、光・闇属性の味方全体に自分の最大HP【{15%}】分の回復 / 自身に紋章：衝撃を【1】付与",
+    "awake_description": "自身の会心率が【{19.1％}】上昇"
+  },
+  {
+    "id": 1025801,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{2%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025802,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{3.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025803,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025804,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{6.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025805,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{9.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025806,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{11%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025807,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{12.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025808,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{15.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025809,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{17%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025810,
+    "ability_no": 10258,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{20%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025811,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{2%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025812,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{3.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025813,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025814,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{6.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025815,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{9.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025816,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{11%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025817,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{12.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025818,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{15.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025819,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{17%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025820,
+    "ability_no": 10258,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{20%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025821,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{2%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025822,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{3.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025823,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025824,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{6.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025825,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{9.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025826,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{11%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025827,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{12.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025828,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{15.5%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025829,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{17%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025830,
+    "ability_no": 10258,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "紋章：衝撃を消費したとき、味方バック全体に攻撃力UP【{20%} / 永続】を付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025301,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{36.6%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025302,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{37.7%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025303,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{38.8%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025304,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{40%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025305,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{42.2%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025306,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{43.3%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025307,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{44.4%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025308,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{46.6%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025309,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{47.7%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025310,
+    "ability_no": 10253,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{50%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025311,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{36.6%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025312,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{37.7%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025313,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{38.8%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025314,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{40%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025315,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{42.2%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025316,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{43.3%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025317,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{44.4%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025318,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{46.6%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025319,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{47.7%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025320,
+    "ability_no": 10253,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{50%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{5%}】上昇"
+  },
+  {
+    "id": 1025321,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{36.6%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025322,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{37.7%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025323,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{38.8%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025324,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{40%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025325,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{42.2%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025326,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{43.3%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025327,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{44.4%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025328,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{46.6%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025329,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{47.7%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025330,
+    "ability_no": 10253,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "【発動条件】通常攻撃を2回行う\n【効果】次回の通常攻撃が最もHPが高い敵から順に【1HIT / 合計{50%}】ダメージを与える攻撃を3回行う / 自身に紋章：衝撃を【1】付与に変化",
+    "awake_description": "自身の攻撃力と防御力と最大HPが【{9.5%}】上昇"
+  },
+  {
+    "id": 1025401,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{2%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{10%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025402,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{3.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{10.5%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025403,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{11.1%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025404,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{6.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{11.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025405,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{9.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{12.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025406,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{11%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{13.3%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025407,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{12.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{13.9%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025408,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{15.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{15%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025409,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{17%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{15.5%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025410,
+    "ability_no": 10254,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{20%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{16.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": ""
+  },
+  {
+    "id": 1025411,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{2%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{10%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025412,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{3.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{10.5%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025413,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{11.1%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025414,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{6.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{11.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025415,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{9.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{12.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025416,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{11%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{13.3%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025417,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{12.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{13.9%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025418,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{15.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{15%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025419,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{17%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{15.5%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025420,
+    "ability_no": 10254,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{20%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{16.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{16.6%}】上昇"
+  },
+  {
+    "id": 1025421,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{2%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{10%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025422,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{3.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{10.5%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025423,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{11.1%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025424,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{6.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{11.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025425,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{9.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{12.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025426,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{11%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{13.3%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025427,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{12.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{13.9%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025428,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{15.5%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{15%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025429,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{17%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{15.5%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025430,
+    "ability_no": 10254,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心ダメージ倍率が【{20%}】上昇 / 通常攻撃かアビリティでダメージを与えたとき、【{16.7%}】の確率で対象に九尾の霊威を【1】付与（九尾の霊威は最大9まで） ",
+    "awake_description": "自身の連撃率が【{19.1%}】上昇"
+  },
+  {
+    "id": 1025501,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{6.6%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025502,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{6.9%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025503,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{7.2%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025504,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{7.5%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025505,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025506,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8.3%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025507,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8.6%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025508,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{9.1%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025509,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{9.4%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025510,
+    "ability_no": 10255,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{10%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": ""
+  },
+  {
+    "id": 1025511,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{6.6%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025512,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{6.9%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025513,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{7.2%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025514,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{7.5%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025515,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025516,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8.3%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025517,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8.6%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025518,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{9.1%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025519,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{9.4%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025520,
+    "ability_no": 10255,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{10%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{4}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025521,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{6.6%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025522,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{6.9%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025523,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{7.2%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025524,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{7.5%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025525,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025526,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8.3%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025527,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{8.6%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025528,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{9.1%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025529,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{9.4%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025530,
+    "ability_no": 10255,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "光・闇属性の味方バック1人ごと（最大3人まで）に、自身の会心率が【{10%}】上昇 / 30秒に1回、敵全体に麻痺【3秒 / 成功率：100%】付与（クエスト中1回まで）",
+    "awake_description": "バトル開始時、自身に紋章：衝撃を【{8}】付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1025901,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{200%}】ダメージ / 自身の最大HP【{1.5%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025902,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{204.1%}】ダメージ / 自身の最大HP【{2.6%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025903,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{208.3%}】ダメージ / 自身の最大HP【{3.7%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025904,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{212.5%}】ダメージ / 自身の最大HP【{4.8%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025905,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{220.8%}】ダメージ / 自身の最大HP【{7.1%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025906,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{225%}】ダメージ / 自身の最大HP【{8.2%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025907,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{229.1%}】ダメージ / 自身の最大HP【{9.3%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025908,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{237.5%}】ダメージ / 自身の最大HP【{11.6%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025909,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{241.6%}】ダメージ / 自身の最大HP【{12.7%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025910,
+    "ability_no": 10259,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{250%}】ダメージ / 自身の最大HP【{15%}】分の回復に変化",
+    "awake_description": ""
+  },
+  {
+    "id": 1025911,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{200%}】ダメージ / 自身の最大HP【{1.5%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025912,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{204.1%}】ダメージ / 自身の最大HP【{2.6%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025913,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{208.3%}】ダメージ / 自身の最大HP【{3.7%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025914,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{212.5%}】ダメージ / 自身の最大HP【{4.8%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025915,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{220.8%}】ダメージ / 自身の最大HP【{7.1%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025916,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{225%}】ダメージ / 自身の最大HP【{8.2%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025917,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{229.1%}】ダメージ / 自身の最大HP【{9.3%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025918,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{237.5%}】ダメージ / 自身の最大HP【{11.6%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025919,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{241.6%}】ダメージ / 自身の最大HP【{12.7%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025920,
+    "ability_no": 10259,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{250%}】ダメージ / 自身の最大HP【{15%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{6.2%}】上昇"
+  },
+  {
+    "id": 1025921,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{200%}】ダメージ / 自身の最大HP【{1.5%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025922,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{204.1%}】ダメージ / 自身の最大HP【{2.6%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025923,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{208.3%}】ダメージ / 自身の最大HP【{3.7%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025924,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{212.5%}】ダメージ / 自身の最大HP【{4.8%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025925,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{220.8%}】ダメージ / 自身の最大HP【{7.1%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025926,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{225%}】ダメージ / 自身の最大HP【{8.2%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025927,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{229.1%}】ダメージ / 自身の最大HP【{9.3%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025928,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{237.5%}】ダメージ / 自身の最大HP【{11.6%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025929,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{241.6%}】ダメージ / 自身の最大HP【{12.7%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1025930,
+    "ability_no": 10259,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "【発動条件】トランスが付与されているとき\n【効果】通常攻撃がトランスを1消費し、敵1体に【1HIT / 合計{250%}】ダメージ / 自身の最大HP【{15%}】分の回復に変化",
+    "awake_description": "自身の現在HP割合が高いほど自身の攻撃力と防御力とスキルチャージ効率が【{11.8%}】上昇"
+  },
+  {
+    "id": 1026001,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{2%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{2%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026002,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{3.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{3.5%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026003,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{5%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026004,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{6.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{6.5%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026005,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{9.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{9.5%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026006,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{11%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{11%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026007,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{12.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{12.5%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026008,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{15.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{15.5%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026009,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{17%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{17%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026010,
+    "ability_no": 10260,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{20%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{20%} / 7.5秒】付与",
+    "awake_description": ""
+  },
+  {
+    "id": 1026011,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{2%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{2%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026012,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{3.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{3.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026013,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026014,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{6.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{6.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026015,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{9.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{9.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026016,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{11%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{11%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026017,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{12.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{12.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026018,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{15.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{15.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026019,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{17%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{17%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026020,
+    "ability_no": 10260,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{20%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{20%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{1}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026021,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{2%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{2%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026022,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{3.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{3.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026023,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026024,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{6.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{6.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026025,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{9.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{9.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026026,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{11%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{11%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026027,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{12.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{12.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026028,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{15.5%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{15.5%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026029,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{17%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{17%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026030,
+    "ability_no": 10260,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "自身の現在HP割合が高いほど自身が与えるダメージが最大【{20%}】上昇 / HP回復を受けたとき、自身に紋章：衝撃を【1】と攻撃力UP【{20%} / 7.5秒】付与",
+    "awake_description": "バトル開始時、自身にトランスを【{3}】付与（トランスは最大3まで）（クエスト中1回まで）"
+  },
+  {
+    "id": 1026101,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{15%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026102,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{15.8%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026103,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{16.6%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026104,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{17.5%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026105,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{19.1%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026106,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{20%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026107,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{20.8%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026108,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{22.5%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026109,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{23.3%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026110,
+    "ability_no": 10261,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{25%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": ""
+  },
+  {
+    "id": 1026111,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 1,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{15%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026112,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 2,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{15.8%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026113,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 3,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{16.6%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026114,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 4,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{17.5%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026115,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 5,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{19.1%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026116,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 6,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{20%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026117,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 7,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{20.8%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026118,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 8,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{22.5%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026119,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 9,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{23.3%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026120,
+    "ability_no": 10261,
+    "ability_awake_level": 1,
+    "level": 10,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{25%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{5}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026121,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 1,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{15%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026122,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 2,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{15.8%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026123,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 3,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{16.6%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026124,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 4,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{17.5%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026125,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 5,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{19.1%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026126,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 6,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{20%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026127,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 7,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{20.8%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026128,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 8,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{22.5%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026129,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 9,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{23.3%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
+    "id": 1026130,
+    "ability_no": 10261,
+    "ability_awake_level": 2,
+    "level": 10,
+    "description": "自身のHPが90%以上のとき、自身の会心率が【{25%}】上昇 / 敵を倒したとき、自身に飽食を【1】付与\n（飽食：スタック数に応じて攻撃力・防御力が【5%】上昇し行動間隔が【5%】減少する状態 / 【5秒】経過でスタック数が減少する）",
+    "awake_description": "光・闇属性の味方が合計7人以上でバトル開始時、自身に紋章：衝撃を【{10}】付与（クエスト中1回まで） / 自身が紋章：衝撃を消費したとき、バックマナクリスタルに発動マナ-3【1回発動するまで継続】を付与（クエスト中1回まで）"
+  },
+  {
     "id": 1900101,
     "ability_no": 19001,
     "ability_awake_level": 0,
@@ -50077,6 +52957,86 @@
     "ability_awake_level": 0,
     "level": 10,
     "description": "味方全体の攻撃力、防御力、最大HPが【{300%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900901,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{100%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900902,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{120%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900903,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{140%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900904,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{160%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900905,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{200%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900906,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{220%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900907,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{240%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900908,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{260%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900909,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{280%}】上昇",
+    "awake_description": ""
+  },
+  {
+    "id": 1900910,
+    "ability_no": 19009,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "光・闇属性キャラの攻撃力、防御力、最大HPが【{300%}】上昇",
     "awake_description": ""
   },
   {
@@ -54157,6 +57117,166 @@
     "ability_awake_level": 0,
     "level": 10,
     "description": "敵全体が、HPが低いほど被ダメージが減少【最大100%】",
+    "awake_description": ""
+  },
+  {
+    "id": 9003501,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【10% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003502,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【20% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003503,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【30% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003504,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【40% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003505,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【50% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003506,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【60% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003507,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【70% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003508,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【80% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003509,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【90% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003510,
+    "ability_no": 90035,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "味方全体が、マナクリスタル発動時に自身にスキル与ダメージDOWN【100% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003601,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 1,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【10% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003602,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 2,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【20% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003603,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 3,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【30% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003604,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 4,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【40% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003605,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 5,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【50% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003606,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 6,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【60% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003607,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 7,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【70% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003608,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 8,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【80% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003609,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 9,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【90% / 15秒】を付与",
+    "awake_description": ""
+  },
+  {
+    "id": 9003610,
+    "ability_no": 90036,
+    "ability_awake_level": 0,
+    "level": 10,
+    "description": "味方全体が、マナクリスタル発動時に自身に与ダメージUP【100% / 15秒】を付与",
     "awake_description": ""
   },
   {

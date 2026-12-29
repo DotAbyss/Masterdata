@@ -202,5 +202,41 @@
     "group_id": 3,
     "m_supplied_terms_group_id": 15,
     "required_count": 1
+  },
+  {
+    "id": 35,
+    "group_id": 2401,
+    "m_supplied_terms_group_id": 100,
+    "required_count": 1
+  },
+  {
+    "id": 36,
+    "group_id": 2402,
+    "m_supplied_terms_group_id": 100,
+    "required_count": 3
+  },
+  {
+    "id": 37,
+    "group_id": 2403,
+    "m_supplied_terms_group_id": 100,
+    "required_count": 5
+  },
+  {
+    "id": 38,
+    "group_id": 2401,
+    "m_supplied_terms_group_id": 101,
+    "required_count": 1
+  },
+  {
+    "id": 39,
+    "group_id": 2402,
+    "m_supplied_terms_group_id": 101,
+    "required_count": 3
+  },
+  {
+    "id": 40,
+    "group_id": 2403,
+    "m_supplied_terms_group_id": 101,
+    "required_count": 5
   }
 ]

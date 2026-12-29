@@ -3,180 +3,420 @@
     "id": 10,
     "work_level": 1,
     "score_level": 1,
-    "total_score": 0
+    "total_score": 0,
+    "score_set_id": 0
   },
   {
     "id": 11,
     "work_level": 1,
     "score_level": 2,
-    "total_score": 1000
+    "total_score": 1000,
+    "score_set_id": 0
   },
   {
     "id": 12,
     "work_level": 1,
     "score_level": 3,
-    "total_score": 3000
+    "total_score": 3000,
+    "score_set_id": 0
   },
   {
     "id": 13,
     "work_level": 1,
     "score_level": 4,
-    "total_score": 4000
+    "total_score": 4000,
+    "score_set_id": 0
   },
   {
     "id": 14,
     "work_level": 1,
     "score_level": 5,
-    "total_score": 5500
+    "total_score": 5500,
+    "score_set_id": 0
   },
   {
     "id": 15,
     "work_level": 1,
     "score_level": 6,
-    "total_score": 7000
+    "total_score": 7000,
+    "score_set_id": 0
   },
   {
     "id": 16,
     "work_level": 1,
     "score_level": 7,
-    "total_score": 9000
+    "total_score": 9000,
+    "score_set_id": 0
   },
   {
     "id": 17,
     "work_level": 1,
     "score_level": 8,
-    "total_score": 10000
+    "total_score": 10000,
+    "score_set_id": 0
   },
   {
     "id": 18,
     "work_level": 1,
     "score_level": 9,
-    "total_score": 14000
+    "total_score": 14000,
+    "score_set_id": 0
   },
   {
     "id": 19,
     "work_level": 1,
     "score_level": 10,
-    "total_score": 18000
+    "total_score": 18000,
+    "score_set_id": 0
   },
   {
     "id": 20,
     "work_level": 2,
     "score_level": 1,
-    "total_score": 0
+    "total_score": 0,
+    "score_set_id": 0
   },
   {
     "id": 21,
     "work_level": 2,
     "score_level": 2,
-    "total_score": 1000
+    "total_score": 1000,
+    "score_set_id": 0
   },
   {
     "id": 22,
     "work_level": 2,
     "score_level": 3,
-    "total_score": 3000
+    "total_score": 3000,
+    "score_set_id": 0
   },
   {
     "id": 23,
     "work_level": 2,
     "score_level": 4,
-    "total_score": 4000
+    "total_score": 4000,
+    "score_set_id": 0
   },
   {
     "id": 24,
     "work_level": 2,
     "score_level": 5,
-    "total_score": 5500
+    "total_score": 5500,
+    "score_set_id": 0
   },
   {
     "id": 25,
     "work_level": 2,
     "score_level": 6,
-    "total_score": 7000
+    "total_score": 7000,
+    "score_set_id": 0
   },
   {
     "id": 26,
     "work_level": 2,
     "score_level": 7,
-    "total_score": 9000
+    "total_score": 9000,
+    "score_set_id": 0
   },
   {
     "id": 27,
     "work_level": 2,
     "score_level": 8,
-    "total_score": 10000
+    "total_score": 10000,
+    "score_set_id": 0
   },
   {
     "id": 28,
     "work_level": 2,
     "score_level": 9,
-    "total_score": 14000
+    "total_score": 14000,
+    "score_set_id": 0
   },
   {
     "id": 29,
     "work_level": 2,
     "score_level": 10,
-    "total_score": 18000
+    "total_score": 18000,
+    "score_set_id": 0
   },
   {
     "id": 30,
     "work_level": 3,
     "score_level": 1,
-    "total_score": 0
+    "total_score": 0,
+    "score_set_id": 0
   },
   {
     "id": 31,
     "work_level": 3,
     "score_level": 2,
-    "total_score": 1000
+    "total_score": 1000,
+    "score_set_id": 0
   },
   {
     "id": 32,
     "work_level": 3,
     "score_level": 3,
-    "total_score": 3000
+    "total_score": 3000,
+    "score_set_id": 0
   },
   {
     "id": 33,
     "work_level": 3,
     "score_level": 4,
-    "total_score": 4000
+    "total_score": 4000,
+    "score_set_id": 0
   },
   {
     "id": 34,
     "work_level": 3,
     "score_level": 5,
-    "total_score": 5500
+    "total_score": 5500,
+    "score_set_id": 0
   },
   {
     "id": 35,
     "work_level": 3,
     "score_level": 6,
-    "total_score": 7000
+    "total_score": 7000,
+    "score_set_id": 0
   },
   {
     "id": 36,
     "work_level": 3,
     "score_level": 7,
-    "total_score": 9000
+    "total_score": 9000,
+    "score_set_id": 0
   },
   {
     "id": 37,
     "work_level": 3,
     "score_level": 8,
-    "total_score": 10000
+    "total_score": 10000,
+    "score_set_id": 0
   },
   {
     "id": 38,
     "work_level": 3,
     "score_level": 9,
-    "total_score": 14000
+    "total_score": 14000,
+    "score_set_id": 0
   },
   {
     "id": 39,
     "work_level": 3,
     "score_level": 10,
-    "total_score": 18000
+    "total_score": 18000,
+    "score_set_id": 0
+  },
+  {
+    "id": 10010,
+    "work_level": 1,
+    "score_level": 1,
+    "total_score": 0,
+    "score_set_id": 100
+  },
+  {
+    "id": 10011,
+    "work_level": 1,
+    "score_level": 2,
+    "total_score": 1000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10012,
+    "work_level": 1,
+    "score_level": 3,
+    "total_score": 3000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10013,
+    "work_level": 1,
+    "score_level": 4,
+    "total_score": 4000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10014,
+    "work_level": 1,
+    "score_level": 5,
+    "total_score": 5500,
+    "score_set_id": 100
+  },
+  {
+    "id": 10015,
+    "work_level": 1,
+    "score_level": 6,
+    "total_score": 7000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10016,
+    "work_level": 1,
+    "score_level": 7,
+    "total_score": 9000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10017,
+    "work_level": 1,
+    "score_level": 8,
+    "total_score": 10000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10018,
+    "work_level": 1,
+    "score_level": 9,
+    "total_score": 14000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10019,
+    "work_level": 1,
+    "score_level": 10,
+    "total_score": 18000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10020,
+    "work_level": 2,
+    "score_level": 1,
+    "total_score": 0,
+    "score_set_id": 100
+  },
+  {
+    "id": 10021,
+    "work_level": 2,
+    "score_level": 2,
+    "total_score": 1000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10022,
+    "work_level": 2,
+    "score_level": 3,
+    "total_score": 3000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10023,
+    "work_level": 2,
+    "score_level": 4,
+    "total_score": 4000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10024,
+    "work_level": 2,
+    "score_level": 5,
+    "total_score": 5500,
+    "score_set_id": 100
+  },
+  {
+    "id": 10025,
+    "work_level": 2,
+    "score_level": 6,
+    "total_score": 7000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10026,
+    "work_level": 2,
+    "score_level": 7,
+    "total_score": 9000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10027,
+    "work_level": 2,
+    "score_level": 8,
+    "total_score": 10000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10028,
+    "work_level": 2,
+    "score_level": 9,
+    "total_score": 14000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10029,
+    "work_level": 2,
+    "score_level": 10,
+    "total_score": 18000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10030,
+    "work_level": 3,
+    "score_level": 1,
+    "total_score": 0,
+    "score_set_id": 100
+  },
+  {
+    "id": 10031,
+    "work_level": 3,
+    "score_level": 2,
+    "total_score": 1000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10032,
+    "work_level": 3,
+    "score_level": 3,
+    "total_score": 3000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10033,
+    "work_level": 3,
+    "score_level": 4,
+    "total_score": 4000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10034,
+    "work_level": 3,
+    "score_level": 5,
+    "total_score": 5500,
+    "score_set_id": 100
+  },
+  {
+    "id": 10035,
+    "work_level": 3,
+    "score_level": 6,
+    "total_score": 7000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10036,
+    "work_level": 3,
+    "score_level": 7,
+    "total_score": 9000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10037,
+    "work_level": 3,
+    "score_level": 8,
+    "total_score": 10000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10038,
+    "work_level": 3,
+    "score_level": 9,
+    "total_score": 14000,
+    "score_set_id": 100
+  },
+  {
+    "id": 10039,
+    "work_level": 3,
+    "score_level": 10,
+    "total_score": 18000,
+    "score_set_id": 100
   }
 ]

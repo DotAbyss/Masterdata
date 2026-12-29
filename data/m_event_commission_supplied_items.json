@@ -160,5 +160,32 @@
     "m_supplied_item_id": 21,
     "grade": 3,
     "m_supplied_conditions_group_id": 2310
+  },
+  {
+    "id": 19,
+    "m_event_id": 800007,
+    "condition_text": "光・闇属性のキャラを各1～2人編成",
+    "party_num_summary_text": "光属性【{1}人】、闇属性【{2}人】を編成中",
+    "m_supplied_item_id": 25,
+    "grade": 1,
+    "m_supplied_conditions_group_id": 2401
+  },
+  {
+    "id": 20,
+    "m_event_id": 800007,
+    "condition_text": "光・闇属性のキャラを各3～4人編成",
+    "party_num_summary_text": "光属性【{1}人】、闇属性【{2}人】を編成中",
+    "m_supplied_item_id": 26,
+    "grade": 2,
+    "m_supplied_conditions_group_id": 2402
+  },
+  {
+    "id": 21,
+    "m_event_id": 800007,
+    "condition_text": "光・闇属性のキャラを各5人編成",
+    "party_num_summary_text": "光属性【{1}人】、闇属性【{2}人】を編成中",
+    "m_supplied_item_id": 27,
+    "grade": 3,
+    "m_supplied_conditions_group_id": 2403
   }
 ]

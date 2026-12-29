@@ -1195,5 +1195,61 @@
     "level": 6,
     "condition_type": 2,
     "condition_value": 15
+  },
+  {
+    "id": 178,
+    "m_character_ability_id": 130007003,
+    "level": 1,
+    "condition_type": 2,
+    "condition_value": 5
+  },
+  {
+    "id": 179,
+    "m_character_ability_id": 130007003,
+    "level": 6,
+    "condition_type": 2,
+    "condition_value": 15
+  },
+  {
+    "id": 180,
+    "m_character_ability_id": 130007103,
+    "level": 1,
+    "condition_type": 2,
+    "condition_value": 5
+  },
+  {
+    "id": 181,
+    "m_character_ability_id": 130007103,
+    "level": 6,
+    "condition_type": 2,
+    "condition_value": 15
+  },
+  {
+    "id": 182,
+    "m_character_ability_id": 130007203,
+    "level": 1,
+    "condition_type": 2,
+    "condition_value": 5
+  },
+  {
+    "id": 183,
+    "m_character_ability_id": 130007203,
+    "level": 6,
+    "condition_type": 2,
+    "condition_value": 15
+  },
+  {
+    "id": 184,
+    "m_character_ability_id": 130007303,
+    "level": 1,
+    "condition_type": 2,
+    "condition_value": 5
+  },
+  {
+    "id": 185,
+    "m_character_ability_id": 130007303,
+    "level": 6,
+    "condition_type": 2,
+    "condition_value": 15
   }
 ]

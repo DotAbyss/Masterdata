@@ -1500,6 +1500,66 @@
     "has_r18": 1
   },
   {
+    "id": 159,
+    "title": "メリノ ピックアップガチャ",
+    "display_priority": 441,
+    "display_order": 441,
+    "asset_id": "7010042",
+    "begin_at": "2026-12-29 13:00:00",
+    "end_at": "2027-01-08 11:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 162,
+    "title": "ツヅラ＆正月マリナ Wピックアップガチャ",
+    "display_priority": 443,
+    "display_order": 443,
+    "asset_id": "7020011",
+    "begin_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 163,
+    "title": "アビスベリサ ピックアップガチャ",
+    "display_priority": 444,
+    "display_order": 444,
+    "asset_id": "7010043",
+    "begin_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 164,
+    "title": "【開催中】未だ明けない年の瀬に 前半",
+    "display_priority": 448,
+    "display_order": 448,
+    "asset_id": "1020009_1",
+    "begin_at": "2026-12-29 13:00:00",
+    "end_at": "2026-12-31 23:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 165,
+    "title": "【開催中】未だ明けない年の瀬に 後半",
+    "display_priority": 447,
+    "display_order": 447,
+    "asset_id": "1020009_3",
+    "begin_at": "2027-01-01 0:00:00",
+    "end_at": "2027-01-08 12:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 166,
+    "title": "第6回依頼イベント",
+    "display_priority": 442,
+    "display_order": 442,
+    "asset_id": "1090008_1",
+    "begin_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 12:59:59",
+    "has_r18": 1
+  },
+  {
     "id": 167,
     "title": "畏怖与えし女王様コスチュームパック",
     "display_priority": 430,
@@ -1510,6 +1570,16 @@
     "has_r18": 1
   },
   {
+    "id": 168,
+    "title": "クリスティ ピックアップガチャ",
+    "display_priority": 439,
+    "display_order": 439,
+    "asset_id": "7010044",
+    "begin_at": "2027-01-01 10:00:00",
+    "end_at": "2027-01-08 11:59:59",
+    "has_r18": 1
+  },
+  {
     "id": 169,
     "title": "深淵-禁踏領域-追加告知",
     "display_priority": 432,
@@ -1517,6 +1587,36 @@
     "asset_id": "1100026",
     "begin_at": "2026-12-21 13:00:00",
     "end_at": "2026-12-29 11:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 176,
+    "title": "新年限定【アビス】ベリサチケットガチャ",
+    "display_priority": 446,
+    "display_order": 446,
+    "asset_id": "7010047",
+    "begin_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 178,
+    "title": "新年記念！ステップアップパック",
+    "display_priority": 445,
+    "display_order": 445,
+    "asset_id": "5010751",
+    "begin_at": "2027-01-01 00:00:00",
+    "end_at": "2027-01-08 11:59:59",
+    "has_r18": 1
+  },
+  {
+    "id": 179,
+    "title": "コスチュームミッションパス",
+    "display_priority": 440,
+    "display_order": 440,
+    "asset_id": "1600008",
+    "begin_at": "2027-01-01 10:00:00",
+    "end_at": "2027-02-01 4:59:59",
     "has_r18": 1
   }
 ]

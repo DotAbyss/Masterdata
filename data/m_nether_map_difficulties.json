@@ -25,5 +25,77 @@
     "parameter_1": 1000,
     "parameter_2": 0,
     "parameter_3": 0
+  },
+  {
+    "id": 4,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 1,
+    "parameter_1": 50,
+    "parameter_2": 0,
+    "parameter_3": 0
+  },
+  {
+    "id": 5,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 2,
+    "parameter_1": 10,
+    "parameter_2": 0,
+    "parameter_3": 0
+  },
+  {
+    "id": 6,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 3,
+    "parameter_1": 100,
+    "parameter_2": 100,
+    "parameter_3": 100
+  },
+  {
+    "id": 7,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 4,
+    "parameter_1": 10,
+    "parameter_2": 0,
+    "parameter_3": 0
+  },
+  {
+    "id": 8,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 5,
+    "parameter_1": 5,
+    "parameter_2": 0,
+    "parameter_3": 0
+  },
+  {
+    "id": 9,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 6,
+    "parameter_1": 1050,
+    "parameter_2": 0,
+    "parameter_3": 0
+  },
+  {
+    "id": 10,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 11,
+    "parameter_1": 100000,
+    "parameter_2": 0,
+    "parameter_3": 0
+  },
+  {
+    "id": 11,
+    "m_nether_map_id": 2,
+    "difficulty": 2,
+    "type": 12,
+    "parameter_1": 20000,
+    "parameter_2": 0,
+    "parameter_3": 0
   }
 ]
